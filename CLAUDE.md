@@ -33,7 +33,7 @@ the repo. CI runs the test, validate and UI-text commands on every push.
 
 - **Pure rules in `game/scripts/core/`** (`Mastery`, `Srs`, `Quests`, `Recommender`,
   `ExamBuilder`, `SentenceCheck`, `AnswerMatch`, `Romaji`, `Furigana`, `StrokeMatch`,
-  `UpdateCheck`, `StyleDrills`): static functions, no node
+  `UpdateCheck`, `StyleDrills`, `KanjiRecognizer`): static functions, no node
   access, no I/O. Every rule change gets a test in `game/tests/test_runner.gd`. `Speech` wraps
   the OS text-to-speech and is safe without a voice.
 - **Two autoloads only.** `ContentDB` loads JSON (read-only, per stage). `Progress` owns the

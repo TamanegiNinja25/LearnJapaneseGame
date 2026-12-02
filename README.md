@@ -16,7 +16,7 @@ hand-curated.
 | ホーム Dashboard | Stage, skill bars against the gate thresholds (書き is optional), tap a skill to practise it, streak, counters, today's quests, the recommended next activity |
 | 町 Town | A walkable low-poly 3D town (KayKit assets). Talk to people at 8 locations that unlock by stage |
 | かな Kana | Hiragana and katakana rounds, including yōon, with audio |
-| 辞書 Dictionary | 3,152 words across N5–Mastery, search by kana, kanji, romaji or English. 学習する adds a word to reviews within a daily budget |
+| 辞書 Dictionary | 3,152 words across N5–Mastery, search by kana, kanji, romaji or English, or find a kanji by handwriting it (書いて探す), building it from its parts (部品で探す) or speaking (話して探す, Android). 学習する adds up to 25–35 new words a day to reviews |
 | 復習 Review | Leitner spaced repetition: recognition, typed recall, kanji reading and usage questions; missed words return in the same session |
 | 漢字 Kanji | The stage's kanji (103 at N5) with readings, meanings, stroke counts and the words that use them |
 | 書き Writing | Write kanji, hiragana, katakana or whole words stroke by stroke with a finger or the mouse: trace over a model (なぞる) or write from the readings, the meaning or the romaji (見ないで書く). Each stroke is checked for order, shape and direction; 書き順を見る animates the stroke order |

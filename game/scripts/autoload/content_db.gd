@@ -26,6 +26,7 @@ var _grammar_by_id: Dictionary = {}
 var _scenario_by_id: Dictionary = {}
 var _kanji_by_char: Dictionary = {}
 var _strokes_by_char: Dictionary = {}  # kanji -> Array of PackedVector2Array (KanjiVG 109 box)
+var _parts_by_char: Dictionary = {}    # kanji -> components (KanjiVG elements), for 部品で探す
 
 
 func _ready() -> void:
@@ -70,8 +71,11 @@ func load_all() -> void:
 		_kanji_by_char[k["kanji"]] = k
 	_strokes_by_char.clear()
 	var extra: Variant = _load_json(CONTENT_DIR + "strokes_extra.json", [])
+	_parts_by_char.clear()
 	for k in (_merged("strokes") + (extra as Array if extra is Array else [])):
 		_strokes_by_char[k["kanji"]] = k["strokes"]
+		if not (k.get("parts", []) as Array).is_empty():
+			_parts_by_char[k["kanji"]] = k["parts"]
 
 
 # ---------------------------------------------------------------- stage views
@@ -134,6 +138,32 @@ func scenario(id: String) -> Dictionary:
 
 func kanji_info(ch: String) -> Dictionary:
 	return _kanji_by_char.get(ch, {})
+
+
+## Components KanjiVG marks inside [param ch] (e.g. 休 -> 亻, 木), [] when none.
+func kanji_parts(ch: String) -> Array:
+	return _parts_by_char.get(ch, [])
+
+
+## Every character that has stroke data (kanji and kana), for handwriting search.
+func stroke_chars() -> Array:
+	return _strokes_by_char.keys()
+
+
+var _models: Dictionary = {}
+
+
+## ch -> strokes (Array[PackedVector2Array]) for every character, built once (handwriting search).
+func stroke_models() -> Dictionary:
+	if _models.is_empty():
+		for ch: String in _strokes_by_char:
+			_models[ch] = strokes(ch)
+	return _models
+
+
+## ch -> components, for every kanji that has them (部品で探す).
+func parts_index() -> Dictionary:
+	return _parts_by_char
 
 
 ## The kanji's strokes in writing order (KanjiVG, 109 x 109 box), or [] without data.

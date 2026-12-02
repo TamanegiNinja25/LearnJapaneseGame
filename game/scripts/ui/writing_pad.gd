@@ -22,6 +22,9 @@ var show_guide: bool = true
 ## Index of a stroke to highlight with its start point, or -1.
 var hint_stroke: int = -1
 var enabled: bool = true
+## Free drawing (辞書 › 書いて探す): every stroke is kept as drawn instead of being judged.
+var free_mode: bool = false
+var free_strokes: Array[PackedVector2Array] = []
 
 var _current := PackedVector2Array()
 var _drawing := false
@@ -50,6 +53,18 @@ func set_model(strokes: Array[PackedVector2Array], guide: bool) -> void:
 	_current = PackedVector2Array()
 	_wrong = PackedVector2Array()
 	_stop_demo()
+	queue_redraw()
+
+
+## Free mode: remove every stroke / the last stroke.
+func clear_free() -> void:
+	free_strokes.clear()
+	queue_redraw()
+
+
+func undo_free() -> void:
+	if not free_strokes.is_empty():
+		free_strokes.pop_back()
 	queue_redraw()
 
 
@@ -119,6 +134,8 @@ func _gui_input(event: InputEvent) -> void:
 			_drawing = false
 			var finished := _current
 			_current = PackedVector2Array()
+			if free_mode and finished.size() >= 1:
+				free_strokes.append(finished)
 			queue_redraw()
 			stroke_drawn.emit(finished)
 		accept_event()
@@ -141,6 +158,15 @@ func _draw() -> void:
 	draw_dashed_line(Vector2(o.x + 12, mid.y), Vector2(o.x + s - 12, mid.y), UITheme.BORDER, 2.0, 10.0)
 	draw_dashed_line(Vector2(mid.x, o.y + 12), Vector2(mid.x, o.y + s - 12), UITheme.BORDER, 2.0, 10.0)
 	var ink_w := s * 0.045
+	if free_mode:
+		for st in free_strokes:
+			if st.size() == 1:
+				draw_circle(_to_pad(st[0]), ink_w * 0.5, UITheme.TEXT_PRIMARY)
+			else:
+				_stroke(st, UITheme.TEXT_PRIMARY, ink_w)
+		if _current.size() > 1:
+			_stroke(_current, UITheme.PRIMARY, ink_w * 0.8)
+		return
 	if _demo_t >= 0.0:
 		for i in model.size():
 			var part := clampf(_demo_t - i, 0.0, 1.0)

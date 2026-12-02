@@ -132,7 +132,7 @@ func _question_for(entry: Dictionary) -> Dictionary:
 	var candidates: Array = [["rec", "recognition"]]
 	if has_kanji:
 		candidates.append(["rec", "kanji"])
-	if rank >= Mastery.Rank.LEARNED or int(w["rec"]) >= 4:
+	if rank >= Mastery.Rank.LEARNED or int(w["rec"]) >= 3:
 		candidates.append(["rcl", "recall"])
 	if rank >= Mastery.Rank.PROFICIENT or int(w["rcl"]) >= 4:
 		candidates.append(["use", "usage"])

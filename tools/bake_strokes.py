@@ -8,7 +8,7 @@ game/content/kanji_<stage>.json   the kanji the game teaches (written by bake_co
 
 Output
 ------
-game/content/strokes_<stage>.json   [{"kanji": "日", "strokes": [[x0, y0, x1, y1, ...], ...]}]
+game/content/strokes_<stage>.json   [{"kanji": "日", "strokes": [[x0, y0, x1, y1, ...], ...], "parts": ["口"]}]
 game/content/strokes_extra.json     the same for every hiragana and katakana, ー and 々, and any
                                     kanji used in a word but on no stage list (word writing)
 
@@ -123,8 +123,12 @@ def simplify(pts: list[tuple[float, float]], eps: float) -> list[tuple[float, fl
     return simplify(pts[: idx + 1], eps)[:-1] + simplify(pts[idx:], eps)
 
 
+PARTS: dict[str, list[str]] = {}
+
+
 def load_kanjivg() -> dict[str, list[str]]:
-    """kanji -> stroke path strings in order (the plain variant of each character only)."""
+    """kanji -> stroke path strings in order (the plain variant of each character only).
+    Also fills PARTS: kanji -> the components KanjiVG marks inside it (for 部品で探す)."""
     ns = "{http://kanjivg.tagaini.net}"
     out: dict[str, list[str]] = {}
     with gzip.open(SOURCE, "rb") as fh:
@@ -138,6 +142,12 @@ def load_kanjivg() -> dict[str, list[str]]:
                 paths = [p for p in el.iter("path")]
                 paths.sort(key=lambda p: int(re.search(r"-s(\d+)$", p.get("id", "-s0")).group(1)))
                 out[ch] = [p.get("d", "") for p in paths]
+                parts: list[str] = []
+                for g in el.iter("g"):
+                    part = g.get(ns + "element", "")
+                    if part and part != ch and part not in parts:
+                        parts.append(part)
+                PARTS[ch] = parts
             el.clear()
     del ns
     return out
@@ -164,7 +174,7 @@ def main() -> int:
             for d in kvg[ch]:
                 pts = simplify(path_points(d), SIMPLIFY)
                 strokes.append([round(v, 1) for p in pts for v in p])
-            entries.append({"kanji": ch, "strokes": strokes})
+            entries.append({"kanji": ch, "strokes": strokes, "parts": PARTS.get(ch, [])})
         out = CONTENT / f"strokes_{stage}.json"
         text = "[\n" + ",\n".join(json.dumps(e, ensure_ascii=False, separators=(",", ":")) for e in entries) + "\n]\n"
         out.write_text(text, encoding="utf-8", newline="\n")
@@ -185,7 +195,7 @@ def main() -> int:
     entries = []
     for ch in extra:
         if ch in kvg:
-            entries.append({"kanji": ch, "strokes": [[round(v, 1) for p in simplify(path_points(d), SIMPLIFY) for v in p] for d in kvg[ch]]})
+            entries.append({"kanji": ch, "strokes": [[round(v, 1) for p in simplify(path_points(d), SIMPLIFY) for v in p] for d in kvg[ch]], "parts": PARTS.get(ch, [])})
     out = CONTENT / "strokes_extra.json"
     text = "[\n" + ",\n".join(json.dumps(e, ensure_ascii=False, separators=(",", ":")) for e in entries) + "\n]\n"
     out.write_text(text, encoding="utf-8", newline="\n")

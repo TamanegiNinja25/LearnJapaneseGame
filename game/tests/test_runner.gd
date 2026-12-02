@@ -35,6 +35,7 @@ const TESTS: Array[String] = [
 	"test_recommender_shuffle",
 	"test_update_check",
 	"test_stroke_match",
+	"test_kanji_recognizer",
 	"test_writing_progress",
 	"test_backup_restore",
 	"test_style_drills",
@@ -208,7 +209,11 @@ func test_mastery_sample_and_score() -> bool:
 	assert_near(s["perf"], 0.08, "one correct sample moves perf by alpha")
 	s = Mastery.apply_sample(s, 0.0, 1.5)
 	assert_near(s["perf"], 0.08 - 0.08 * 1.5 * 0.08, "weighted wrong sample")
-	assert_eq(Mastery.score({"perf": 0.82, "n": 90.0}, &"vocab", 0.6), 71, "GDD worked example")
+	assert_eq(Mastery.score({"perf": 0.82, "n": 90.0}, &"vocab", 0.6), 77, "GDD worked example (covw 0.25)")
+	assert_true(Mastery.score({"perf": 0.9, "n": 40.0}, &"vocab", 0.6) >= Mastery.score({"perf": 0.9, "n": 40.0}, &"reading", 0.0) - 10, "vocab with modest coverage paces close to reading")
+	assert_near(Mastery.inventory_coverage(100.0, 400), 0.5, "100 of a 400-word stage = half of the 50% target")
+	assert_near(Mastery.inventory_coverage(300.0, 400), 1.0, "coverage caps at the target")
+	assert_near(Mastery.inventory_coverage(0.0, 0), 1.0, "empty stage counts as covered")
 	assert_eq(Mastery.score({"perf": 1.0, "n": 15.0}, &"reading", 0.0), 50, "confidence halves at n=15")
 	assert_eq(Mastery.samples_for(&"listening"), {&"listening": 1.0, &"vocab": 0.2}, "listening weights")
 	assert_near(float(Mastery.samples_for(&"grammar_quiz", true)[&"grammar"]), 1.5, "assessment weight")
@@ -253,7 +258,7 @@ func test_word_rank_promotion() -> bool:
 		w = Mastery.word_correct(w, "rec")
 	for i in 2:
 		w = Mastery.word_correct(w, "rcl")
-	assert_eq(w["rank"], Mastery.Rank.LEARNED, "rec>=4 & rcl>=2 -> Learned")
+	assert_eq(w["rank"], Mastery.Rank.LEARNED, "rec>=3 & rcl>=2 -> Learned")
 	var jump := {"rank": Mastery.Rank.FAMILIAR, "rec": 9, "rcl": 9, "use": 9, "box": 8, "streak": 9, "lapses": 0, "due": 0}
 	assert_eq(Mastery.promoted_rank(jump), Mastery.Rank.LEARNED, "promotion capped at one rank")
 	return true
@@ -457,6 +462,29 @@ func test_stroke_match() -> bool:
 	assert_eq(StrokeMatch.resample(first, 10).size(), 10, "resample count")
 	assert_true(absf(StrokeMatch.length(StrokeMatch.resample(first, 40)) - StrokeMatch.length(first)) < 2.0, "resampling keeps the length")
 	assert_eq(StrokeMatch.to_box(PackedVector2Array([Vector2(218, 109)]), 218.0)[0], Vector2(109, 54.5), "pad -> box")
+	return true
+
+
+func test_kanji_recognizer() -> bool:
+	var models: Dictionary = content.stroke_models()
+	# Draw each test character small, off-centre and a little shaky, as on a phone.
+	for ch in ["日", "国", "休", "語", "あ", "カ"]:
+		var drawn: Array = []
+		for st: PackedVector2Array in content.strokes(ch):
+			var moved := PackedVector2Array()
+			for i in st.size():
+				moved.append(st[i] * 0.6 + Vector2(30, 12) + Vector2(1.5 * sin(i * 1.7), 1.2 * cos(i)))
+			drawn.append(moved)
+		var top := KanjiRecognizer.rank(drawn, models, 5)
+		assert_true(ch in top, "%s is among the top 5 matches (got %s)" % [ch, "".join(top)])
+		assert_eq(top[0], ch, "%s is the best match" % ch)
+	var partial: Array = [content.strokes("日")[0]]
+	assert_true(not KanjiRecognizer.rank(partial, models, 10).is_empty(), "candidates appear after one stroke")
+	assert_true(KanjiRecognizer.rank([], models, 10).is_empty(), "nothing drawn, nothing ranked")
+	var found := KanjiRecognizer.with_parts(["亻", "木"], content.parts_index(), {"休": 6, "体": 7})
+	assert_true("休" in found and "体" in found, "亻 + 木 finds 休 and 体")
+	assert_eq(found[0], "休", "fewest strokes first")
+	assert_true(KanjiRecognizer.with_parts([], content.parts_index(), {}).is_empty(), "no parts, no results")
 	return true
 
 
@@ -680,9 +708,11 @@ func test_progress_study_budget_and_review() -> bool:
 	for e in content.stage_items("vocab", &"N5"):
 		if progress.study_word(e["id"]):
 			studied += 1
-		if studied > 30:
+		if studied > 60:
 			break
-	assert_eq(studied, budget, "daily new-word budget enforced")
+	assert_true(studied >= progress.BUDGET_MIN and studied <= budget, "studied within today's budget (%d of %d)" % [studied, budget])
+	assert_eq(progress.budget_left(), 0, "budget used up")
+	assert_true(budget >= progress.BUDGET_MIN, "at least the minimum daily budget")
 	clock[0] += 86400
 	assert_true(progress.budget_left() > 0, "budget resets the next day")
 	return true

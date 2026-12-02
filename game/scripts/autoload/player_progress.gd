@@ -22,9 +22,11 @@ enum EnglishMode { JAPANESE_ONLY, EXPLANATIONS, TRANSLATIONS, BILINGUAL }
 const STAGE_ENGLISH := {&"N5": EnglishMode.TRANSLATIONS, &"N4": EnglishMode.TRANSLATIONS, &"N3": EnglishMode.EXPLANATIONS,
 	&"N2": EnglishMode.EXPLANATIONS, &"N1": EnglishMode.JAPANESE_ONLY, &"MASTERY": EnglishMode.JAPANESE_ONLY}
 
-## New-word budget (GDD §13 question 8, resolved): base 10, +5 when recent review accuracy is
-## high and the pile is small, -5 when the pile is large.
-const BUDGET_BASE := 10
+## New-word budget (GDD §13 question 8; raised 2026-12-02): base 25, +10 when recent review
+## accuracy is high and the pile is small, -10 when the pile is large, never below 15.
+const BUDGET_BASE := 25
+const BUDGET_BONUS := 10
+const BUDGET_MIN := 15
 
 var stage: StringName = &"N5"
 var xp: int = 0
@@ -162,25 +164,32 @@ func coverage(skill: StringName) -> float:
 			var pool := ContentDB.stage_items("vocab", stage)
 			if pool.is_empty():
 				return 1.0
-			var n := 0
+			var credit := 0.0
 			for e in pool:
-				if rank_of(e["id"]) >= Mastery.Rank.LEARNED:
-					n += 1
-			return float(n) / pool.size()
+				var r := rank_of(e["id"])
+				if r >= Mastery.Rank.LEARNED:
+					credit += 1.0
+				elif r == Mastery.Rank.FAMILIAR:
+					credit += Mastery.FAMILIAR_CREDIT
+			return Mastery.inventory_coverage(credit, pool.size())
 		&"kanji":
 			var chars := ContentDB.stage_items("kanji", stage)
 			if chars.is_empty():
 				return 1.0
-			var learned_chars := {}
+			# A kanji counts fully when a Learned word uses it or it was written cleanly from
+			# memory; half when it only appears in Familiar words.
+			var best := {}
 			for id: String in words:
-				if int(words[id]["rank"]) >= Mastery.Rank.LEARNED:
+				var r := int(words[id]["rank"])
+				var c := 1.0 if r >= Mastery.Rank.LEARNED else (Mastery.FAMILIAR_CREDIT if r == Mastery.Rank.FAMILIAR else 0.0)
+				if c > 0.0:
 					for ch in ContentDB.word(id).get("kanji", []):
-						learned_chars[ch] = true
-			var n := 0
+						best[ch] = maxf(float(best.get(ch, 0.0)), c)
+			var credit := 0.0
 			for k in chars:
-				if learned_chars.has(k["kanji"]):
-					n += 1
-			return float(n) / chars.size()
+				var ch: String = k["kanji"]
+				credit += 1.0 if writing_clean(ch) > 0 else float(best.get(ch, 0.0))
+			return Mastery.inventory_coverage(credit, chars.size())
 		&"writing":
 			var chars := ContentDB.stage_items("kanji", stage)
 			if chars.is_empty():
@@ -311,11 +320,11 @@ func new_word_budget() -> int:
 	var budget := BUDGET_BASE
 	var due := due_count()
 	var acc := review_accuracy()
-	if acc >= 0.85 and due < 20:
-		budget += 5
-	if due >= 40:
-		budget -= 5
-	return maxi(5, budget)
+	if acc >= 0.85 and due < 30:
+		budget += BUDGET_BONUS
+	if due >= 60:
+		budget -= BUDGET_BONUS
+	return maxi(BUDGET_MIN, budget)
 
 
 func budget_left() -> int:

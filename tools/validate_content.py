@@ -124,6 +124,8 @@ def check_strokes(data, name: str) -> None:
             continue
         if not k["strokes"]:
             err(f"{where}: no strokes")
+        if "parts" in k and (not isinstance(k["parts"], list) or not all(isinstance(x, str) for x in k["parts"])):
+            err(f"{where}.parts: must be a list of characters")
         for j, s in enumerate(k["strokes"]):
             if not isinstance(s, list) or len(s) < 4 or len(s) % 2:
                 err(f"{where}.strokes[{j}]: needs an even number of coordinates, at least two points")

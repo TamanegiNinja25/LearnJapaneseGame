@@ -1,12 +1,19 @@
 extends ScreenBase
 ## 辞書: searchable word list (unlocked stages, filter by level) and the entry card (concept §5).
 ## Opening an entry discovers the word; 学習する adds it to reviews within the daily budget.
+## Besides typing, a word can be searched by handwriting a character (書いて探す, ranked by
+## KanjiRecognizer), by building a kanji from its components (部品で探す) or by speaking
+## (話して探す, Android speech recognition).
 
 var _list: ItemList
 var _entry_box: VBoxContainer
 var _results: Array[Dictionary] = []
 var _level := ""   # "" = all unlocked stages
 var _query := ""
+var _search: LineEdit
+var _pad: WritingPad
+var _candidates: HFlowContainer
+var _picked_parts: Array = []
 
 
 func _ready() -> void:
@@ -23,6 +30,7 @@ func _ready() -> void:
 	root.add_child(left)
 	left.add_child(UITheme.ja("{辞書|じしょ}", UITheme.SIZE_H1))
 	var search := LineEdit.new()
+	_search = search
 	search.placeholder_text = "さがす / search (romaji ok)"
 	search.text = String(args.get("query", ""))
 	_query = search.text
@@ -30,6 +38,20 @@ func _ready() -> void:
 		_query = t
 		_refresh_list())
 	left.add_child(search)
+	var tools := HFlowContainer.new()
+	tools.add_theme_constant_override("h_separation", 8)
+	tools.add_theme_constant_override("v_separation", 8)
+	left.add_child(tools)
+	var write := UITheme.button("書いて探す", false)
+	write.pressed.connect(_show_handwriting)
+	tools.add_child(write)
+	var parts := UITheme.button("部品で探す", false)
+	parts.pressed.connect(_show_parts)
+	tools.add_child(parts)
+	if SpeechInput.available():
+		var mic := MicButton.new("● 話して探す")
+		mic.heard.connect(func(heard: Array[String]) -> void: _set_query(heard[0]))
+		tools.add_child(mic)
 	var levels := OptionButton.new()
 	levels.add_item("すべて")
 	var unlocked: Array[StringName] = []
@@ -119,6 +141,171 @@ func _refresh_list() -> void:
 		var rd: String = "　" + e["reading"] if e["headword"] != e["reading"] else ""
 		var gloss := "  — " + ExamBuilder._short_gloss(e["english"]) if Progress.show_english() else ""
 		_list.add_item("%s %s%s%s" % [marker, e["headword"], rd, gloss])
+
+
+func _set_query(text: String) -> void:
+	_search.text = text
+	_query = text
+	_search.caret_column = text.length()
+	_refresh_list()
+	if not _results.is_empty():
+		_list.select(0)
+
+
+## Add a found character to the search box (handwriting and component search).
+func _append_char(ch: String) -> void:
+	_set_query(_search.text + ch)
+
+
+func _tool_card(markup: String, english: String) -> VBoxContainer:
+	ScreenBase.clear(_entry_box)
+	var card := UITheme.card()
+	_entry_box.add_child(card)
+	var v := UITheme.vbox(12)
+	card.add_child(v)
+	v.add_child(ScreenBase.ja_en(markup, english, UITheme.SIZE_H2))
+	return v
+
+
+func _char_button(ch: String) -> Button:
+	var b := Button.new()
+	b.text = ch
+	b.custom_minimum_size = Vector2(64, 64)
+	b.add_theme_font_override("font", UITheme.font(500))
+	b.add_theme_font_size_override("font_size", 32)
+	UITheme.set_tile(b)
+	b.pressed.connect(_append_char.bind(ch))
+	return b
+
+
+# ---------------------------------------------------------------- 書いて探す
+
+func _show_handwriting() -> void:
+	var v := _tool_card("{書|か}いて{探|さが}す", "Write a character to search")
+	if Progress.show_explanations():
+		v.add_child(UITheme.en("Write one character in stroke order, then tap the match to add it to the search. Repeat for the next character.", UITheme.SIZE_LABEL))
+	var row := UITheme.hbox(UITheme.GAP)
+	v.add_child(row)
+	_pad = WritingPad.new()
+	_pad.free_mode = true
+	_pad.custom_minimum_size = Vector2(300, 300)
+	_pad.size_flags_horizontal = Control.SIZE_SHRINK_BEGIN
+	_pad.stroke_drawn.connect(func(_p: PackedVector2Array) -> void: _update_candidates())
+	row.add_child(_pad)
+	var side := UITheme.vbox(8)
+	side.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	row.add_child(side)
+	_candidates = HFlowContainer.new()
+	_candidates.add_theme_constant_override("h_separation", 8)
+	_candidates.add_theme_constant_override("v_separation", 8)
+	side.add_child(_candidates)
+	var buttons := HFlowContainer.new()
+	buttons.add_theme_constant_override("h_separation", 8)
+	side.add_child(buttons)
+	var undo := UITheme.button("戻す", false)
+	undo.pressed.connect(func() -> void:
+		_pad.undo_free()
+		_update_candidates())
+	buttons.add_child(undo)
+	var clear := UITheme.button("消す", false)
+	clear.pressed.connect(func() -> void:
+		_pad.clear_free()
+		_update_candidates())
+	buttons.add_child(clear)
+	_update_candidates()
+
+
+func _update_candidates() -> void:
+	ScreenBase.clear(_candidates)
+	if _pad.free_strokes.is_empty():
+		_candidates.add_child(UITheme.ja("{字|じ}を１つ{書|か}いてください。", UITheme.SIZE_LABEL, UITheme.TEXT_SECONDARY))
+		return
+	for ch in KanjiRecognizer.rank(_pad.free_strokes, ContentDB.stroke_models(), 10):
+		var b := _char_button(ch)
+		b.pressed.connect(func() -> void:
+			_pad.clear_free()
+			_update_candidates())
+		_candidates.add_child(b)
+
+
+# ---------------------------------------------------------------- 部品で探す
+
+func _show_parts() -> void:
+	_picked_parts = []
+	_render_parts()
+
+
+## Components that appear in at least 3 of the unlocked stages' kanji, by stroke count.
+func _common_parts() -> Array:
+	var count := {}
+	for k in ContentDB.unlocked_items("kanji", Progress.stage):
+		for p in ContentDB.kanji_parts(k["kanji"]):
+			count[p] = int(count.get(p, 0)) + 1
+	var out: Array = []
+	for p: String in count:
+		if int(count[p]) >= 3:
+			out.append(p)
+	out.sort_custom(func(a: String, b: String) -> bool:
+		var sa := ContentDB.strokes(a).size()
+		var sb := ContentDB.strokes(b).size()
+		return sa < sb if sa != sb else a < b)
+	return out
+
+
+func _render_parts() -> void:
+	var v := _tool_card("{部品|ぶひん}で{探|さが}す", "Build a kanji from its parts")
+	if Progress.show_explanations():
+		v.add_child(UITheme.en("Tap the parts you can see in the kanji (for 休: 亻 and 木). Matching kanji appear below; tap one to add it to the search.", UITheme.SIZE_LABEL))
+	var unlocked := {}
+	for k in ContentDB.unlocked_items("kanji", Progress.stage):
+		unlocked[k["kanji"]] = true
+	var parts_of := {}
+	var strokes := {}
+	for ch: String in ContentDB.parts_index():
+		if unlocked.has(ch):
+			parts_of[ch] = ContentDB.kanji_parts(ch)
+			strokes[ch] = ContentDB.strokes(ch).size()
+	var found := KanjiRecognizer.with_parts(_picked_parts, parts_of, strokes)
+	# Only parts that still lead somewhere stay tappable.
+	var reachable := {}
+	if not _picked_parts.is_empty():
+		for ch in found:
+			for p in parts_of[ch]:
+				reachable[p] = true
+	var palette := HFlowContainer.new()
+	palette.add_theme_constant_override("h_separation", 6)
+	palette.add_theme_constant_override("v_separation", 6)
+	v.add_child(palette)
+	for p: String in _common_parts():
+		var b := Button.new()
+		b.text = p
+		b.custom_minimum_size = Vector2(52, 52)
+		b.add_theme_font_size_override("font_size", 26)
+		var picked := p in _picked_parts
+		if picked:
+			UITheme.set_tile(b, UITheme.PRIMARY_TINT, UITheme.PRIMARY)
+		else:
+			UITheme.set_tile(b)
+			b.disabled = not _picked_parts.is_empty() and not reachable.has(p)
+		b.pressed.connect(func() -> void:
+			if p in _picked_parts:
+				_picked_parts.erase(p)
+			else:
+				_picked_parts.append(p)
+			_render_parts())
+		palette.add_child(b)
+	if _picked_parts.is_empty():
+		return
+	v.add_child(UITheme.ja("{見|み}つかった{漢字|かんじ}：%d" % found.size(), UITheme.SIZE_LABEL, UITheme.TEXT_SECONDARY))
+	var results := HFlowContainer.new()
+	results.add_theme_constant_override("h_separation", 8)
+	results.add_theme_constant_override("v_separation", 8)
+	v.add_child(results)
+	for ch in found.slice(0, 40):
+		results.add_child(_char_button(ch))
+	var reset := UITheme.button("やり直す", false)
+	reset.pressed.connect(_show_parts)
+	v.add_child(reset)
 
 
 func _on_selected(index: int) -> void:

@@ -196,20 +196,20 @@ score_k = round(100 · (covw_k · cov_k + (1 − covw_k) · perf_k · confidence
 
 | Skill | covw | cov definition (current stage inventory) |
 |---|---|---|
-| 語彙 | 0.5 | share of stage words at rank ≥ Learned |
-| 漢字 | 0.5 | share of stage kanji appearing in ≥ 1 word at rank ≥ Learned |
+| 語彙 | 0.25 | (Learned words + ½ × Familiar words) ÷ (50% of the stage's words), capped at 1 |
+| 漢字 | 0.25 | (kanji in a Learned word or written cleanly from memory + ½ × kanji only in Familiar words) ÷ (50% of the stage's kanji), capped at 1 |
 | 文法 | 0.5 | share of stage grammar points with ≥ 3 correct answers |
 | 読解 | 0 | — |
 | 会話 | 0 | — |
 | 聴解 | 0 | — |
 | 書き | 0.5 | share of stage kanji written from memory with no mistake at least once |
 
-書き (writing, added 2026-11-19) is optional like 聴解 before N4: it is in no gate, so it never
-blocks an exam. Its samples come from the writing pad (§10.3): tracing `{書き: 0.5}`, writing
-from memory `{書き: 1.0, 漢字: 0.3}`, with c = 1 for no mistakes, 0.5 for up to 1 + strokes/5
-mistakes, else 0. XP: 5 per traced kanji, 15 per kanji written from memory (scaled by c).
+Pacing (2026-12-02): 語彙 and 漢字 used to take half their score from coverage of the whole stage
+inventory (772 N5 words), which kept them far behind 読解 and 会話. They now lean on performance
+like those skills: coverage weighs 0.25 and is measured against half the inventory, with Familiar
+items counting half. The rest of the inventory is still taught and reviewed.
 
-Worked example: 語彙 with 420/700 words Learned (cov 0.6), perf 0.82, n 90 → 100·(0.3 + 0.5·0.82·1) = 71.
+Worked example: 語彙 with cov 0.6, perf 0.82, n 90 → 100·(0.25·0.6 + 0.75·0.82·1) = 77.
 
 The EMA means a skill score drifts down toward recent performance if the player only does easy
 items; `α = 0.08` ≈ the last ~25 samples dominate. Samples carry `w = 1.5` from assessments.
@@ -258,6 +258,9 @@ Rules:
 
 ### 5.5 XP, levels and daily quests (participation track)
 
+Daily new-word budget (辞書 › 学習する): 25 a day, +10 while review accuracy is ≥ 85% and fewer
+than 30 reviews are due, −10 when 60 or more are due, never below 15.
+
 XP never substitutes for a gate. Level = `floor((1 + sqrt(1 + XP / 125)) / 2)` (i.e. level L
 needs 500·L·(L−1) cumulative XP: L2 at 1 000, L5 at 10 000, L10 at 45 000).
 
@@ -288,7 +291,7 @@ meaning, or kanji form → reading), `rcl` (recall: meaning/English → JP, or k
 | 0 Unseen | default |
 | 1 Discovered | entry opened or the word appeared in any activity |
 | 2 Familiar | `rec ≥ 2` |
-| 3 Learned | `rec ≥ 4` and `rcl ≥ 2` |
+| 3 Learned | `rec ≥ 3` and `rcl ≥ 2` |
 | 4 Proficient | `rcl ≥ 4` and `use ≥ 2` and `box ≥ 4` (interval ≥ 7 d) |
 | 5 Mastered | `use ≥ 4` and `box ≥ 6` (interval ≥ 30 d) and `streak ≥ 6` |
 
@@ -328,10 +331,10 @@ Pick the dimension with the lowest counter among those unlocked for the rank, ti
 | Rank | Unlocked question types |
 |---|---|
 | Discovered, Familiar | recognition (meaning choice from 4), kanji reading if headword has kanji |
-| Learned, or rec ≥ 4 | + recall (choose the Japanese from 4, or type kana at box ≥ 3) |
+| Learned, or rec ≥ 3 | + recall (choose the Japanese from 4, or type kana at box ≥ 3) |
 | Proficient, Mastered, or rcl ≥ 4 | + usage (fill the word into a cloze example from 4 tiles), example reading quiz |
 
-Recall unlocks at `rec ≥ 4`, not at rank Learned: Learned itself needs `rcl ≥ 2`, so gating recall
+Recall unlocks at `rec ≥ 3`, not at rank Learned: Learned itself needs `rcl ≥ 2`, so gating recall
 on the rank would make Learned unreachable from reviews. Usage unlocks at `rcl ≥ 4` for the same
 reason (Proficient needs `use ≥ 2`).
 
@@ -474,6 +477,19 @@ Two drills about how Japanese sounds, built by `StyleDrills`:
   explanation. Activity `naturalness` → `{会話: 0.8, 文法: 0.2}`, 10 XP.
 
 Rounds are 10 questions from the unlocked stages.
+
+### 9.7 Dictionary search tools
+
+Besides typing (kana, kanji, romaji, English), 辞書 offers three ways to enter a word:
+
+- **書いて探す:** write one character on a free-drawing pad; `KanjiRecognizer.rank` compares the
+  strokes in order with every character's KanjiVG strokes (both scaled to their bounding box,
+  12 points per stroke, ±2 strokes allowed, 22 units per missing/extra stroke) and shows the 10
+  closest. Tapping one appends it to the search; repeat for the next character.
+- **部品で探す:** tap components (KanjiVG elements, baked as `parts` in the stroke files; parts in
+  ≥ 3 unlocked kanji, ordered by stroke count). Kanji containing every chosen part appear, fewest
+  strokes first; parts that cannot lead to a match are disabled.
+- **話して探す (Android):** speak the word; the recogniser's best guess fills the search box.
 
 ### 9.6 Speaking (Android speech recognition)
 
@@ -626,6 +642,13 @@ level. Free composition from a situation joins the sentence builder.
 the KayKit low-poly packs (Adventurers, Dungeon, Forest Nature, Skeletons — CC0) with the
 Quaternius Universal Animation Library (CC0) for characters; all recorded in the credits screen.
 The seven Phase 1 screens become in-world interactions (dictionary at the 図書館, scenarios with NPCs).
+
+**AI conversation partner (planned, requested 2026-12-02).** Free, casual conversation with an AI
+that talks like a person while teaching: it adapts to the player's level and known words, keeps
+replies short and natural, corrects mistakes gently after each turn, and can switch to English
+help. Speech in (Android recogniser) and out (TTS) make it a spoken conversation. It needs an
+online language model, so it would be an opt-in mode with its own privacy note; options are a
+player-supplied API key (no server) or a small server with a subscription.
 
 **NPC registers by location.** Each NPC carries a register tag (§8.2): friends casual, elders
 distinct patterns, staff polite, teachers didactic, professionals formal. The same intent spoken

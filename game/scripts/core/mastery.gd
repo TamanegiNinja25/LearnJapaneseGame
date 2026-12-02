@@ -46,7 +46,14 @@ const EXAM_PASS_XP := 1000
 const ALPHA := 0.08
 const CONFIDENCE_SAMPLES := 30.0
 ## Coverage weight per skill: inventory skills blend coverage 50/50 with performance.
-const COVERAGE_WEIGHT := {&"vocab": 0.5, &"kanji": 0.5, &"grammar": 0.5, &"reading": 0.0, &"listening": 0.0, &"conversation": 0.0, &"writing": 0.5}
+## Vocabulary and kanji lean on performance (like reading and conversation) and use coverage of
+## part of the stage inventory, so they move at a similar pace (paced 2026-12-02).
+const COVERAGE_WEIGHT := {&"vocab": 0.25, &"kanji": 0.25, &"grammar": 0.5, &"reading": 0.0, &"listening": 0.0, &"conversation": 0.0, &"writing": 0.5}
+## Share of a stage's words / kanji that counts as full coverage for 語彙 and 漢字. The rest of the
+## inventory is still taught; it just is not required to fill the bar.
+const COVERAGE_TARGET := 0.5
+## Credit a Familiar word (or a kanji seen only in Familiar words) gives toward coverage.
+const FAMILIAR_CREDIT := 0.5
 ## A grammar point counts as covered after this many correct answers.
 const GRAMMAR_COVERED_AT := 3
 ## Assessment samples weigh more than practice samples.
@@ -194,6 +201,14 @@ static func writing_correctness(mistakes: int, stroke_count: int) -> float:
 	return 0.0
 
 
+## Coverage from credit points (Learned = 1, Familiar = FAMILIAR_CREDIT) over a pool of
+## [param size] items, where COVERAGE_TARGET of the pool counts as full.
+static func inventory_coverage(credit: float, size: int) -> float:
+	if size <= 0:
+		return 1.0
+	return clampf(credit / (size * COVERAGE_TARGET), 0.0, 1.0)
+
+
 static func level_for_xp(xp: int) -> int:
 	return int(floor((1.0 + sqrt(1.0 + float(xp) / 125.0)) / 2.0))
 
@@ -223,7 +238,7 @@ static func promoted_rank(word: Dictionary) -> int:
 	var earned := Rank.DISCOVERED
 	if rec >= 2:
 		earned = Rank.FAMILIAR
-	if rec >= 4 and rcl >= 2:
+	if rec >= 3 and rcl >= 2:
 		earned = Rank.LEARNED
 	if rcl >= 4 and use >= 2 and box >= 4:
 		earned = Rank.PROFICIENT
