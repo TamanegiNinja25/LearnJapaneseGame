@@ -11,6 +11,10 @@ Output
 game/content/strokes_<stage>.json   [{"kanji": "日", "strokes": [[x0, y0, x1, y1, ...], ...], "parts": ["口"]}]
 game/content/strokes_extra.json     the same for every hiragana and katakana, ー and 々, and any
                                     kanji used in a word but on no stage list (word writing)
+game/content/parts.json             {"亻": 2, ...}: stroke count of every part used above (部品で探す)
+
+"parts" keeps only components a learner can pick: ones KanjiVG can draw on their own, with two
+or more strokes (single strokes such as 丿 or 一 match hundreds of kanji and help nobody).
 
 Coordinates are KanjiVG's 109 x 109 box, one decimal. Strokes are in writing order and each
 runs in the direction it is written. Curves are sampled, then simplified (Ramer-Douglas-Peucker)
@@ -158,6 +162,14 @@ def main() -> int:
         print(f"missing {SOURCE}; download kanjivg-<date>.xml.gz from the KanjiVG releases", file=sys.stderr)
         return 1
     kvg = load_kanjivg()
+    used_parts: dict[str, int] = {}
+
+    def parts_of(ch: str) -> list[str]:
+        keep = [p for p in PARTS.get(ch, []) if p in kvg and len(kvg[p]) >= 2]
+        for p in keep:
+            used_parts[p] = len(kvg[p])
+        return keep
+
     missing: list[str] = []
     total = 0
     for stage in STAGES:
@@ -174,7 +186,7 @@ def main() -> int:
             for d in kvg[ch]:
                 pts = simplify(path_points(d), SIMPLIFY)
                 strokes.append([round(v, 1) for p in pts for v in p])
-            entries.append({"kanji": ch, "strokes": strokes, "parts": PARTS.get(ch, [])})
+            entries.append({"kanji": ch, "strokes": strokes, "parts": parts_of(ch)})
         out = CONTENT / f"strokes_{stage}.json"
         text = "[\n" + ",\n".join(json.dumps(e, ensure_ascii=False, separators=(",", ":")) for e in entries) + "\n]\n"
         out.write_text(text, encoding="utf-8", newline="\n")
@@ -195,11 +207,14 @@ def main() -> int:
     entries = []
     for ch in extra:
         if ch in kvg:
-            entries.append({"kanji": ch, "strokes": [[round(v, 1) for p in simplify(path_points(d), SIMPLIFY) for v in p] for d in kvg[ch]], "parts": PARTS.get(ch, [])})
+            entries.append({"kanji": ch, "strokes": [[round(v, 1) for p in simplify(path_points(d), SIMPLIFY) for v in p] for d in kvg[ch]], "parts": parts_of(ch)})
     out = CONTENT / "strokes_extra.json"
     text = "[\n" + ",\n".join(json.dumps(e, ensure_ascii=False, separators=(",", ":")) for e in entries) + "\n]\n"
     out.write_text(text, encoding="utf-8", newline="\n")
     print(f"{out.name}: {len(entries)} characters, {len(text) // 1024} KB")
+    out = CONTENT / "parts.json"
+    out.write_text(json.dumps(dict(sorted(used_parts.items())), ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8", newline="\n")
+    print(f"{out.name}: {len(used_parts)} parts")
     print(f"{total} kanji baked" + (f"; no KanjiVG data for {''.join(missing)}" if missing else ""))
     return 0
 

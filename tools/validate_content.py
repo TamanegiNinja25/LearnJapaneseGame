@@ -290,6 +290,8 @@ def kind_of(name: str) -> tuple[str, str | None]:
         return "kana", None
     if name == "strokes_extra.json":
         return "strokes", None
+    if name == "parts.json":
+        return "parts", None
     # An optional _suffix lets several files share a kind and stage (grammar_n5_verbs.json).
     m = re.fullmatch(r"(vocab|kanji|strokes|rewrites|grammar|sentences|scenarios|passages|anchors)_(n5|n4|n3|n2|n1|mastery)(?:_[a-z0-9]+)?\.json", name)
     if not m:
@@ -314,6 +316,10 @@ def validate(content: Path, only: str | None) -> None:
             continue
         if kind == "unknown":
             warnings.append(f"{path.name}: unknown content file, skipped")
+            continue
+        if kind == "parts":
+            if not isinstance(data, dict) or not all(isinstance(k, str) and isinstance(n, int) and n >= 2 for k, n in data.items()):
+                err(f"{path.name}: expected {{part: stroke count >= 2}}")
             continue
         if kind != "kana" and not isinstance(data, list):
             err(f"{path.name}: expected a JSON array")

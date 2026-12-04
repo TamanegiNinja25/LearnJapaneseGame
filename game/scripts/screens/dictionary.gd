@@ -14,6 +14,7 @@ var _search: LineEdit
 var _pad: WritingPad
 var _candidates: HFlowContainer
 var _picked_parts: Array = []
+const PARTS_CAP := 90  # parts offered before the first pick
 
 
 func _ready() -> void:
@@ -242,23 +243,6 @@ func _show_parts() -> void:
 	_render_parts()
 
 
-## Components that appear in at least 3 of the unlocked stages' kanji, by stroke count.
-func _common_parts() -> Array:
-	var count := {}
-	for k in ContentDB.unlocked_items("kanji", Progress.stage):
-		for p in ContentDB.kanji_parts(k["kanji"]):
-			count[p] = int(count.get(p, 0)) + 1
-	var out: Array = []
-	for p: String in count:
-		if int(count[p]) >= 3:
-			out.append(p)
-	out.sort_custom(func(a: String, b: String) -> bool:
-		var sa := ContentDB.strokes(a).size()
-		var sb := ContentDB.strokes(b).size()
-		return sa < sb if sa != sb else a < b)
-	return out
-
-
 func _render_parts() -> void:
 	var v := _tool_card("{部品|ぶひん}で{探|さが}す", "Build a kanji from its parts")
 	if Progress.show_explanations():
@@ -273,27 +257,40 @@ func _render_parts() -> void:
 			parts_of[ch] = ContentDB.kanji_parts(ch)
 			strokes[ch] = ContentDB.strokes(ch).size()
 	var found := KanjiRecognizer.with_parts(_picked_parts, parts_of, strokes)
-	# Only parts that still lead somewhere stay tappable.
-	var reachable := {}
+	# Matches above the palette, so they show without scrolling.
 	if not _picked_parts.is_empty():
-		for ch in found:
-			for p in parts_of[ch]:
-				reachable[p] = true
+		v.add_child(UITheme.ja("{見|み}つかった{漢字|かんじ}：%d" % found.size(), UITheme.SIZE_LABEL, UITheme.TEXT_SECONDARY))
+		var results := HFlowContainer.new()
+		results.add_theme_constant_override("h_separation", 8)
+		results.add_theme_constant_override("v_separation", 8)
+		v.add_child(results)
+		for ch in found.slice(0, 20):  # pick another part to narrow a long list
+			results.add_child(_char_button(ch))
+		var reset := UITheme.button("やり直す", false)
+		reset.pressed.connect(_show_parts)
+		v.add_child(reset)
+	var part_strokes := ContentDB.part_strokes()
 	var palette := HFlowContainer.new()
 	palette.add_theme_constant_override("h_separation", 6)
 	palette.add_theme_constant_override("v_separation", 6)
 	v.add_child(palette)
-	for p: String in _common_parts():
+	# Grouped by stroke count, like the radical table of a paper dictionary.
+	var group := 0
+	for p: String in KanjiRecognizer.part_palette(_picked_parts, parts_of, part_strokes, PARTS_CAP):
+		var n := int(part_strokes[p])
+		if n != group:
+			group = n
+			var head := UITheme.ja("%d{画|かく}" % n, UITheme.SIZE_CAPTION, UITheme.TEXT_SECONDARY)
+			head.custom_minimum_size = Vector2(44, 52)
+			palette.add_child(head)
 		var b := Button.new()
 		b.text = p
 		b.custom_minimum_size = Vector2(52, 52)
 		b.add_theme_font_size_override("font_size", 26)
-		var picked := p in _picked_parts
-		if picked:
+		if p in _picked_parts:
 			UITheme.set_tile(b, UITheme.PRIMARY_TINT, UITheme.PRIMARY)
 		else:
 			UITheme.set_tile(b)
-			b.disabled = not _picked_parts.is_empty() and not reachable.has(p)
 		b.pressed.connect(func() -> void:
 			if p in _picked_parts:
 				_picked_parts.erase(p)
@@ -301,18 +298,6 @@ func _render_parts() -> void:
 				_picked_parts.append(p)
 			_render_parts())
 		palette.add_child(b)
-	if _picked_parts.is_empty():
-		return
-	v.add_child(UITheme.ja("{見|み}つかった{漢字|かんじ}：%d" % found.size(), UITheme.SIZE_LABEL, UITheme.TEXT_SECONDARY))
-	var results := HFlowContainer.new()
-	results.add_theme_constant_override("h_separation", 8)
-	results.add_theme_constant_override("v_separation", 8)
-	v.add_child(results)
-	for ch in found.slice(0, 40):
-		results.add_child(_char_button(ch))
-	var reset := UITheme.button("やり直す", false)
-	reset.pressed.connect(_show_parts)
-	v.add_child(reset)
 
 
 func _on_selected(index: int) -> void:

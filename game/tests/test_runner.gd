@@ -487,6 +487,19 @@ func test_kanji_recognizer() -> bool:
 	assert_true("休" in found and "体" in found, "亻 + 木 finds 休 and 体")
 	assert_eq(found[0], "休", "fewest strokes first")
 	assert_true(KanjiRecognizer.with_parts([], content.parts_index(), {}).is_empty(), "no parts, no results")
+	# Palette: common parts first, by stroke count; after a pick only parts that still narrow it.
+	var ps: Dictionary = content.part_strokes()
+	assert_true(ps.get("亻", 0) == 2 and not ps.has("丿"), "parts.json has 亻 (2 strokes) and no single strokes")
+	var toy := {"休": ["亻", "木"], "体": ["亻", "木", "本"], "林": ["木"], "村": ["木", "寸"], "話": ["言", "舌"]}
+	var toy_strokes := {"亻": 2, "木": 4, "本": 5, "寸": 3, "言": 7, "舌": 6}
+	var first := KanjiRecognizer.part_palette([], toy, toy_strokes, 10)
+	assert_eq("".join(first), "亻木", "before a pick: parts in two or more kanji, fewest strokes first")
+	assert_eq("".join(KanjiRecognizer.part_palette([], toy, toy_strokes, 1)), "木", "the cap keeps the most used")
+	var after := KanjiRecognizer.part_palette(["亻"], toy, toy_strokes, 1)
+	assert_eq("".join(after), "亻木本", "after 亻: the parts of 休 and 体 only, even past the cap")
+	var real := KanjiRecognizer.part_palette([], content.parts_index(), ps, 90)
+	assert_eq(real.size(), 90, "the real palette is capped")
+	assert_true("亻" in real and "口" in real and "氵" in real, "common radicals are offered")
 	return true
 
 

@@ -95,3 +95,28 @@ static func with_parts(parts: Array, parts_of: Dictionary, stroke_count: Diction
 		var b := int(stroke_count.get(y, 99))
 		return a < b if a != b else x < y)
 	return out
+
+
+## The parts to offer in 部品で探す, fewest strokes first. Before anything is picked: the
+## [param cap] parts used by the most kanji (at least two). After a pick: every part of the
+## kanji still matching, so rarer parts appear once they can narrow the search.
+## [param part_strokes] maps part -> stroke count.
+static func part_palette(picked: Array, parts_of: Dictionary, part_strokes: Dictionary, cap: int) -> Array[String]:
+	var count := {}
+	var pool: Array = parts_of.keys() if picked.is_empty() else with_parts(picked, parts_of, {})
+	for ch: String in pool:
+		for p: String in parts_of[ch]:
+			count[p] = int(count.get(p, 0)) + 1
+	var out: Array[String] = []
+	for p: String in count:
+		if part_strokes.has(p) and (not picked.is_empty() or int(count[p]) >= 2):
+			out.append(p)
+	if picked.is_empty() and out.size() > cap:
+		out.sort_custom(func(x: String, y: String) -> bool:
+			return int(count[x]) > int(count[y]) if count[x] != count[y] else x < y)
+		out = out.slice(0, cap)
+	out.sort_custom(func(x: String, y: String) -> bool:
+		var a := int(part_strokes[x])
+		var b := int(part_strokes[y])
+		return a < b if a != b else x < y)
+	return out

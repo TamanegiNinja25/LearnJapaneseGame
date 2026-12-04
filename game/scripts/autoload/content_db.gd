@@ -27,6 +27,7 @@ var _scenario_by_id: Dictionary = {}
 var _kanji_by_char: Dictionary = {}
 var _strokes_by_char: Dictionary = {}  # kanji -> Array of PackedVector2Array (KanjiVG 109 box)
 var _parts_by_char: Dictionary = {}    # kanji -> components (KanjiVG elements), for 部品で探す
+var _part_strokes: Dictionary = {}     # component -> stroke count (parts.json)
 
 
 func _ready() -> void:
@@ -76,6 +77,8 @@ func load_all() -> void:
 		_strokes_by_char[k["kanji"]] = k["strokes"]
 		if not (k.get("parts", []) as Array).is_empty():
 			_parts_by_char[k["kanji"]] = k["parts"]
+	var ps: Variant = _load_json(CONTENT_DIR + "parts.json", {})
+	_part_strokes = ps if ps is Dictionary else {}
 
 
 # ---------------------------------------------------------------- stage views
@@ -164,6 +167,11 @@ func stroke_models() -> Dictionary:
 ## ch -> components, for every kanji that has them (部品で探す).
 func parts_index() -> Dictionary:
 	return _parts_by_char
+
+
+## component -> stroke count, for every part in parts_index().
+func part_strokes() -> Dictionary:
+	return _part_strokes
 
 
 ## The kanji's strokes in writing order (KanjiVG, 109 x 109 box), or [] without data.
