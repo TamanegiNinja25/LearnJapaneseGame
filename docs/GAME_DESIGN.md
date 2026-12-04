@@ -491,6 +491,19 @@ Besides typing (kana, kanji, romaji, English), 辞書 offers three ways to enter
   strokes first; parts that cannot lead to a match are disabled.
 - **話して探す (Android):** speak the word; the recogniser's best guess fills the search box.
 
+### 9.8 AIと話す (optional AI conversation)
+
+- Opt-in with the player's own Anthropic API key (設定), stored outside the save. Raw Messages API
+  calls from `ai_chat.gd` built by `AiTutor`: model `claude-opus-5-5`, effort `low`,
+  `fallbacks: "default"`, structured output `{reply_ja, reply_en, correction_ja, correction_en}`.
+- System prompt: a warm, casual conversation partner at the learner's stage, 1–3 short sentences,
+  usually ending with a question; every kanji in `{漢字|かな}` markup; correct only what matters.
+  Up to 60 known words (Familiar or above) are listed so replies reuse them.
+- The partner opens the conversation; the history is append-only (assistant content echoed back
+  unchanged) and a new topic starts after 30 exchanges. Replies are read aloud; the player types
+  (romaji converts) or speaks (Android).
+- Each message sent records activity `ai_chat` → `{会話: 0.3}` (participation, not graded).
+
 ### 9.6 Speaking (Android speech recognition)
 
 - `SpeechInput` drives the platform recogniser (the "NihongoSpeech" Android plugin, `ja-JP`, up to
@@ -643,7 +656,7 @@ the KayKit low-poly packs (Adventurers, Dungeon, Forest Nature, Skeletons — CC
 Quaternius Universal Animation Library (CC0) for characters; all recorded in the credits screen.
 The seven Phase 1 screens become in-world interactions (dictionary at the 図書館, scenarios with NPCs).
 
-**AI conversation partner (planned, requested 2026-12-02).** Free, casual conversation with an AI
+**AI conversation partner (built 2026-12-04 as AIと話す; see §9.8).** Free, casual conversation with an AI
 that talks like a person while teaching: it adapts to the player's level and known words, keeps
 replies short and natural, corrects mistakes gently after each turn, and can switch to English
 help. Speech in (Android recogniser) and out (TTS) make it a spoken conversation. It needs an

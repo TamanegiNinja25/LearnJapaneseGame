@@ -1,0 +1,17 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  width="48"
+  height="48"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="#FFFFFF"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <!-- Original icon for 日本語の世界 (MIT): a speech bubble with a spark. -->
+  <path d="M4 18v-9a3 3 0 0 1 3 -3h7" />
+  <path d="M4 18l3 -3h8a3 3 0 0 0 3 -3v-1" />
+  <path d="M18 3v4" />
+  <path d="M16 5h4" />
+</svg>

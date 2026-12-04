@@ -33,7 +33,7 @@ the repo. CI runs the test, validate and UI-text commands on every push.
 
 - **Pure rules in `game/scripts/core/`** (`Mastery`, `Srs`, `Quests`, `Recommender`,
   `ExamBuilder`, `SentenceCheck`, `AnswerMatch`, `Romaji`, `Furigana`, `StrokeMatch`,
-  `UpdateCheck`, `StyleDrills`, `KanjiRecognizer`): static functions, no node
+  `UpdateCheck`, `StyleDrills`, `KanjiRecognizer`, `AiTutor`): static functions, no node
   access, no I/O. Every rule change gets a test in `game/tests/test_runner.gd`. `Speech` wraps
   the OS text-to-speech and is safe without a voice.
 - **Two autoloads only.** `ContentDB` loads JSON (read-only, per stage). `Progress` owns the
@@ -73,17 +73,20 @@ the repo. CI runs the test, validate and UI-text commands on every push.
 
 ## Not built (by design)
 
-Free conversation with an AI tutor and phoneme-level pronunciation scoring need an online model;
-the game is offline. Speaking practice uses Android's on-device speech recognition instead
+Phoneme-level pronunciation scoring is not built (it needs a dedicated online model). Free AI
+conversation exists only as the opt-in AIと話す mode below. Speaking practice uses Android's on-device speech recognition instead
 (`SpeechInput` + the Java plugin in `tools/android/speech_plugin/`, installed into the Gradle
 template by `tools/setup_android_build.py`): spoken answers are judged by `AnswerMatch.spoken()`
 (similarity, since recognisers choose their own kanji). Other platforms have no recogniser, so
 screens hide speak buttons when `SpeechInput.available()` is false. `SpeechInput` must not
 reference autoloads (the test runner compiles it).
 
-The one network call is the start-up update check (`UpdateCheck` + `main.gd`): one GET to the
-GitHub "latest release" API, skipped when 設定 › 起動時に更新を確認する is off, silent on failure.
-Never add other network calls without updating this note and the README.
+Network use is limited to two things: the start-up update check (`UpdateCheck` + `main.gd`: one
+GET to the GitHub "latest release" API, skipped when 設定 › 起動時に更新を確認する is off, silent on
+failure) and the opt-in AIと話す screen (`AiTutor` + `ai_chat.gd`: Messages API calls with the
+player's own key, stored in `user://ai_key.cfg`, never in the save). Never add other network calls
+without updating this note, README and docs/PRIVACY.md. `ErrorLog` (a Godot `Logger`) records
+errors in release builds; 設定 › 問題を報告 copies them for a bug report.
 
 ## Attribution
 

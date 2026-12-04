@@ -73,6 +73,27 @@ func _ready() -> void:
 	column.add_child(UITheme.toggle("{音楽|おんがく}", bool(Progress.setting("music")),
 		func(on: bool) -> void: Progress.set_setting("music", on), "Quiet background music (it fades out while Japanese is spoken)"))
 
+	_section("AIと{話|はな}す", "Chat with AI (optional)")
+	if Progress.show_explanations():
+		column.add_child(UITheme.en("Free conversation with an AI partner uses your own Anthropic API key (console.anthropic.com › API keys). Messages you send in AIと話す go to Anthropic and are billed to your account. The key stays on this device and is never part of a backup.", UITheme.SIZE_LABEL))
+	var key_row := UITheme.hbox(12)
+	column.add_child(key_row)
+	var key_edit := LineEdit.new()
+	key_edit.secret = true
+	key_edit.placeholder_text = "sk-ant-..."
+	key_edit.text = Progress.ai_key()
+	key_edit.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	key_row.add_child(key_edit)
+	var save_key := UITheme.button("保存", false)
+	save_key.pressed.connect(func() -> void: Progress.set_ai_key(key_edit.text))
+	key_row.add_child(save_key)
+	var forget := UITheme.button("削除", false)
+	forget.pressed.connect(func() -> void:
+		key_edit.text = ""
+		Progress.set_ai_key(""))
+	key_row.add_child(forget)
+	column.add_child(UITheme.ja("APIキー：" + ("{設定済|せっていず}み" if Progress.ai_key() != "" else "なし"), UITheme.SIZE_LABEL, UITheme.TEXT_SECONDARY))
+
 	_section("データ", "Data")
 	_backup_section()
 	var reports := Progress.reports.size()

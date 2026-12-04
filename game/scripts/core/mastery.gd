@@ -92,6 +92,8 @@ const ACTIVITY_WEIGHTS := {
 	&"naturalness": {&"conversation": 0.8, &"grammar": 0.2},
 	# Speaking an answer (Android speech recognition), on top of the answer's own sample.
 	&"speaking": {&"conversation": 0.5, &"listening": 0.2},
+	# A message sent in AIと話す (free conversation practice).
+	&"ai_chat": {&"conversation": 0.3},
 }
 
 ## XP per item (GDD §5.5).

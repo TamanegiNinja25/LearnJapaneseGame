@@ -37,6 +37,7 @@ const TESTS: Array[String] = [
 	"test_stroke_match",
 	"test_kanji_recognizer",
 	"test_error_log",
+	"test_ai_tutor",
 	"test_writing_progress",
 	"test_backup_restore",
 	"test_style_drills",
@@ -502,6 +503,38 @@ func test_error_log() -> bool:
 	var rep := ErrorLog.report("stage N5")
 	assert_true(rep.contains("日本語の世界 v") and rep.contains("stage N5") and rep.contains("spam"), "report has version, extra line and errors")
 	ErrorLog.clear()
+	return true
+
+
+func test_ai_tutor() -> bool:
+	var sys := AiTutor.system_prompt(&"N5", ["水", "学校"], true)
+	assert_true(sys.contains("JLPT N5") and sys.contains("水、学校") and sys.contains("{漢字|かな}"), "prompt has level, known words and the markup rule")
+	var body := AiTutor.request_body(sys, [{"role": "user", "content": "こんにちは"}])
+	assert_eq(body["model"], "claude-opus-5-5", "current default model")
+	assert_eq(body["fallbacks"], "default", "server-side fallback on")
+	assert_eq(body["output_config"]["format"]["type"], "json_schema", "structured output")
+	assert_true(not body.has("thinking") and not body.has("temperature"), "no rejected parameters")
+	var h := AiTutor.headers("sk-test")
+	assert_true("x-api-key: sk-test" in h and "anthropic-version: 2023-06-01" in h and "anthropic-beta: " + AiTutor.FALLBACK_BETA in h, "required headers")
+	var reply := {"reply_ja": "{水|みず}が{好|す}きですか。", "reply_en": "Do you like water?", "correction_ja": "", "correction_en": ""}
+	var ok_body := JSON.stringify({"stop_reason": "end_turn", "content": [{"type": "thinking", "thinking": "", "signature": "x"}, {"type": "text", "text": JSON.stringify(reply)}]})
+	var r := AiTutor.parse(200, ok_body)
+	assert_true(r["ok"], "a good reply parses")
+	assert_eq(r["reply_ja"], "{水|みず}が{好|す}きですか。", "reply text")
+	assert_eq((r["content"] as Array).size(), 2, "all blocks echoed back unchanged (append-only)")
+	assert_true(not AiTutor.parse(200, JSON.stringify({"stop_reason": "refusal", "content": []}))["ok"], "refusal is handled")
+	assert_true(String(AiTutor.parse(401, "{}")["error"]).contains("APIキー"), "bad key explained")
+	assert_true(not AiTutor.parse(429, "")["ok"], "rate limit handled")
+	assert_true(not AiTutor.parse(200, JSON.stringify({"stop_reason": "end_turn", "content": [{"type": "text", "text": "not json"}]}))["ok"], "malformed reply handled")
+	var mixed := [{"type": "thinking"}, {"type": "text", "text": "a"}, {"type": "fallback"}, {"type": "text", "text": "b"}]
+	var echoed := AiTutor.content_to_echo(mixed)
+	assert_eq(echoed.size(), 3, "thinking before a mid-output fallback is not echoed")
+	fresh_progress()
+	assert_eq(progress.ai_key(), "", "no key by default")
+	progress.set_ai_key("  sk-abc  ")
+	assert_eq(progress.ai_key(), "sk-abc", "key stored trimmed")
+	assert_true(not JSON.stringify(progress.to_dict()).contains("sk-abc"), "the key never enters the save or backups")
+	progress.set_ai_key("")
 	return true
 
 

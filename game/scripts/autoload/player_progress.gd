@@ -702,6 +702,36 @@ func load_game() -> bool:
 
 
 ## Erase all progress (settings are kept).
+## The player's Anthropic API key for AIと話す. Kept in its own file, never in the save or in
+## backup codes, so sharing a backup never shares the key.
+const AI_KEY_PATH := "user://ai_key.cfg"
+var _ai_key_cache: String = ""
+var _ai_key_loaded := false
+
+
+func ai_key() -> String:
+	if not _ai_key_loaded:
+		_ai_key_loaded = true
+		var cfg := ConfigFile.new()
+		if cfg.load(AI_KEY_PATH) == OK:
+			_ai_key_cache = String(cfg.get_value("ai", "key", ""))
+	return _ai_key_cache
+
+
+func set_ai_key(key: String) -> void:
+	_ai_key_cache = key.strip_edges()
+	_ai_key_loaded = true
+	if not persist:
+		return
+	if _ai_key_cache == "":
+		DirAccess.remove_absolute(ProjectSettings.globalize_path(AI_KEY_PATH))
+	else:
+		var cfg := ConfigFile.new()
+		cfg.set_value("ai", "key", _ai_key_cache)
+		cfg.save(AI_KEY_PATH)
+	settings_changed.emit()
+
+
 ## Prefix of a backup code; the rest is the save JSON in base64, so the code survives being pasted
 ## into notes, chat or e-mail.
 const BACKUP_PREFIX := "NNS1:"

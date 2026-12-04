@@ -25,6 +25,7 @@ hand-curated.
 | 文を作る Sentence builder | Word tiles with distractors in three tiers, particle-specific feedback, hints |
 | 会話 Conversation | 36 scenarios with 正解 / 惜しい / 不正解 answers, spoken NPC lines, and an optional typed-answer mode |
 | 話す Speaking (Android) | Every conversation turn has ● 話して答える: say your answer instead of choosing it, judged against the right reply and its accepted wordings. ハンズフリー mode (設定) listens by itself after the other person speaks and moves on after a correct answer. 表現 rewrites can be spoken, and shadowing shows how much of the sentence your phone understood. Daily quest: answer five times by speaking |
+| AIと話す Chat with AI (optional) | Free, casual conversation with an AI partner (Claude) that replies at your level with furigana, gently corrects your Japanese and reads its replies aloud; type or speak. Needs your own Anthropic API key in 設定 |
 | 聴解 Listening | Word and sentence listening with the system Japanese voice, plus shadowing with your microphone |
 | 試験 Assessment | The stage gate exam, a daily 10-question check, and practice sittings |
 | 設定 Settings | English assistance, light/dark theme, an accessibility font, voice and speed, data, credits |
@@ -127,6 +128,12 @@ establish loopback connection".
 The app icon's source is `tools/icon/app_icon_source.png`. After replacing it, regenerate the
 project and Android launcher icons with
 `godot --headless --path game --script ../tools/make_app_icons.gd`.
+
+## Problems and AI chat
+
+If something goes wrong the game shows a short notice; 設定 › 問題を報告 copies a report (version,
+device, recent errors) to paste into a GitHub issue. The optional AIと話す screen sends your
+messages to Anthropic using your own API key, entered in 設定 (see [docs/PRIVACY.md](docs/PRIVACY.md)).
 
 ## Updates
 

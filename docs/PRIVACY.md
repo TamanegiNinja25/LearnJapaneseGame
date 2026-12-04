@@ -23,13 +23,23 @@ tracking.
   speaking practice fully on your phone, install the offline Japanese pack (Settings › Google ›
   Voice / Speech › Offline speech recognition › Japanese) or simply don't use the speak buttons.
 
-## The one network request
+## AIと話す (optional AI conversation)
+
+This mode is off until you enter your own Anthropic API key in 設定 › AIと話す. When you use it,
+the messages you type or speak in that screen, the conversation so far, your stage and a short list
+of words you know are sent to Anthropic (api.anthropic.com) to generate the replies, under
+Anthropic's terms and privacy policy (anthropic.com/legal/privacy) and billed to your Anthropic
+account. Your API key is stored only on your device, in its own file; it is never part of your save
+or backup codes, and 設定 › 削除 removes it. Nothing is sent unless you open AIと話す.
+
+## The update check
 
 At start, the game asks GitHub whether a newer version has been released, by sending one request
 to `https://api.github.com/repos/TamanegiNinja25/LearnJapaneseGame/releases/latest`. The request
 contains no personal data and no identifiers; like any web request, GitHub can see your IP
 address (see GitHub's privacy statement). You can turn this off in 設定 › 起動時に更新を確認する.
-Nothing else is sent over the network, and the game works fully offline.
+Apart from this and the optional AIと話す mode above, nothing is sent over the network, and the
+game works fully offline.
 
 ## Children
 
