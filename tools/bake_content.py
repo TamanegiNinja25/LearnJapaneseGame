@@ -183,9 +183,10 @@ def bake_stage_vocab(stage: str, seen: dict[tuple[str, str], str]) -> list[dict]
 
 def load_overrides() -> dict[tuple[str, str], str]:
     """Curated English for words whose JMdict first senses mislead a learner (肉 -> meat)."""
-    path = WORDLISTS / "gloss_overrides.tsv"
     out: dict[tuple[str, str], str] = {}
-    if path.exists():
+    for path in (WORDLISTS / "gloss_overrides.tsv", WORDLISTS / "gloss_overrides_upper.tsv"):
+        if not path.exists():
+            continue
         for line in path.read_text(encoding="utf-8").splitlines():
             if not line.strip() or line.startswith("#"):
                 continue
