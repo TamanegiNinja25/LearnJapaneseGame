@@ -48,12 +48,17 @@ var _current_args: Dictionary = {}
 var _overlay: Control
 var _built_beginner := false
 var _update_request: HTTPRequest
+static var _logger_added := false
+var _error_cooldown := 0.0
 var _sfx: Sfx
 
 
 func _ready() -> void:
 	# Android back gesture: go back to ホーム, and only leave the app from ホーム.
 	get_tree().quit_on_go_back = false
+	if not _logger_added:
+		_logger_added = true
+		OS.add_logger(ErrorLog.new())
 	set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 	_apply_settings()
 	_sfx = Sfx.new()
@@ -190,6 +195,15 @@ func show_screen(name: StringName, args: Dictionary = {}) -> void:
 		else:
 			UITheme.set_tile(b, UITheme.SURFACE, UITheme.SURFACE)
 			ic.modulate = UITheme.TEXT_SECONDARY
+
+
+## Errors are otherwise invisible in release builds: tell the player once in a while.
+func _process(delta: float) -> void:
+	_error_cooldown = maxf(0.0, _error_cooldown - delta)
+	if ErrorLog.take_new() > 0 and _error_cooldown <= 0.0 and _overlay:
+		_error_cooldown = 30.0
+		Toast.show_on(_overlay, "{問題|もんだい}が{起|お}きました。{設定|せってい}から{報告|ほうこく}できます。",
+			"Something went wrong. You can send a report from Settings.", UITheme.WARNING)
 
 
 func _notification(what: int) -> void:

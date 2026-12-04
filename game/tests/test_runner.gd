@@ -36,6 +36,7 @@ const TESTS: Array[String] = [
 	"test_update_check",
 	"test_stroke_match",
 	"test_kanji_recognizer",
+	"test_error_log",
 	"test_writing_progress",
 	"test_backup_restore",
 	"test_style_drills",
@@ -485,6 +486,22 @@ func test_kanji_recognizer() -> bool:
 	assert_true("休" in found and "体" in found, "亻 + 木 finds 休 and 体")
 	assert_eq(found[0], "休", "fewest strokes first")
 	assert_true(KanjiRecognizer.with_parts([], content.parts_index(), {}).is_empty(), "no parts, no results")
+	return true
+
+
+func test_error_log() -> bool:
+	ErrorLog.clear()
+	ErrorLog.record("test.gd:1 f — first")
+	ErrorLog.record("test.gd:2 g — second")
+	assert_eq(ErrorLog.entries().size(), 2, "two entries kept")
+	assert_eq(ErrorLog.take_new(), 2, "two new errors to announce")
+	assert_eq(ErrorLog.take_new(), 0, "announced once")
+	for i in ErrorLog.KEEP + 5:
+		ErrorLog.record("spam %d" % i)
+	assert_eq(ErrorLog.entries().size(), ErrorLog.KEEP, "buffer is capped")
+	var rep := ErrorLog.report("stage N5")
+	assert_true(rep.contains("日本語の世界 v") and rep.contains("stage N5") and rep.contains("spam"), "report has version, extra line and errors")
+	ErrorLog.clear()
 	return true
 
 

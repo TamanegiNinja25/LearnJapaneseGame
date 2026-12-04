@@ -87,6 +87,16 @@ func _ready() -> void:
 			UITheme.set_button_text(export, "書き出し済み")
 			column.add_child(UITheme.label(ProjectSettings.globalize_path("user://reports.json"), UITheme.SIZE_CAPTION, UITheme.TEXT_SECONDARY)))
 	column.add_child(export)
+	var errors := ErrorLog.entries().size()
+	var report := UITheme.button("問題を報告（%d）" % errors, false)
+	report.tooltip_text = "Copy a problem report (app version, device and recent errors) to send to the developer"
+	var report_status := UITheme.vbox(2)
+	report.pressed.connect(func() -> void:
+		DisplayServer.clipboard_set(ErrorLog.report("stage %s · XP %d" % [Progress.stage, Progress.xp]))
+		_status(report_status, "コピーしました。GitHubのIssuesやメールに{貼|は}り{付|つ}けてください。",
+			"Copied. Paste it into a GitHub issue (github.com/TamanegiNinja25/LearnJapaneseGame/issues) or an e-mail."))
+	column.add_child(report)
+	column.add_child(report_status)
 	var reset := UITheme.button("学習データをリセット", false)
 	reset.add_theme_color_override("font_color", UITheme.INCORRECT)
 	reset.pressed.connect(_confirm_reset)

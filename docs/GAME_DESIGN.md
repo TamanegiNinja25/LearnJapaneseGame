@@ -198,7 +198,7 @@ score_k = round(100 · (covw_k · cov_k + (1 − covw_k) · perf_k · confidence
 |---|---|---|
 | 語彙 | 0.25 | (Learned words + ½ × Familiar words) ÷ (50% of the stage's words), capped at 1 |
 | 漢字 | 0.25 | (kanji in a Learned word or written cleanly from memory + ½ × kanji only in Familiar words) ÷ (50% of the stage's kanji), capped at 1 |
-| 文法 | 0.5 | share of stage grammar points with ≥ 3 correct answers |
+| 文法 | 0.25 | (points with ≥ 3 correct + ½ × points with ≥ 1 correct) ÷ (50% of the stage's points), capped at 1 |
 | 読解 | 0 | — |
 | 会話 | 0 | — |
 | 聴解 | 0 | — |
@@ -207,7 +207,7 @@ score_k = round(100 · (covw_k · cov_k + (1 − covw_k) · perf_k · confidence
 Pacing (2026-12-02): 語彙 and 漢字 used to take half their score from coverage of the whole stage
 inventory (772 N5 words), which kept them far behind 読解 and 会話. They now lean on performance
 like those skills: coverage weighs 0.25 and is measured against half the inventory, with Familiar
-items counting half. The rest of the inventory is still taught and reviewed.
+items counting half. 文法 got the same treatment on 2026-12-04. The rest of the inventory is still taught and reviewed.
 
 Worked example: 語彙 with cov 0.6, perf 0.82, n 90 → 100·(0.25·0.6 + 0.75·0.82·1) = 77.
 

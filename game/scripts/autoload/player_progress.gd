@@ -203,11 +203,16 @@ func coverage(skill: StringName) -> float:
 			var pool := ContentDB.stage_items("grammar", stage)
 			if pool.is_empty():
 				return 1.0
-			var n := 0
+			# Covered points count fully, points with at least one correct answer count half; half
+			# the stage's grammar counts as full coverage (same pacing as 語彙 and 漢字).
+			var credit := 0.0
 			for g in pool:
-				if int(grammar.get(g["id"], {}).get("correct", 0)) >= Mastery.GRAMMAR_COVERED_AT:
-					n += 1
-			return float(n) / pool.size()
+				var correct := int(grammar.get(g["id"], {}).get("correct", 0))
+				if correct >= Mastery.GRAMMAR_COVERED_AT:
+					credit += 1.0
+				elif correct > 0:
+					credit += Mastery.FAMILIAR_CREDIT
+			return Mastery.inventory_coverage(credit, pool.size())
 		_:
 			return 0.0
 

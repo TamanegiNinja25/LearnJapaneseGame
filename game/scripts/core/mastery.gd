@@ -48,7 +48,7 @@ const CONFIDENCE_SAMPLES := 30.0
 ## Coverage weight per skill: inventory skills blend coverage 50/50 with performance.
 ## Vocabulary and kanji lean on performance (like reading and conversation) and use coverage of
 ## part of the stage inventory, so they move at a similar pace (paced 2026-12-02).
-const COVERAGE_WEIGHT := {&"vocab": 0.25, &"kanji": 0.25, &"grammar": 0.5, &"reading": 0.0, &"listening": 0.0, &"conversation": 0.0, &"writing": 0.5}
+const COVERAGE_WEIGHT := {&"vocab": 0.25, &"kanji": 0.25, &"grammar": 0.25, &"reading": 0.0, &"listening": 0.0, &"conversation": 0.0, &"writing": 0.5}
 ## Share of a stage's words / kanji that counts as full coverage for 語彙 and 漢字. The rest of the
 ## inventory is still taught; it just is not required to fill the bar.
 const COVERAGE_TARGET := 0.5
