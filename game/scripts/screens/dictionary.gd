@@ -42,14 +42,15 @@ func _ready() -> void:
 	tools.add_theme_constant_override("h_separation", 8)
 	tools.add_theme_constant_override("v_separation", 8)
 	left.add_child(tools)
-	var write := UITheme.button("書いて探す", false)
+	# Short labels keep the three tools on one row, leaving room for the word list on phones.
+	var write := UITheme.button("✎ 書く", false)
 	write.pressed.connect(_show_handwriting)
 	tools.add_child(write)
-	var parts := UITheme.button("部品で探す", false)
+	var parts := UITheme.button("部品", false)
 	parts.pressed.connect(_show_parts)
 	tools.add_child(parts)
 	if SpeechInput.available():
-		var mic := MicButton.new("● 話して探す")
+		var mic := MicButton.new("● 話す")
 		mic.heard.connect(func(heard: Array[String]) -> void: _set_query(heard[0]))
 		tools.add_child(mic)
 	var levels := OptionButton.new()
@@ -65,9 +66,15 @@ func _ready() -> void:
 	levels.item_selected.connect(func(i: int) -> void:
 		_level = "" if i == 0 else levels.get_item_text(i)
 		_refresh_list())
-	left.add_child(levels)
-	var budget := UITheme.ja("{今日|きょう}{学習|がくしゅう}できる{新語|しんご}：%d" % Progress.budget_left(), UITheme.SIZE_CAPTION, UITheme.TEXT_SECONDARY)
-	left.add_child(budget)
+	var filter_row := UITheme.hbox(12)
+	left.add_child(filter_row)
+	levels.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	filter_row.add_child(levels)
+	var budget := UITheme.ja("{新語|しんご}：%d" % Progress.budget_left(), UITheme.SIZE_CAPTION, UITheme.TEXT_SECONDARY)
+	budget.autowrap = false
+	budget.size_flags_vertical = Control.SIZE_SHRINK_CENTER
+	budget.tooltip_text = "New words you can still study today"
+	filter_row.add_child(budget)
 	_list = ItemList.new()
 	_list.size_flags_vertical = Control.SIZE_EXPAND_FILL
 	_list.item_selected.connect(_on_selected)

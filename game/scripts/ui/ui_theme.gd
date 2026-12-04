@@ -359,7 +359,7 @@ const UI_EN := {
 	"なぞる": "Trace", "見ないで書く": "From memory", "見ないでもう一度": "Again from memory",
 	"● 話して確認": "Speak to check", "● 話して答える": "Answer by speaking", "● もう一度話す": "Speak again", "● 話して言い換える": "Say the rewrite",
 	"問題を報告": "Report a problem", "送る": "Send", "● 話す": "Speak", "新しい話題": "New topic", "保存": "Save", "削除": "Delete", "設定へ": "Settings",
-	"書いて探す": "Write to search", "部品で探す": "Search by parts", "● 話して探す": "Speak to search", "戻す": "Undo", "消す": "Clear",
+	"✎ 書く": "Write", "部品": "Parts", "書いて探す": "Write to search", "部品で探す": "Search by parts", "● 話して探す": "Speak to search", "戻す": "Undo", "消す": "Clear",
 	"言い換え": "Rewrite", "不自然な文": "Spot the unnatural reply",
 	"漢字": "Kanji", "ひらがな": "Hiragana", "カタカナ": "Katakana", "言葉": "Words",
 	"バックアップをコピー": "Copy backup", "クリップボードから復元": "Restore from clipboard",

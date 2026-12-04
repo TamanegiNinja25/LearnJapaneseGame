@@ -68,7 +68,7 @@ func _setup_card() -> void:
 	card.add_child(v)
 	v.add_child(UITheme.ja("AIと{日本語|にほんご}で{自由|じゆう}に{話|はな}せます。", UITheme.SIZE_H2))
 	v.add_child(UITheme.ja("{使|つか}うにはAnthropicのAPIキーが{必要|ひつよう}です。{設定|せってい}で{入力|にゅうりょく}してください。", UITheme.SIZE_BODY))
-	v.add_child(UITheme.en("This optional mode needs your own Anthropic API key (console.anthropic.com › API keys). Usage is billed to your Anthropic account, usually well under a cent per message. Messages are sent to Anthropic; nothing else in the game goes online.", UITheme.SIZE_LABEL))
+	v.add_child(UITheme.en("This optional mode needs your own Anthropic API key (console.anthropic.com › API keys). Usage is billed to your Anthropic account, usually well under a cent per message. Your messages are sent to Anthropic. Besides this mode, the game only goes online to check for updates.", UITheme.SIZE_LABEL))
 	var go_settings := UITheme.button("設定へ")
 	go_settings.pressed.connect(func() -> void: go(&"settings"))
 	v.add_child(go_settings)
