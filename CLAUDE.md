@@ -79,7 +79,8 @@ conversation exists only as the opt-in AIと話す mode below. Speaking practice
 template by `tools/setup_android_build.py`): spoken answers are judged by `AnswerMatch.spoken()`
 (similarity, since recognisers choose their own kanji). Other platforms have no recogniser, so
 screens hide speak buttons when `SpeechInput.available()` is false. `SpeechInput` must not
-reference autoloads (the test runner compiles it).
+reference autoloads (the test runner compiles it). The same plugin folder holds the daily
+reminder ("NihongoReminder", wrapped by `Reminder`, same rules): a local notification, no network.
 
 Network use is limited to two things: the start-up update check (`UpdateCheck` + `main.gd`: one
 GET to the GitHub "latest release" API, skipped when 設定 › 起動時に更新を確認する is off, silent on

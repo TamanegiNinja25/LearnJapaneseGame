@@ -73,6 +73,7 @@ func _ready() -> void:
 	Progress.quest_completed.connect(_on_quest)
 	show_screen(&"dashboard" if Progress.setting("onboarded") else &"onboarding")
 	_check_for_update()
+	Progress.sync_reminder()  # re-arms the alarm after an update and fits its text to the stage
 
 
 func _apply_settings() -> void:
@@ -230,6 +231,7 @@ func _on_settings_changed() -> void:
 
 func _on_stage_changed(stage: StringName) -> void:
 	_refresh_status()
+	Progress.sync_reminder()
 	if Progress.beginner() != _built_beginner:
 		_build()
 		show_screen(_current, _current_args)

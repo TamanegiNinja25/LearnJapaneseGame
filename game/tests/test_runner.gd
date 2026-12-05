@@ -38,6 +38,7 @@ const TESTS: Array[String] = [
 	"test_kanji_recognizer",
 	"test_error_log",
 	"test_ai_tutor",
+	"test_reminder",
 	"test_writing_progress",
 	"test_backup_restore",
 	"test_style_drills",
@@ -516,6 +517,23 @@ func test_error_log() -> bool:
 	var rep := ErrorLog.report("stage N5")
 	assert_true(rep.contains("日本語の世界 v") and rep.contains("stage N5") and rep.contains("spam"), "report has version, extra line and errors")
 	ErrorLog.clear()
+	return true
+
+
+func test_reminder() -> bool:
+	# Notifications cannot show furigana, so the Japanese must be kana only.
+	for stage: StringName in Mastery.STAGES:
+		for english in [false, true]:
+			var m := Reminder.message(stage, english)
+			assert_eq(m.size(), 3, "title, text and channel")
+			for line in m:
+				for ch in line:
+					assert_true(not (ch >= "一" and ch <= "鿿"), "%s: no kanji in %s" % [stage, line])
+			assert_eq("You haven't" in m[1], english, "English line only when English help is on")
+	assert_true(Reminder.DEFAULT_HOUR in Reminder.HOURS, "the default hour is one of the choices")
+	assert_true(not Reminder.available(), "no plugin off Android")
+	Reminder.mark_studied()  # safe without the plugin
+	Reminder.configure(true, 20, &"N5", true)
 	return true
 
 

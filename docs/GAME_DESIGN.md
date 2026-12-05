@@ -486,9 +486,12 @@ Besides typing (kana, kanji, romaji, English), 辞書 offers three ways to enter
   strokes in order with every character's KanjiVG strokes (both scaled to their bounding box,
   12 points per stroke, ±2 strokes allowed, 22 units per missing/extra stroke) and shows the 10
   closest. Tapping one appends it to the search; repeat for the next character.
-- **部品で探す:** tap components (KanjiVG elements, baked as `parts` in the stroke files; parts in
-  ≥ 3 unlocked kanji, ordered by stroke count). Kanji containing every chosen part appear, fewest
-  strokes first; parts that cannot lead to a match are disabled.
+- **部品で探す:** tap components (KanjiVG elements, baked as `parts` in the stroke files; only parts
+  KanjiVG can draw with 2+ strokes, so single strokes such as 丿 never flood the list; stroke
+  counts in `parts.json`). `KanjiRecognizer.part_palette`: before a pick, the 90 parts used by
+  the most unlocked kanji (at least two); after a pick, every part of the kanji still matching.
+  The palette is grouped by stroke count (2画, 3画, …). Kanji containing every chosen part appear
+  above it, fewest strokes first, up to 20 (pick another part to narrow a longer list).
 - **話して探す (Android):** speak the word; the recogniser's best guess fills the search box.
 
 ### 9.8 AIと話す (optional AI conversation)
@@ -503,6 +506,17 @@ Besides typing (kana, kanji, romaji, English), 辞書 offers three ways to enter
   unchanged) and a new topic starts after 30 exchanges. Replies are read aloud; the player types
   (romaji converts) or speaks (Android).
 - Each message sent records activity `ai_chat` → `{会話: 0.3}` (participation, not graded).
+
+### 9.9 Daily reminder (Android, optional)
+
+- 設定 › 毎日のお知らせ (off by default): one local notification a day at 7:00, 12:00, 18:00, 20:00
+  or 22:00, only on days with no graded answer yet. The "NihongoReminder" plugin keeps the
+  settings in SharedPreferences and arms an inexact repeating alarm (no exact-alarm permission);
+  a boot receiver re-arms it after a restart. Android 13+ asks for the notification permission
+  when the player turns it on.
+- `Progress.record_sample` calls `Reminder.mark_studied()` once per day, which also clears a
+  reminder already showing. The text is kana only (notifications cannot show furigana), spaced
+  for N5–N4, with an English line while English help is on. Nothing leaves the phone.
 
 ### 9.6 Speaking (Android speech recognition)
 

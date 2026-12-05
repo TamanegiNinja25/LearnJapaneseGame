@@ -73,7 +73,8 @@ func today() -> String:
 func default_settings() -> Dictionary:
 	return {"theme": "light", "font": "noto", "english_auto": true, "tts_rate": 1.0, "voice": "", "onboarded": false,
 		"typed_answers": false, "beginner_english": true, "ui_scale": 0.0,
-		"check_updates": true, "skipped_update": "", "sfx": true, "music": false, "writing_source": "kanji", "hands_free": false}
+		"check_updates": true, "skipped_update": "", "sfx": true, "music": false, "writing_source": "kanji", "hands_free": false,
+		"reminder": false, "reminder_hour": Reminder.DEFAULT_HOUR}
 
 
 func reset() -> void:
@@ -103,6 +104,9 @@ func reset() -> void:
 
 
 # ---------------------------------------------------------------- settings
+
+var _reminder_marked := ""  # the day Reminder.mark_studied() last ran
+
 
 func set_setting(key: String, value: Variant) -> void:
 	settings[key] = value
@@ -154,7 +158,15 @@ func record_sample(activity: StringName, c: float, from_assessment: bool = false
 		recent_samples.append({"t": now(), "skill": String(skill), "w": weights[skill], "c": c, "source": String(activity)})
 	if recent_samples.size() > REVIEW_SAMPLES:
 		recent_samples = recent_samples.slice(recent_samples.size() - REVIEW_SAMPLES)
+	if _reminder_marked != today():
+		_reminder_marked = today()
+		Reminder.mark_studied()  # no reminder today: the player already studied
 	scores_changed.emit(scores())
+
+
+## Arm, re-word or cancel the daily reminder (Android) from the settings and the stage.
+func sync_reminder() -> void:
+	Reminder.configure(bool(setting("reminder")), int(setting("reminder_hour")), stage, show_english())
 
 
 ## Coverage of the current stage's inventory for the three inventory skills (GDD §5.2).

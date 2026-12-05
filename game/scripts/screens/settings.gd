@@ -73,6 +73,9 @@ func _ready() -> void:
 	column.add_child(UITheme.toggle("{音楽|おんがく}", bool(Progress.setting("music")),
 		func(on: bool) -> void: Progress.set_setting("music", on), "Quiet background music (it fades out while Japanese is spoken)"))
 
+	if Reminder.available():
+		_reminder_section()
+
 	_section("AIと{話|はな}す", "Chat with AI (optional)")
 	if Progress.show_explanations():
 		column.add_child(UITheme.en("Free conversation with an AI partner uses your own Anthropic API key (console.anthropic.com › API keys). Messages you send in AIと話す go to Anthropic and are billed to your account. The key stays on this device and is never part of a backup.", UITheme.SIZE_LABEL))
@@ -207,6 +210,29 @@ func _confirm_restore(text: String, status: VBoxContainer) -> void:
 			_status(status, "バックアップを{読|よ}めませんでした。", "That text is not a valid backup."))
 	add_child(dlg)
 	dlg.popup_centered()
+
+
+func _reminder_section() -> void:
+	_section("{毎日|まいにち}のお{知|し}らせ", "Daily reminder")
+	var hours := UITheme.segmented(Reminder.HOURS.map(func(h: int) -> String: return "%d:00" % h),
+		maxi(0, Reminder.HOURS.find(int(Progress.setting("reminder_hour")))), func(i: int) -> void:
+			Progress.set_setting("reminder_hour", Reminder.HOURS[i])
+			Progress.sync_reminder())
+	var blocked := UITheme.vbox(2)
+	column.add_child(UITheme.toggle("{勉強|べんきょう}していない{日|ひ}にお{知|し}らせする", bool(Progress.setting("reminder")),
+		func(on: bool) -> void:
+			Progress.set_setting("reminder", on)
+			Progress.sync_reminder()
+			hours.visible = on
+			if on and not Reminder.can_notify():
+				Reminder.request_permission()
+				_status(blocked, "{通知|つうち}を{許可|きょか}してください。", "Allow notifications for this app when the phone asks (or in the phone's Settings › Apps)."),
+		"One notification at the time below, only on days you haven't studied yet. It stays on your phone."))
+	hours.visible = bool(Progress.setting("reminder"))
+	column.add_child(hours)
+	column.add_child(blocked)
+	if bool(Progress.setting("reminder")) and not Reminder.can_notify():
+		_status(blocked, "{通知|つうち}がオフになっています。", "Notifications for this app are off in the phone's settings.")
 
 
 func _section(markup: String, english: String) -> void:

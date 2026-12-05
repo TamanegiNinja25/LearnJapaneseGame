@@ -16,7 +16,7 @@ hand-curated.
 | ホーム Dashboard | Stage, skill bars against the gate thresholds (書き is optional), tap a skill to practise it, streak, counters, today's quests, the recommended next activity |
 | 町 Town | A walkable low-poly 3D town (KayKit assets). Talk to people at 8 locations that unlock by stage |
 | かな Kana | Hiragana and katakana rounds, including yōon, with audio |
-| 辞書 Dictionary | 3,152 words across N5–Mastery, search by kana, kanji, romaji or English, or find a kanji by handwriting it (書いて探す), building it from its parts (部品で探す) or speaking (話して探す, Android). 学習する adds up to 25–35 new words a day to reviews |
+| 辞書 Dictionary | 3,152 words across N5–Mastery, search by kana, kanji, romaji or English, or find a kanji by handwriting it (書いて探す), building it from its parts grouped by stroke count (部品で探す) or speaking (話して探す, Android). 学習する adds up to 25–35 new words a day to reviews |
 | 復習 Review | Leitner spaced repetition: recognition, typed recall, kanji reading and usage questions; missed words return in the same session |
 | 漢字 Kanji | The stage's kanji (103 at N5) with readings, meanings, stroke counts and the words that use them |
 | 書き Writing | Write kanji, hiragana, katakana or whole words stroke by stroke with a finger or the mouse: trace over a model (なぞる) or write from the readings, the meaning or the romaji (見ないで書く). Each stroke is checked for order, shape and direction; 書き順を見る animates the stroke order |
@@ -28,7 +28,7 @@ hand-curated.
 | AIと話す Chat with AI (optional) | Free, casual conversation with an AI partner (Claude) that replies at your level with furigana, gently corrects your Japanese and reads its replies aloud; type or speak. Needs your own Anthropic API key in 設定 |
 | 聴解 Listening | Word and sentence listening with the system Japanese voice, plus shadowing with your microphone |
 | 試験 Assessment | The stage gate exam, a daily 10-question check, and practice sittings |
-| 設定 Settings | English assistance, light/dark theme, an accessibility font, voice and speed, data, credits |
+| 設定 Settings | English assistance, light/dark theme, an accessibility font, voice and speed, a daily study reminder (Android), data, credits |
 
 Until you pass the N4 exam, beginner help shows English under every label, button, word tile and
 conversation answer, whatever the assistance mode (設定 › "N4まで英語を全部表示する" turns it off).
@@ -95,6 +95,9 @@ and keep your progress. To install it on a phone,
 copy the APK over and allow "Install unknown apps" for your file manager, or run
 `adb install NihongoNoSekai.apk`. Requires Android 7.0 or newer (arm64 or x86_64).
 
+設定 › 毎日のお知らせ turns on a daily study reminder: one notification at the hour you choose, only
+on days you haven't studied yet (Android 13+ asks for permission to show notifications).
+
 On touch screens the town shows a joystick, a 話す (talk) button and drag-to-look on the right
 half; Android's back gesture returns to ホーム. Listening uses the phone's text-to-speech, so
 install a Japanese voice (Google Speech Services › Japanese) for the 聴解 screen.
@@ -151,6 +154,21 @@ Linux, macOS, Web and Android (APK) builds and publishes them as a GitHub releas
 build is a universal app, unsigned: on first launch right-click it and choose Open. The Web build
 can be uploaded to itch.io as an HTML5 game. Presets live in `game/export_presets.cfg`. iOS builds
 need a Mac with Xcode and an Apple developer account, so they are not built here.
+
+## Known limits
+
+- **iOS:** needs a Mac with Xcode and an Apple developer account, so no iOS build is made here.
+- **Play Store:** the `.aab` needs your own release key (see Play Store above); only you can create
+  it and upload the bundle.
+- **Voices:** listening uses the device's text-to-speech voice, not recorded speakers, so quality
+  depends on the device (Google's Japanese voice on Android is good).
+- **Pronunciation:** spoken answers are judged on what the phone's recogniser understood, not on
+  pitch accent or individual sounds; that would need a dedicated online model.
+- **Sync:** there are no accounts or cloud saves. Move progress between devices with the backup
+  code in 設定 › データ.
+- **Web build:** no speech recognition, reminders or file backups; listening depends on the
+  browser's voices.
+- **APK size:** about 74 MB, mostly fonts, the 3D town and the Godot engine itself.
 
 ## Add content
 

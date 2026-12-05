@@ -2,10 +2,12 @@
 """Prepare game/android/build, the Gradle project both Android presets build from.
 
 1. Unpack Godot's android_source.zip export template into game/android/build (git-ignored).
-2. Copy the project's Java plugins (tools/android/speech_plugin/) into it.
+2. Copy the project's Java plugins (tools/android/speech_plugin/: speech input and the daily
+   reminder) into it.
 3. Register them in src/main/AndroidManifest.xml (Godot writes its own settings into the
-   src/debug and src/release overlays, so the main manifest is ours) and let the app see the
-   phone's speech-recognition service (Android 11+ package visibility).
+   src/debug and src/release overlays, so the main manifest is ours), let the app see the
+   phone's speech-recognition service (Android 11+ package visibility), and add the reminder's
+   receiver and permissions (notifications, re-arming the alarm after a restart).
 
     python tools/setup_android_build.py [--templates DIR] [--version 4.7.2.stable]
 
@@ -23,7 +25,20 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 BUILD = ROOT / "game" / "android" / "build"
 PLUGIN_SRC = ROOT / "tools" / "android" / "speech_plugin"
-PLUGINS = {"NihongoSpeech": "io.github.tamanegininja25.speech.SpeechInputPlugin"}
+PLUGINS = {
+    "NihongoSpeech": "io.github.tamanegininja25.speech.SpeechInputPlugin",
+    "NihongoReminder": "io.github.tamanegininja25.reminder.ReminderPlugin",
+}
+PERMISSIONS = ["android.permission.POST_NOTIFICATIONS", "android.permission.RECEIVE_BOOT_COMPLETED"]
+RECEIVER = (
+    "        <receiver\n"
+    "            android:name=\"io.github.tamanegininja25.reminder.ReminderReceiver\"\n"
+    "            android:exported=\"true\">\n"
+    "            <intent-filter>\n"
+    "                <action android:name=\"android.intent.action.BOOT_COMPLETED\" />\n"
+    "            </intent-filter>\n"
+    "        </receiver>\n"
+)
 MARKER = "<!-- nihongo-plugins -->"
 
 
@@ -41,13 +56,14 @@ def patch_manifest(path: Path) -> None:
     text = path.read_text(encoding="utf-8")
     if MARKER in text:
         return
-    queries = (f"    {MARKER}\n    <queries>\n        <intent>\n"
+    perms = "".join(f"    <uses-permission android:name=\"{p}\" />\n" for p in PERMISSIONS)
+    queries = (f"    {MARKER}\n{perms}    <queries>\n        <intent>\n"
                "            <action android:name=\"android.speech.RecognitionService\" />\n"
                "        </intent>\n    </queries>\n\n")
     meta = "".join(f"        <meta-data\n            android:name=\"org.godotengine.plugin.v2.{name}\"\n"
                    f"            android:value=\"{cls}\" />\n" for name, cls in PLUGINS.items())
     text = text.replace("    <application", queries + "    <application", 1)
-    text = text.replace("    </application>", meta + "\n    </application>", 1)
+    text = text.replace("    </application>", meta + RECEIVER + "\n    </application>", 1)
     path.write_text(text, encoding="utf-8", newline="\n")
 
 

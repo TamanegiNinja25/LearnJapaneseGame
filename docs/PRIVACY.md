@@ -1,6 +1,6 @@
 # Privacy policy — 日本語の世界 (LearnJapaneseGame)
 
-Last updated: 2026-11-21
+Last updated: 2026-12-05
 
 日本語の世界 is a Japanese-learning game. It has no accounts, no ads, no analytics and no
 tracking.
@@ -15,6 +15,9 @@ tracking.
   never sent anywhere. The microphone is used only while you record in shadowing practice or
   press a speak button (see Speaking practice below).
 - **Speech:** listening practice uses your device's own text-to-speech voice.
+- **Daily reminder (Android, off unless you turn it on):** the game schedules a notification on
+  your phone with the phone's own alarm service. The hour you chose and whether you studied today
+  are kept on the phone; nothing is sent anywhere.
 - **Speaking practice (Android):** when you press a speak button, the game asks your phone's
   speech-recognition service (usually Google's) to turn your voice into text. It tries on-device
   recognition first. If your phone has no offline Japanese speech pack, the phone's service may
