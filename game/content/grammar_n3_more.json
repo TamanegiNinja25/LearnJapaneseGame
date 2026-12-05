@@ -1,0 +1,2844 @@
+[
+ {
+  "id": "n3_ni_yoru_to",
+  "pattern": "〜によると／〜によれば",
+  "level": "N3",
+  "meaning_en": "according to ~ (source of information)",
+  "explanation_ja": "「〜によると」「〜によれば」は、{情報|じょうほう}をどこから{聞|き}いたか、{何|なに}で{知|し}ったかを{表|あらわ}します。{名詞|めいし}につきます。{文|ぶん}の{最後|さいご}は「〜そうだ」「〜らしい」「〜ということだ」などになることが{多|おお}いです。",
+  "explanation_en": "によると／によれば marks the source of information (news, a person, a forecast). It follows a noun, and the sentence usually ends with a hearsay form such as そうだ, らしい or ということだ.",
+  "one_liner_ja": "「〜によると」は{情報|じょうほう}の{出|で}どころを{表|あらわ}します。",
+  "requires": [],
+  "examples": [
+   {
+    "ja": "{天気|てんき}{予報|よほう}によると、{明日|あした}は{雪|ゆき}が{降|ふ}るそうだ。",
+    "en": "According to the weather forecast, it will snow tomorrow."
+   },
+   {
+    "ja": "{新聞|しんぶん}によれば、{駅前|えきまえ}に{大|おお}きな{店|みせ}ができるらしい。",
+    "en": "According to the newspaper, a big shop is opening in front of the station."
+   }
+  ],
+  "items": [
+   {
+    "kind": "particle",
+    "ja": "ニュース［　］、{電車|でんしゃ}が{止|と}まっているそうです。",
+    "options": [
+     "にとって",
+     "によると",
+     "について"
+    ],
+    "answer": 1,
+    "why_ja": "ニュースが{情報|じょうほう}の{出|で}どころなので「によると」です。",
+    "why_en": "The news is the source of the information: によると."
+   },
+   {
+    "kind": "conjugation",
+    "ja": "{医者|いしゃ}によると、{一週間|いっしゅうかん}で［　］。",
+    "options": [
+     "{治|なお}るそうだ",
+     "{治|なお}りそうだ",
+     "{治|なお}ろう"
+    ],
+    "answer": 0,
+    "why_ja": "{聞|き}いた{話|はなし}なので、{伝聞|でんぶん}の「{普通形|ふつうけい}＋そうだ」で{終|お}わります。",
+    "why_en": "It's hearsay, so the sentence ends with plain form + そうだ."
+   },
+   {
+    "kind": "choice",
+    "ja": "{友達|ともだち}の{話|はなし}［　］、あの{店|みせ}のケーキはとてもおいしいらしい。",
+    "options": [
+     "に{比|くら}べて",
+     "の{代|か}わりに",
+     "によれば"
+    ],
+    "answer": 2,
+    "why_ja": "{友達|ともだち}の{話|はなし}から{聞|き}いた{情報|じょうほう}なので「によれば」です。",
+    "why_en": "The friend's story is the source: によれば."
+   },
+   {
+    "kind": "meaning",
+    "ja": "「{調査|ちょうさ}によると、{若者|わかもの}の{読書|どくしょ}の{時間|じかん}が{減|へ}っているそうだ。」→［　］。",
+    "options": [
+     "{調査|ちょうさ}の{結果|けっか}としてそう{言|い}われている",
+     "{話|はな}す{人|ひと}が{自分|じぶん}でそう{決|き}めた",
+     "これから{調査|ちょうさ}をする{予定|よてい}だ"
+    ],
+    "answer": 0,
+    "why_ja": "「によると」は{情報|じょうほう}の{出|で}どころです。{調査|ちょうさ}がそう{言|い}っている、という{意味|いみ}です。",
+    "why_en": "によると gives the source: the survey says so."
+   },
+   {
+    "kind": "choice",
+    "ja": "{天気|てんき}{予報|よほう}によれば、{午後|ごご}から{雨|あめ}が［　］。",
+    "options": [
+     "{降|ふ}りましょう",
+     "{降|ふ}るということだ",
+     "{降|ふ}ってください"
+    ],
+    "answer": 1,
+    "why_ja": "{予報|よほう}から{得|え}た{情報|じょうほう}を{伝|つた}えるので、「〜ということだ」で{終|お}わるのが{自然|しぜん}です。",
+    "why_en": "Passing on information from the forecast: ということだ fits."
+   },
+   {
+    "kind": "particle",
+    "ja": "{先輩|せんぱい}の{話|はなし}によ［　］、{部長|ぶちょう}は{来月|らいげつ}{転勤|てんきん}するらしい。",
+    "options": [
+     "って",
+     "らず",
+     "れば"
+    ],
+    "answer": 2,
+    "why_ja": "「によれば」は「によると」と{同|おな}じ{意味|いみ}です。「によって」は{原因|げんいん}や{手段|しゅだん}を{表|あらわ}すので、ここでは{合|あ}いません。",
+    "why_en": "によれば = according to. によって marks cause or means, not a source."
+   }
+  ]
+ },
+ {
+  "id": "n3_sou_da_hearsay",
+  "pattern": "〜そうだ（{伝聞|でんぶん}）",
+  "level": "N3",
+  "meaning_en": "I hear that ~; they say ~ (hearsay)",
+  "explanation_ja": "{普通形|ふつうけい}＋「そうだ」は、ほかの{人|ひと}から{聞|き}いたことや、{読|よ}んだことを{伝|つた}える{言|い}い{方|かた}です。「{雨|あめ}が{降|ふ}りそうだ」（{様子|ようす}）とは{形|かたち}も{意味|いみ}も{違|ちが}います。{伝聞|でんぶん}の「そうだ」は{過去形|かこけい}や{否定形|ひていけい}になりません。",
+  "explanation_en": "Plain form + そうだ reports what you heard or read. Don't confuse it with stem + そうだ (\"looks like\"). Hearsay そうだ itself never becomes past or negative.",
+  "one_liner_ja": "{普通形|ふつうけい}＋「そうだ」は{聞|き}いた{話|はなし}を{伝|つた}えます。",
+  "requires": [
+   "n4_sou_look"
+  ],
+  "examples": [
+   {
+    "ja": "{田中|たなか}さんは{来月|らいげつ}{結婚|けっこん}するそうです。",
+    "en": "I hear Tanaka is getting married next month."
+   },
+   {
+    "ja": "あの{映画|えいが}はとても{面白|おもしろ}いそうだ。",
+    "en": "They say that movie is really interesting."
+   }
+  ],
+  "items": [
+   {
+    "kind": "conjugation",
+    "ja": "ニュースによると、{昨日|きのう}{大|おお}きな{地震|じしん}が［　］そうです。",
+    "options": [
+     "あった",
+     "あり",
+     "ある"
+    ],
+    "answer": 0,
+    "why_ja": "{伝聞|でんぶん}の「そうだ」は{普通形|ふつうけい}につきます。{昨日|きのう}のことなので「あった」です。",
+    "why_en": "Hearsay そうだ follows the plain form; it happened yesterday, so あった."
+   },
+   {
+    "kind": "meaning",
+    "ja": "「{明日|あした}は{雨|あめ}が{降|ふ}るそうです。」→［　］。",
+    "options": [
+     "{空|そら}を{見|み}て、{降|ふ}りそうだと{思|おも}った",
+     "{予報|よほう}などで、{降|ふ}ると{聞|き}いた",
+     "{降|ふ}ってほしいと{思|おも}っている"
+    ],
+    "answer": 1,
+    "why_ja": "「{降|ふ}るそうです」は{普通形|ふつうけい}＋そうだなので、{聞|き}いた{話|はなし}です。",
+    "why_en": "降るそうです is hearsay: you heard it will rain."
+   },
+   {
+    "kind": "conjugation",
+    "ja": "{山田|やまだ}さんの{話|はなし}では、あのレストランはとても［　］そうだ。",
+    "options": [
+     "{有名|ゆうめい}な",
+     "{有名|ゆうめい}",
+     "{有名|ゆうめい}だ"
+    ],
+    "answer": 2,
+    "why_ja": "な{形容詞|けいようし}の{伝聞|でんぶん}は「〜だそうだ」です。「{有名|ゆうめい}そうだ」は「{有名|ゆうめい}に{見|み}える」という{意味|いみ}になります。",
+    "why_en": "With な-adjectives, hearsay is 〜だそうだ. 有名そうだ would mean \"looks famous\"."
+   },
+   {
+    "kind": "choice",
+    "ja": "{天気|てんき}{予報|よほう}によると、{今夜|こんや}は［　］。",
+    "options": [
+     "{寒|さむ}くなるそうだ",
+     "{寒|さむ}くなりそうだった",
+     "{寒|さむ}くなろう"
+    ],
+    "answer": 0,
+    "why_ja": "{予報|よほう}から{聞|き}いたことなので{伝聞|でんぶん}の「〜そうだ」です。",
+    "why_en": "Information from the forecast: hearsay そうだ."
+   },
+   {
+    "kind": "conjugation",
+    "ja": "{兄|あに}の{会社|かいしゃ}は{土曜日|どようび}も［　］そうだ。",
+    "options": [
+     "{休|やす}みじゃない",
+     "{休|やす}みではないの",
+     "{休|やす}みなさ"
+    ],
+    "answer": 0,
+    "why_ja": "{名詞|めいし}の{否定|ひてい}の{普通形|ふつうけい}「{休|やす}みじゃない」＋「そうだ」です。",
+    "why_en": "Plain negative of a noun (休みじゃない) + そうだ."
+   },
+   {
+    "kind": "choice",
+    "ja": "このケーキ、［　］。{一|ひと}つ{食|た}べてみよう。",
+    "options": [
+     "おいしいそうだ",
+     "おいしかったそうだ",
+     "おいしそうだ"
+    ],
+    "answer": 2,
+    "why_ja": "{目|め}の{前|まえ}のケーキを{見|み}て{感|かん}じたことなので、{様子|ようす}の「おいしそうだ」です。{伝聞|でんぶん}ではありません。",
+    "why_en": "You're judging by how it looks right in front of you: おいしそうだ, not hearsay."
+   }
+  ]
+ },
+ {
+  "id": "n3_you_ni_iu",
+  "pattern": "〜ように{言|い}う／〜ように{頼|たの}む",
+  "level": "N3",
+  "meaning_en": "tell / ask someone to do ~ (indirect request or order)",
+  "explanation_ja": "{人|ひと}に{言|い}われた{命令|めいれい}やお{願|ねが}いを、ほかの{人|ひと}に{伝|つた}えるときの{言|い}い{方|かた}です。{動詞|どうし}の{辞書形|じしょけい}か「ない{形|けい}」に「ように」をつけ、「{言|い}う・{頼|たの}む・{注意|ちゅうい}する」などを{続|つづ}けます。",
+  "explanation_en": "Use dictionary form or ない-form + ように + 言う／頼む／注意する to report an instruction or request: \"told me to ~ / not to ~\".",
+  "one_liner_ja": "「〜ように{言|い}う」は{命令|めいれい}やお{願|ねが}いを{間接的|かんせつてき}に{伝|つた}えます。",
+  "requires": [
+   "n3_you_ni"
+  ],
+  "examples": [
+   {
+    "ja": "{先生|せんせい}に{宿題|しゅくだい}を{早|はや}く{出|だ}すように{言|い}われた。",
+    "en": "The teacher told me to hand in my homework soon."
+   },
+   {
+    "ja": "{母|はは}に{夜|よる}{遅|おそ}くまで{遊|あそ}ばないように{注意|ちゅうい}された。",
+    "en": "My mother warned me not to stay out playing late."
+   }
+  ],
+  "items": [
+   {
+    "kind": "conjugation",
+    "ja": "{医者|いしゃ}に、お{酒|さけ}を［　］ように{言|い}われました。",
+    "options": [
+     "{飲|の}まない",
+     "{飲|の}まなくて",
+     "{飲|の}みません"
+    ],
+    "answer": 0,
+    "why_ja": "「ように」の{前|まえ}は{辞書形|じしょけい}か「ない{形|けい}」です。「{飲|の}まないように」です。",
+    "why_en": "Before ように use the dictionary or ない-form: 飲まないように."
+   },
+   {
+    "kind": "conjugation",
+    "ja": "{部長|ぶちょう}に、{会議|かいぎ}の{資料|しりょう}をコピーする［　］{頼|たの}まれた。",
+    "options": [
+     "ために",
+     "ように",
+     "そうに"
+    ],
+    "answer": 1,
+    "why_ja": "{頼|たの}まれた{内容|ないよう}を{伝|つた}えるときは「〜ように{頼|たの}む」です。",
+    "why_en": "The content of a request is marked with ように + 頼む."
+   },
+   {
+    "kind": "meaning",
+    "ja": "「{父|ちち}に{早|はや}く{寝|ね}るように{言|い}われた。」→［　］。",
+    "options": [
+     "{父|ちち}が{早|はや}く{寝|ね}た",
+     "{私|わたし}が{父|ちち}に{早|はや}く{寝|ね}てと{頼|たの}んだ",
+     "{父|ちち}が「{早|はや}く{寝|ね}なさい」と{言|い}った"
+    ],
+    "answer": 2,
+    "why_ja": "「〜ように{言|い}われた」は、{相手|あいて}から{命令|めいれい}された{内容|ないよう}を{表|あらわ}します。",
+    "why_en": "〜ように言われた reports an order given to you: Dad said \"Go to bed early\"."
+   },
+   {
+    "kind": "choice",
+    "ja": "{田中|たなか}さんに、{明日|あした}は{九時|くじ}までに［　］{伝|つた}えてください。",
+    "options": [
+     "{来|く}るように",
+     "{来|き}たように",
+     "{来|こ}ようと"
+    ],
+    "answer": 0,
+    "why_ja": "{伝言|でんごん}の{内容|ないよう}は「{辞書形|じしょけい}＋ように」で{表|あらわ}します。",
+    "why_en": "Pass on the instruction with dictionary form + ように."
+   },
+   {
+    "kind": "choice",
+    "ja": "{図書館|としょかん}の{人|ひと}に、{大|おお}きな{声|こえ}で［　］{注意|ちゅうい}された。",
+    "options": [
+     "{話|はな}さないで",
+     "{話|はな}さないように",
+     "{話|はな}さないそうに"
+    ],
+    "answer": 1,
+    "why_ja": "「〜ないように{注意|ちゅうい}する」で、してはいけないことを{伝|つた}えます。",
+    "why_en": "〜ないように注意する: warned not to do something."
+   },
+   {
+    "kind": "conjugation",
+    "ja": "{友達|ともだち}に{駅|えき}まで{迎|むか}えに［　］ように{頼|たの}んだ。",
+    "options": [
+     "{来|き}て",
+     "{来|き}た",
+     "{来|く}る"
+    ],
+    "answer": 2,
+    "why_ja": "「ように」の{前|まえ}は{辞書形|じしょけい}なので「{来|く}る」です。",
+    "why_en": "Dictionary form before ように: 来る."
+   }
+  ]
+ },
+ {
+  "id": "n3_dake_de",
+  "pattern": "〜だけで",
+  "level": "N3",
+  "meaning_en": "just by ~; merely ~ (and that alone is enough)",
+  "explanation_ja": "「〜だけで」は、「それをするだけ、それがあるだけで、{十分|じゅうぶん}ある{結果|けっか}になる」という{意味|いみ}です。{動詞|どうし}の{辞書形|じしょけい}や{名詞|めいし}につきます。「{聞|き}くだけで{楽|たの}しい」のように{使|つか}います。",
+  "explanation_en": "だけで means that one small thing alone is enough to bring about the result: \"just hearing it makes me happy\". It follows a dictionary-form verb or a noun.",
+  "one_liner_ja": "「〜だけで」は「それだけで{十分|じゅうぶん}」という{意味|いみ}です。",
+  "requires": [],
+  "examples": [
+   {
+    "ja": "{海|うみ}の{写真|しゃしん}を{見|み}るだけで、{気持|きも}ちが{落|お}ち{着|つ}く。",
+    "en": "Just looking at photos of the sea calms me down."
+   },
+   {
+    "ja": "このボタンを{押|お}すだけで、お{湯|ゆ}が{出|で}ます。",
+    "en": "Just press this button and hot water comes out."
+   }
+  ],
+  "items": [
+   {
+    "kind": "choice",
+    "ja": "{好|す}きな{歌手|かしゅ}の{声|こえ}を{聞|き}く［　］、{元気|げんき}が{出|で}る。",
+    "options": [
+     "だけで",
+     "ばかりか",
+     "うちに"
+    ],
+    "answer": 0,
+    "why_ja": "{聞|き}くことだけで{十分|じゅうぶん}{元気|げんき}になる、という{意味|いみ}なので「だけで」です。",
+    "why_en": "Just hearing it is enough to cheer me up: だけで."
+   },
+   {
+    "kind": "meaning",
+    "ja": "「{想像|そうぞう}するだけで{怖|こわ}い。」→［　］。",
+    "options": [
+     "{想像|そうぞう}しても{怖|こわ}くない",
+     "{実際|じっさい}に{見|み}なくても、{考|かんが}えただけで{怖|こわ}い",
+     "{想像|そうぞう}するのが{好|す}きだ"
+    ],
+    "answer": 1,
+    "why_ja": "「だけで」は、{少|すこ}しのことで{十分|じゅうぶん}そうなる、という{意味|いみ}です。",
+    "why_en": "だけで: even just imagining it is scary."
+   },
+   {
+    "kind": "conjugation",
+    "ja": "このアプリは、{写真|しゃしん}を［　］だけで{料理|りょうり}の{名前|なまえ}が{分|わ}かる。",
+    "options": [
+     "{撮|と}って",
+     "{撮|と}った",
+     "{撮|と}る"
+    ],
+    "answer": 2,
+    "why_ja": "「だけで」の{前|まえ}の{動詞|どうし}は{辞書形|じしょけい}がふつうです。",
+    "why_en": "Dictionary form before だけで: 撮るだけで."
+   },
+   {
+    "kind": "choice",
+    "ja": "{彼|かれ}は{一度|いちど}［　］で、{人|ひと}の{名前|なまえ}を{覚|おぼ}えてしまう。",
+    "options": [
+     "{聞|き}くだけ",
+     "{聞|き}くばかり",
+     "{聞|き}くほど"
+    ],
+    "answer": 0,
+    "why_ja": "{一回|いっかい}{聞|き}くことで{十分|じゅうぶん}{覚|おぼ}える、という{意味|いみ}なので「{聞|き}くだけで」です。",
+    "why_en": "Hearing it once is enough: 聞くだけで."
+   },
+   {
+    "kind": "choice",
+    "ja": "{毎日|まいにち}{十分|じゅっぷん}{歩|ある}く［　］、{体|からだ}の{調子|ちょうし}がよくなった。",
+    "options": [
+     "ように",
+     "だけで",
+     "ために"
+    ],
+    "answer": 1,
+    "why_ja": "{短|みじか}い{散歩|さんぽ}だけで{効果|こうか}があった、という{意味|いみ}なので「だけで」です。",
+    "why_en": "Just ten minutes of walking was enough: だけで."
+   },
+   {
+    "kind": "meaning",
+    "ja": "「{顔|かお}を{見|み}るだけでうれしい。」に{近|ちか}いのは［　］。",
+    "options": [
+     "{顔|かお}を{見|み}ても、うれしくない",
+     "{顔|かお}しか{見|み}たくない",
+     "{顔|かお}を{見|み}られれば、それで{十分|じゅうぶん}うれしい"
+    ],
+    "answer": 2,
+    "why_ja": "「だけで」は「それで{十分|じゅうぶん}」という{気持|きも}ちを{表|あらわ}します。",
+    "why_en": "だけで: seeing their face is enough to make me happy."
+   }
+  ]
+ },
+ {
+  "id": "n3_to_shitemo",
+  "pattern": "〜としても",
+  "level": "N3",
+  "meaning_en": "even if ~; even supposing ~",
+  "explanation_ja": "「〜としても」は「もし〜だと{考|かんが}えても」という{意味|いみ}で、{後|あと}ろには{前|まえ}の{内容|ないよう}から{期待|きたい}されることと{違|ちが}う{結果|けっか}が{来|き}ます。{普通形|ふつうけい}につきます。「たとえ」といっしょに{使|つか}うこともあります。",
+  "explanation_en": "としても = \"even supposing ~\"; the result goes against what you'd expect. It follows plain forms and often pairs with たとえ.",
+  "one_liner_ja": "「〜としても」は「もし〜でも」という{仮定|かてい}の{逆接|ぎゃくせつ}です。",
+  "requires": [],
+  "examples": [
+   {
+    "ja": "{今|いま}から{急|いそ}いだとしても、{電車|でんしゃ}には{間|ま}に{合|あ}わないだろう。",
+    "en": "Even if we hurry now, we probably won't make the train."
+   },
+   {
+    "ja": "お{金|かね}があったとしても、そんなに{高|たか}いかばんは{買|か}わない。",
+    "en": "Even if I had the money, I wouldn't buy such an expensive bag."
+   }
+  ],
+  "items": [
+   {
+    "kind": "choice",
+    "ja": "{宝|たから}くじが{当|あ}たった［　］、{仕事|しごと}はやめないつもりだ。",
+    "options": [
+     "としても",
+     "おかげで",
+     "ところ"
+    ],
+    "answer": 0,
+    "why_ja": "「もし{当|あ}たっても」という{仮定|かてい}で、{後|あと}ろは{予想|よそう}と{反対|はんたい}の{内容|ないよう}なので「としても」です。",
+    "why_en": "Even supposing I won, I'd keep working: としても."
+   },
+   {
+    "kind": "conjugation",
+    "ja": "{彼|かれ}が［　］としても、{私|わたし}は{一人|ひとり}で{行|い}きます。",
+    "options": [
+     "{来|こ}ない",
+     "{来|こ}なくて",
+     "{来|こ}ず"
+    ],
+    "answer": 0,
+    "why_ja": "「としても」は{普通形|ふつうけい}につきます。",
+    "why_en": "としても follows the plain form: 来ないとしても."
+   },
+   {
+    "kind": "meaning",
+    "ja": "「{雨|あめ}が{降|ふ}ったとしても、{試合|しあい}は{行|おこな}われます。」→［　］。",
+    "options": [
+     "{雨|あめ}が{降|ふ}ったら{試合|しあい}は{中止|ちゅうし}だ",
+     "{雨|あめ}が{降|ふ}ったので{試合|しあい}がある",
+     "{雨|あめ}が{降|ふ}っても{降|ふ}らなくても{試合|しあい}はある"
+    ],
+    "answer": 2,
+    "why_ja": "「〜としても」は「もし〜でも、{結果|けっか}は{変|か}わらない」という{意味|いみ}です。",
+    "why_en": "Even if it rains, the match goes ahead."
+   },
+   {
+    "kind": "choice",
+    "ja": "たとえ{冗談|じょうだん}だった［　］、そんなことを{言|い}ってはいけない。",
+    "options": [
+     "ので",
+     "としても",
+     "から"
+    ],
+    "answer": 1,
+    "why_ja": "「たとえ〜としても」で「もし〜でも」という{意味|いみ}になります。",
+    "why_en": "たとえ〜としても: even if it was a joke."
+   },
+   {
+    "kind": "conjugation",
+    "ja": "その{話|はなし}が［　］としても、{今|いま}はだれにも{言|い}わないでください。",
+    "options": [
+     "{本当|ほんとう}な",
+     "{本当|ほんとう}だ",
+     "{本当|ほんとう}の"
+    ],
+    "answer": 1,
+    "why_ja": "{名詞|めいし}やな{形容詞|けいようし}は「〜だとしても」になります。",
+    "why_en": "Nouns and な-adjectives take だ: 本当だとしても."
+   },
+   {
+    "kind": "choice",
+    "ja": "{今日|きょう}{出発|しゅっぱつ}した［　］、{着|つ}くのは{明日|あした}の{夜|よる}になる。",
+    "options": [
+     "ばかりに",
+     "とたん",
+     "としても"
+    ],
+    "answer": 2,
+    "why_ja": "「{今日|きょう}{出発|しゅっぱつ}しても」という{仮定|かてい}なので「としても」です。",
+    "why_en": "Even supposing we left today: としても."
+   }
+  ]
+ },
+ {
+  "id": "n3_ni_kuwaete",
+  "pattern": "〜に{加|くわ}えて",
+  "level": "N3",
+  "meaning_en": "in addition to ~; on top of ~",
+  "explanation_ja": "「〜に{加|くわ}えて」は「〜だけでなく、さらに」という{意味|いみ}で、{同|おな}じようなことをもう{一|ひと}つ{足|た}すときに{使|つか}います。{名詞|めいし}につきます。{少|すこ}しかたい{言|い}い{方|かた}です。",
+  "explanation_en": "に加えて adds one more item of the same kind: \"on top of ~\". It follows a noun and is slightly formal.",
+  "one_liner_ja": "「〜に{加|くわ}えて」は「〜だけでなく、さらに」です。",
+  "requires": [],
+  "examples": [
+   {
+    "ja": "{強|つよ}い{雨|あめ}に{加|くわ}えて、{風|かぜ}も{強|つよ}くなってきた。",
+    "en": "On top of the heavy rain, the wind has picked up too."
+   },
+   {
+    "ja": "この{仕事|しごと}は、{英語|えいご}に{加|くわ}えて{中国語|ちゅうごくご}も{必要|ひつよう}です。",
+    "en": "This job requires Chinese in addition to English."
+   }
+  ],
+  "items": [
+   {
+    "kind": "choice",
+    "ja": "{給料|きゅうりょう}［　］、{交通費|こうつうひ}も{出|で}ます。",
+    "options": [
+     "に{加|くわ}えて",
+     "に{比|くら}べて",
+     "に{対|たい}して"
+    ],
+    "answer": 0,
+    "why_ja": "{給料|きゅうりょう}だけでなく{交通費|こうつうひ}も、と{足|た}しているので「に{加|くわ}えて」です。",
+    "why_en": "Adding transport costs on top of salary: に加えて."
+   },
+   {
+    "kind": "meaning",
+    "ja": "「{熱|ねつ}に{加|くわ}えて、{咳|せき}も{出|で}てきた。」→［　］。",
+    "options": [
+     "{熱|ねつ}は{下|さ}がって、{咳|せき}だけになった",
+     "{熱|ねつ}があるうえに、{咳|せき}も{出|で}ている",
+     "{熱|ねつ}のせいで{咳|せき}が{止|と}まった"
+    ],
+    "answer": 1,
+    "why_ja": "「に{加|くわ}えて」は、{前|まえ}のことに{後|あと}のことが{足|た}されるという{意味|いみ}です。",
+    "why_en": "に加えて: there's a cough on top of the fever."
+   },
+   {
+    "kind": "particle",
+    "ja": "{試験|しけん}の{点数|てんすう}［　］{加|くわ}えて、{面接|めんせつ}の{結果|けっか}も{見|み}ます。",
+    "options": [
+     "を",
+     "で",
+     "に"
+    ],
+    "answer": 2,
+    "why_ja": "{決|き}まった{形|かたち}は「〜に{加|くわ}えて」です。",
+    "why_en": "The fixed form is に加えて."
+   },
+   {
+    "kind": "choice",
+    "ja": "このホテルは{駅|えき}から{近|ちか}いの［　］、{値段|ねだん}も{安|やす}い。",
+    "options": [
+     "に{加|くわ}えて",
+     "にしては",
+     "のかわりに"
+    ],
+    "answer": 0,
+    "why_ja": "「{近|ちか}いこと」に「{安|やす}いこと」を{足|た}しているので「に{加|くわ}えて」です。",
+    "why_en": "Cheap on top of being close: に加えて."
+   },
+   {
+    "kind": "choice",
+    "ja": "{今年|ことし}は{暑|あつ}さに{加|くわ}えて［　］。",
+    "options": [
+     "{涼|すず}しい{日|ひ}も{多|おお}かった",
+     "{雨|あめ}も{少|すく}なく、{野菜|やさい}が{育|そだ}たなかった",
+     "{暑|あつ}くなかった"
+    ],
+    "answer": 1,
+    "why_ja": "「に{加|くわ}えて」の{後|あと}ろには、{前|まえ}と{同|おな}じ{方向|ほうこう}のことが{来|き}ます。{暑|あつ}さと{雨|あめ}の{少|すく}なさは、どちらも{困|こま}ることです。",
+    "why_en": "After に加えて comes something in the same direction: heat plus little rain."
+   },
+   {
+    "kind": "meaning",
+    "ja": "「に{加|くわ}えて」と{同|おな}じような{意味|いみ}の{言葉|ことば}は［　］。",
+    "options": [
+     "〜の{代|か}わりに",
+     "〜にしては",
+     "〜だけでなく"
+    ],
+    "answer": 2,
+    "why_ja": "どちらも「それだけではなく、ほかにもある」という{意味|いみ}です。",
+    "why_en": "だけでなく also means \"not only ~ but also\"."
+   }
+  ]
+ },
+ {
+  "id": "n3_ni_mukete",
+  "pattern": "〜に{向|む}けて",
+  "level": "N3",
+  "meaning_en": "toward (a goal or date); aimed at ~",
+  "explanation_ja": "「〜に{向|む}けて」は、ある{目標|もくひょう}や{日|ひ}を{目指|めざ}して、{準備|じゅんび}や{努力|どりょく}をするときに{使|つか}います。また、ある{相手|あいて}に{向|む}かって{何|なに}かをする、という{意味|いみ}もあります。{名詞|めいし}につきます。",
+  "explanation_en": "に向けて means working toward a goal or date (\"in preparation for ~\"), or directing something at someone. It follows a noun.",
+  "one_liner_ja": "「〜に{向|む}けて」は{目標|もくひょう}を{目指|めざ}して{進|すす}むことです。",
+  "requires": [],
+  "examples": [
+   {
+    "ja": "{来月|らいげつ}の{大会|たいかい}に{向|む}けて、{毎日|まいにち}{練習|れんしゅう}している。",
+    "en": "We're practicing every day for next month's tournament."
+   },
+   {
+    "ja": "{市長|しちょう}は{市民|しみん}に{向|む}けてメッセージを{出|だ}した。",
+    "en": "The mayor issued a message to the citizens."
+   }
+  ],
+  "items": [
+   {
+    "kind": "choice",
+    "ja": "{試験|しけん}［　］、{計画|けいかく}を{立|た}てて{勉強|べんきょう}しよう。",
+    "options": [
+     "に{向|む}けて",
+     "について",
+     "によって"
+    ],
+    "answer": 0,
+    "why_ja": "{試験|しけん}という{目標|もくひょう}を{目指|めざ}して{勉強|べんきょう}するので「に{向|む}けて」です。",
+    "why_en": "Studying toward the exam: に向けて."
+   },
+   {
+    "kind": "meaning",
+    "ja": "「オープンに{向|む}けて、{店|みせ}の{準備|じゅんび}が{進|すす}んでいる。」→［　］。",
+    "options": [
+     "{店|みせ}はもう{閉|し}まった",
+     "{店|みせ}が{開|ひら}く{日|ひ}を{目指|めざ}して{準備|じゅんび}している",
+     "{店|みせ}の{前|まえ}に{向|む}かって{歩|ある}いている"
+    ],
+    "answer": 1,
+    "why_ja": "「〜に{向|む}けて」は、その{日|ひ}や{目標|もくひょう}を{目指|めざ}すという{意味|いみ}です。",
+    "why_en": "に向けて: preparing for the opening day."
+   },
+   {
+    "kind": "particle",
+    "ja": "{世界|せかい}の{人々|ひとびと}［　］{向|む}けて、{平和|へいわ}を{訴|うった}えた。",
+    "options": [
+     "を",
+     "が",
+     "に"
+    ],
+    "answer": 2,
+    "why_ja": "{決|き}まった{形|かたち}は「〜に{向|む}けて」です。",
+    "why_en": "The fixed form is に向けて."
+   },
+   {
+    "kind": "choice",
+    "ja": "{夏|なつ}の{旅行|りょこう}に{向|む}けて、［　］。",
+    "options": [
+     "{去年|きょねん}{旅行|りょこう}した",
+     "{少|すこ}しずつお{金|かね}をためている",
+     "{旅行|りょこう}はきらいだ"
+    ],
+    "answer": 1,
+    "why_ja": "「に{向|む}けて」の{後|あと}ろには、{目標|もくひょう}のための{準備|じゅんび}や{努力|どりょく}が{来|き}ます。",
+    "why_en": "After に向けて comes preparation for the goal: saving money."
+   },
+   {
+    "kind": "choice",
+    "ja": "{新製品|しんせいひん}の{発売|はつばい}［　］、{社員|しゃいん}は{夜|よる}{遅|おそ}くまで{働|はたら}いている。",
+    "options": [
+     "に{向|む}けて",
+     "のくせに",
+     "に{比|くら}べて"
+    ],
+    "answer": 0,
+    "why_ja": "{発売|はつばい}という{目標|もくひょう}のために{働|はたら}いているので「に{向|む}けて」です。",
+    "why_en": "Working toward the product launch: に向けて."
+   },
+   {
+    "kind": "meaning",
+    "ja": "「{子|こ}ども{向|む}け」と「{子|こ}どもに{向|む}けて」で、{目標|もくひょう}の{日|ひ}に{向|む}かう{意味|いみ}を{持|も}つのは［　］。",
+    "options": [
+     "{両方|りょうほう}",
+     "どちらでもない",
+     "「に{向|む}けて」だけ"
+    ],
+    "answer": 2,
+    "why_ja": "「〜{向|む}け」は「〜のために{作|つく}られた」という{意味|いみ}で、{目標|もくひょう}の{日|ひ}に{向|む}かう{意味|いみ}はありません。「に{向|む}けて」は{目標|もくひょう}にも{使|つか}えます。",
+    "why_en": "向け means \"made for\"; only に向けて can mean working toward a target."
+   }
+  ]
+ },
+ {
+  "id": "n3_muke",
+  "pattern": "〜{向|む}け／〜{向|む}き",
+  "level": "N3",
+  "meaning_en": "made for ~ (向け) / suited to ~ (向き)",
+  "explanation_ja": "「〜{向|む}け」は「〜のために{作|つく}られた」という{意味|いみ}です。「〜{向|む}き」は「〜に{合|あ}っている」という{意味|いみ}で、{初|はじ}めから{目的|もくてき}があったかどうかは{関係|かんけい}ありません。どちらも{名詞|めいし}につき、「〜{向|む}けの{本|ほん}」「〜{向|む}きだ」のように{使|つか}います。",
+  "explanation_en": "向け = designed for a target group; 向き = happens to suit someone, whatever the original intent. Both follow nouns: 子ども向けの本, 初心者向きだ.",
+  "one_liner_ja": "「{向|む}け」は「〜のために{作|つく}った」、「{向|む}き」は「〜に{合|あ}う」です。",
+  "requires": [],
+  "examples": [
+   {
+    "ja": "これは{外国人|がいこくじん}{向|む}けの{日本語|にほんご}の{雑誌|ざっし}です。",
+    "en": "This is a Japanese magazine for foreigners."
+   },
+   {
+    "ja": "この{山|やま}は{道|みち}が{平|たい}らなので、{初心者|しょしんしゃ}{向|む}きだ。",
+    "en": "This mountain has flat paths, so it's good for beginners."
+   }
+  ],
+  "items": [
+   {
+    "kind": "choice",
+    "ja": "このアニメは{子|こ}ども［　］に{作|つく}られたが、{大人|おとな}にも{人気|にんき}がある。",
+    "options": [
+     "{向|む}け",
+     "{向|む}き",
+     "{向|む}かい"
+    ],
+    "answer": 0,
+    "why_ja": "{子|こ}どもを{対象|たいしょう}として{作|つく}ったので「{向|む}け」です。",
+    "why_en": "It was made for children: 向け."
+   },
+   {
+    "kind": "choice",
+    "ja": "この{部屋|へや}は{狭|せま}いので、{家族|かぞく}より{一人暮|ひとりぐ}らし［　］だ。",
+    "options": [
+     "{向|む}け",
+     "{向|む}き",
+     "{向|む}かって"
+    ],
+    "answer": 1,
+    "why_ja": "{一人暮|ひとりぐ}らしに{合|あ}っている、という{意味|いみ}なので「{向|む}き」です。",
+    "why_en": "It suits someone living alone: 向き."
+   },
+   {
+    "kind": "meaning",
+    "ja": "「{高齢者|こうれいしゃ}{向|む}けのスマホ」とは［　］。",
+    "options": [
+     "{高齢者|こうれいしゃ}が{作|つく}ったスマホ",
+     "{高齢者|こうれいしゃ}が{使|つか}えないスマホ",
+     "{高齢者|こうれいしゃ}が{使|つか}いやすいように{作|つく}られたスマホ"
+    ],
+    "answer": 2,
+    "why_ja": "「〜{向|む}け」は「〜のために{作|つく}られた」という{意味|いみ}です。",
+    "why_en": "向け: designed for elderly users."
+   },
+   {
+    "kind": "particle",
+    "ja": "{留学生|りゅうがくせい}{向|む}け［　］{説明会|せつめいかい}が{開|ひら}かれた。",
+    "options": [
+     "が",
+     "の",
+     "で"
+    ],
+    "answer": 1,
+    "why_ja": "{名詞|めいし}を{説明|せつめい}するときは「〜{向|む}けの＋{名詞|めいし}」になります。",
+    "why_en": "To modify a noun: 向けの + noun."
+   },
+   {
+    "kind": "choice",
+    "ja": "この{仕事|しごと}は{人|ひと}と{話|はな}すのが{好|す}きな{人|ひと}［　］だと{思|おも}う。",
+    "options": [
+     "{向|む}き",
+     "{向|む}け",
+     "{向|む}けて"
+    ],
+    "answer": 0,
+    "why_ja": "そういう{人|ひと}に{合|あ}っている、という{意味|いみ}なので「{向|む}き」です。",
+    "why_en": "The job suits sociable people: 向き."
+   },
+   {
+    "kind": "choice",
+    "ja": "{観光客|かんこうきゃく}［　］の{地図|ちず}が、{駅|えき}で{無料|むりょう}でもらえる。",
+    "options": [
+     "{向|む}き",
+     "{向|む}いて",
+     "{向|む}け"
+    ],
+    "answer": 2,
+    "why_ja": "{観光客|かんこうきゃく}のために{作|つく}った{地図|ちず}なので「{向|む}け」です。",
+    "why_en": "A map made for tourists: 向け."
+   }
+  ]
+ },
+ {
+  "id": "n3_dake_de_naku",
+  "pattern": "〜だけでなく／〜ばかりでなく",
+  "level": "N3",
+  "meaning_en": "not only ~ but also",
+  "explanation_ja": "「〜だけでなく」「〜ばかりでなく」は「〜だけではなく、ほかにも」という{意味|いみ}です。{後|あと}ろによく「も」が{来|き}ます。{名詞|めいし}や{普通形|ふつうけい}につきます（な{形容詞|けいようし}は「〜なだけでなく」）。",
+  "explanation_en": "だけでなく／ばかりでなく = \"not only ~ (but also)\"; the second part usually has も. It follows nouns and plain forms (な-adjectives take な).",
+  "one_liner_ja": "「〜だけでなく」は「〜だけではなく、ほかにも」です。",
+  "requires": [],
+  "examples": [
+   {
+    "ja": "この{店|みせ}は{安|やす}いだけでなく、{料理|りょうり}もおいしい。",
+    "en": "This restaurant is not only cheap, the food is good too."
+   },
+   {
+    "ja": "{彼|かれ}は{英語|えいご}ばかりでなく、フランス{語|ご}も{話|はな}せる。",
+    "en": "He can speak not only English but also French."
+   }
+  ],
+  "items": [
+   {
+    "kind": "particle",
+    "ja": "{兄|あに}は{料理|りょうり}だけでなく、{掃除|そうじ}［　］{得意|とくい}だ。",
+    "options": [
+     "が",
+     "も",
+     "を"
+    ],
+    "answer": 1,
+    "why_ja": "「だけでなく」の{後|あと}ろは、{足|た}すことを{表|あらわ}す「も」がよく{使|つか}われます。",
+    "why_en": "After だけでなく, も marks the added item."
+   },
+   {
+    "kind": "conjugation",
+    "ja": "この{町|まち}は［　］だけでなく、{安全|あんぜん}だ。",
+    "options": [
+     "{静|しず}か",
+     "{静|しず}かな",
+     "{静|しず}かだ"
+    ],
+    "answer": 1,
+    "why_ja": "な{形容詞|けいようし}は「〜なだけでなく」になります。",
+    "why_en": "な-adjectives take な: 静かなだけでなく."
+   },
+   {
+    "kind": "meaning",
+    "ja": "「{彼女|かのじょ}は{歌|うた}だけでなく、ダンスも{上手|じょうず}だ。」→［　］。",
+    "options": [
+     "{歌|うた}は{上手|じょうず}だが、ダンスは{下手|へた}だ",
+     "{歌|うた}しかできない",
+     "{歌|うた}もダンスも{上手|じょうず}だ"
+    ],
+    "answer": 2,
+    "why_ja": "「だけでなく〜も」は{両方|りょうほう}そうだという{意味|いみ}です。",
+    "why_en": "だけでなく〜も: good at both."
+   },
+   {
+    "kind": "choice",
+    "ja": "{台風|たいふう}で、{電車|でんしゃ}［　］、{飛行機|ひこうき}も{止|と}まった。",
+    "options": [
+     "ばかりでなく",
+     "だけしか",
+     "ほどでなく"
+    ],
+    "answer": 0,
+    "why_ja": "{電車|でんしゃ}にも{飛行機|ひこうき}にも{影響|えいきょう}があったので「ばかりでなく」です。",
+    "why_en": "Both trains and planes stopped: ばかりでなく."
+   },
+   {
+    "kind": "choice",
+    "ja": "この{本|ほん}は{子|こ}ども［　］{大人|おとな}が{読|よ}んでも{面白|おもしろ}い。",
+    "options": [
+     "だけでなく",
+     "だけで",
+     "しか"
+    ],
+    "answer": 0,
+    "why_ja": "{子|こ}どもにも{大人|おとな}にも{面白|おもしろ}い、という{意味|いみ}です。",
+    "why_en": "Interesting not only for children but adults too."
+   },
+   {
+    "kind": "conjugation",
+    "ja": "{彼|かれ}は{遅刻|ちこく}した［　］、{宿題|しゅくだい}も{忘|わす}れてきた。",
+    "options": [
+     "だけなくて",
+     "ばかりなく",
+     "だけでなく"
+    ],
+    "answer": 2,
+    "why_ja": "{正|ただ}しい{形|かたち}は「だけでなく」です。",
+    "why_en": "The correct form is だけでなく."
+   }
+  ]
+ },
+ {
+  "id": "n3_shika_nai",
+  "pattern": "〜しかない",
+  "level": "N3",
+  "meaning_en": "have no choice but to ~; the only option is ~",
+  "explanation_ja": "{動詞|どうし}の{辞書形|じしょけい}＋「しかない」は、「ほかに{方法|ほうほう}がないので、そうするしかない」という{意味|いみ}です。「{名詞|めいし}＋しか〜ない」（それだけ）とは{少|すこ}し{違|ちが}います。",
+  "explanation_en": "Dictionary-form verb + しかない = \"the only thing to do is ~\", there's no other way. It's different from noun + しか〜ない (\"only\").",
+  "one_liner_ja": "「〜しかない」は「ほかに{方法|ほうほう}がない」です。",
+  "requires": [],
+  "examples": [
+   {
+    "ja": "{終電|しゅうでん}が{行|い}ってしまったから、タクシーで{帰|かえ}るしかない。",
+    "en": "The last train has gone, so the only thing to do is take a taxi home."
+   },
+   {
+    "ja": "{自分|じぶん}で{決|き}めたことだから、やるしかない。",
+    "en": "I decided it myself, so there's nothing for it but to do it."
+   }
+  ],
+  "items": [
+   {
+    "kind": "conjugation",
+    "ja": "{誰|だれ}も{手伝|てつだ}ってくれないなら、{一人|ひとり}で［　］しかない。",
+    "options": [
+     "やる",
+     "やって",
+     "やった"
+    ],
+    "answer": 0,
+    "why_ja": "「しかない」の{前|まえ}は{辞書形|じしょけい}です。",
+    "why_en": "Dictionary form before しかない: やるしかない."
+   },
+   {
+    "kind": "meaning",
+    "ja": "「{雨|あめ}だから、{試合|しあい}は{中止|ちゅうし}にするしかない。」→［　］。",
+    "options": [
+     "{中止|ちゅうし}にしたくて、{中止|ちゅうし}にする",
+     "ほかに{方法|ほうほう}がないので{中止|ちゅうし}にする",
+     "{少|すこ}しだけ{中止|ちゅうし}にする"
+    ],
+    "answer": 1,
+    "why_ja": "「〜しかない」は「ほかに{選|えら}べる{道|みち}がない」という{意味|いみ}です。",
+    "why_en": "しかない: no other option but to cancel."
+   },
+   {
+    "kind": "choice",
+    "ja": "バスがもう{来|こ}ないので、{駅|えき}まで［　］。",
+    "options": [
+     "{歩|ある}くはずがない",
+     "{歩|ある}くばかりだ",
+     "{歩|ある}くしかない"
+    ],
+    "answer": 2,
+    "why_ja": "バスがないので、ほかに{方法|ほうほう}がない、という{意味|いみ}です。",
+    "why_en": "No more buses, so the only option is to walk."
+   },
+   {
+    "kind": "choice",
+    "ja": "{財布|さいふ}を{忘|わす}れたので、{友達|ともだち}にお{金|かね}を［　］。",
+    "options": [
+     "{借|か}りるしかない",
+     "{借|か}りるわけがない",
+     "{借|か}りたことがない"
+    ],
+    "answer": 0,
+    "why_ja": "{財布|さいふ}がないので、{借|か}りる{以外|いがい}に{方法|ほうほう}がありません。",
+    "why_en": "No wallet, so the only way is to borrow."
+   },
+   {
+    "kind": "particle",
+    "ja": "{間|ま}に{合|あ}わないなら、{先生|せんせい}に{謝|あやま}る［　］ないよ。",
+    "options": [
+     "だけ",
+     "しか",
+     "ばかり"
+    ],
+    "answer": 1,
+    "why_ja": "「〜しかない」で「ほかに{方法|ほうほう}がない」という{意味|いみ}になります。",
+    "why_en": "しか + ない: nothing to do but apologize."
+   },
+   {
+    "kind": "meaning",
+    "ja": "「もう{待|ま}つしかない。」に{近|ちか}いのは［　］。",
+    "options": [
+     "{待|ま}たなくてもいい",
+     "{待|ま}つのが{楽|たの}しい",
+     "{待|ま}つ{以外|いがい}にできることはない"
+    ],
+    "answer": 2,
+    "why_ja": "「しかない」は、それ{以外|いがい}の{方法|ほうほう}がないことを{表|あらわ}します。",
+    "why_en": "しかない: waiting is all we can do."
+   }
+  ]
+ },
+ {
+  "id": "n3_hodo",
+  "pattern": "〜ほど（{程度|ていど}）／〜ほど〜ない",
+  "level": "N3",
+  "meaning_en": "to the extent that ~; not as ~ as",
+  "explanation_ja": "「〜ほど」は{程度|ていど}を{表|あらわ}します。「{泣|な}きたいほど{痛|いた}い」のように、どのくらいかを{例|たと}えて{言|い}います。また、「AはBほど〜ない」は「AはBより〜ない」という{比較|ひかく}の{言|い}い{方|かた}です。",
+  "explanation_en": "ほど expresses degree: 泣きたいほど痛い \"so painful I want to cry\". A は B ほど〜ない compares: \"A is not as ~ as B\".",
+  "one_liner_ja": "「〜ほど」は{程度|ていど}、「〜ほど〜ない」は{比較|ひかく}を{表|あらわ}します。",
+  "requires": [],
+  "examples": [
+   {
+    "ja": "{今日|きょう}は{立|た}っていられないほど{疲|つか}れた。",
+    "en": "Today I'm so tired I can barely stand."
+   },
+   {
+    "ja": "{今年|ことし}の{夏|なつ}は{去年|きょねん}ほど{暑|あつ}くない。",
+    "en": "This summer isn't as hot as last year."
+   }
+  ],
+  "items": [
+   {
+    "kind": "choice",
+    "ja": "{東京|とうきょう}は{大阪|おおさか}［　］{物価|ぶっか}が{安|やす}くない。",
+    "options": [
+     "こそ",
+     "だけ",
+     "ほど"
+    ],
+    "answer": 2,
+    "why_ja": "{後|あと}ろが「{安|やす}くない」という{否定|ひてい}なので「ほど〜ない」の{比較|ひかく}です。",
+    "why_en": "With a negative after it: ほど〜ない (not as ~ as)."
+   },
+   {
+    "kind": "meaning",
+    "ja": "「{弟|おとうと}は{兄|あに}ほど{背|せ}が{高|たか}くない。」→［　］。",
+    "options": [
+     "{弟|おとうと}のほうが{背|せ}が{高|たか}い",
+     "{兄|あに}のほうが{背|せ}が{高|たか}い",
+     "{二人|ふたり}は{同|おな}じ{背|せ}だ"
+    ],
+    "answer": 1,
+    "why_ja": "「AはBほど〜ない」は「BのほうがAより〜」という{意味|いみ}です。",
+    "why_en": "A は B ほど〜ない means B is more ~ than A."
+   },
+   {
+    "kind": "choice",
+    "ja": "{涙|なみだ}が{出|で}る［　］{笑|わら}った。",
+    "options": [
+     "ばかり",
+     "しか",
+     "ほど"
+    ],
+    "answer": 2,
+    "why_ja": "どのくらい{笑|わら}ったかという{程度|ていど}を{表|あらわ}すので「ほど」です。",
+    "why_en": "Degree: laughed so much tears came out."
+   },
+   {
+    "kind": "conjugation",
+    "ja": "{思|おも}った［　］{難|むずか}しくなかった。",
+    "options": [
+     "しか",
+     "ほど",
+     "こそ"
+    ],
+    "answer": 1,
+    "why_ja": "「{思|おも}ったほど〜ない」で、{予想|よそう}よりも{程度|ていど}が{低|ひく}いことを{表|あらわ}します。",
+    "why_en": "思ったほど〜ない: not as ~ as expected."
+   },
+   {
+    "kind": "choice",
+    "ja": "{死|し}ぬ［　］おなかがすいた。",
+    "options": [
+     "ように",
+     "ほど",
+     "らしく"
+    ],
+    "answer": 1,
+    "why_ja": "{大|おお}げさに{程度|ていど}を{言|い}う{表現|ひょうげん}で「ほど」を{使|つか}います。",
+    "why_en": "Exaggerated degree: 死ぬほど (starving)."
+   },
+   {
+    "kind": "choice",
+    "ja": "この{問題|もんだい}は、{子|こ}どもでも{分|わ}かる［　］{簡単|かんたん}だ。",
+    "options": [
+     "ほどない",
+     "くらいない",
+     "ほど"
+    ],
+    "answer": 2,
+    "why_ja": "どのくらい{簡単|かんたん}かを{例|たと}えて{表|あらわ}しているので「ほど」です。",
+    "why_en": "So easy even a child can understand: ほど."
+   }
+  ]
+ },
+ {
+  "id": "n3_ba_hodo",
+  "pattern": "〜ば〜ほど",
+  "level": "N3",
+  "meaning_en": "the more ~, the more ~",
+  "explanation_ja": "「〜ば〜ほど」は、{一|ひと}つのことが{進|すす}むと、それにつれてもう{一|ひと}つのことも{変|か}わる、という{意味|いみ}です。{同|おな}じ{言葉|ことば}を{二回|にかい}{使|つか}い、「{読|よ}めば{読|よ}むほど」「{安|やす}ければ{安|やす}いほど」のように{言|い}います。",
+  "explanation_en": "〜ば〜ほど = \"the more ~, the more ~\". Repeat the same word: 読めば読むほど, 安ければ安いほど (な-adj: 静かなら静かなほど).",
+  "one_liner_ja": "「〜ば〜ほど」は「〜すると、それだけもっと」です。",
+  "requires": [
+   "n4_ba"
+  ],
+  "examples": [
+   {
+    "ja": "{日本語|にほんご}は{勉強|べんきょう}すればするほど{面白|おもしろ}くなる。",
+    "en": "The more you study Japanese, the more interesting it gets."
+   },
+   {
+    "ja": "{部屋|へや}は{広|ひろ}ければ{広|ひろ}いほどいい。",
+    "en": "The bigger the room, the better."
+   }
+  ],
+  "items": [
+   {
+    "kind": "conjugation",
+    "ja": "この{本|ほん}は{読|よ}めば［　］ほど{面白|おもしろ}い。",
+    "options": [
+     "{読|よ}む",
+     "{読|よ}んだ",
+     "{読|よ}み"
+    ],
+    "answer": 0,
+    "why_ja": "「〜ば」の{後|あと}は{同|おな}じ{動詞|どうし}の{辞書形|じしょけい}＋「ほど」です。",
+    "why_en": "After the ば-form, repeat the dictionary form: 読めば読むほど."
+   },
+   {
+    "kind": "conjugation",
+    "ja": "{野菜|やさい}は［　］{新|あたら}しいほどおいしい。",
+    "options": [
+     "{新|あたら}しくて",
+     "{新|あたら}しければ",
+     "{新|あたら}しいなら"
+    ],
+    "answer": 1,
+    "why_ja": "い{形容詞|けいようし}の「ば」の{形|かたち}は「〜ければ」です。",
+    "why_en": "The ば-form of an い-adjective: 新しければ."
+   },
+   {
+    "kind": "meaning",
+    "ja": "「{考|かんが}えれば{考|かんが}えるほど{分|わ}からなくなる。」→［　］。",
+    "options": [
+     "{考|かんが}えたら、すぐ{分|わ}かった",
+     "{考|かんが}えないほうが{分|わ}からない",
+     "たくさん{考|かんが}えるほど、もっと{分|わ}からなくなる"
+    ],
+    "answer": 2,
+    "why_ja": "「〜ば〜ほど」は、{一方|いっぽう}が{進|すす}むと、もう{一方|いっぽう}も{進|すす}むという{意味|いみ}です。",
+    "why_en": "The more I think, the less I understand."
+   },
+   {
+    "kind": "conjugation",
+    "ja": "{説明|せつめい}は［　］{簡単|かんたん}なほどいい。",
+    "options": [
+     "{簡単|かんたん}なら",
+     "{簡単|かんたん}だら",
+     "{簡単|かんたん}けれ"
+    ],
+    "answer": 0,
+    "why_ja": "な{形容詞|けいようし}は「〜なら〜なほど」になります。",
+    "why_en": "な-adjectives: 簡単なら簡単なほど."
+   },
+   {
+    "kind": "choice",
+    "ja": "{練習|れんしゅう}すれば［　］、{上手|じょうず}になります。",
+    "options": [
+     "するほど",
+     "したほど",
+     "しないほど"
+    ],
+    "answer": 0,
+    "why_ja": "「すれば」の{後|あと}は「するほど」です。",
+    "why_en": "すれば is followed by するほど."
+   },
+   {
+    "kind": "choice",
+    "ja": "{山|やま}は{高|たか}くなれば［　］ほど、{気温|きおん}が{低|ひく}くなる。",
+    "options": [
+     "なった",
+     "なり",
+     "なる"
+    ],
+    "answer": 2,
+    "why_ja": "「なれば」の{後|あと}は{同|おな}じ{動詞|どうし}の{辞書形|じしょけい}で「なるほど」です。",
+    "why_en": "After なれば comes the dictionary form: なればなるほど."
+   }
+  ]
+ },
+ {
+  "id": "n3_koso",
+  "pattern": "〜こそ",
+  "level": "N3",
+  "meaning_en": "precisely ~; ~ (and nothing else) — strong emphasis",
+  "explanation_ja": "「こそ」は、ほかではなく「それだ」と{強|つよ}く{言|い}いたいときに、{名詞|めいし}などにつけて{使|つか}います。「{今度|こんど}こそ」「こちらこそ」のように{使|つか}います。",
+  "explanation_en": "こそ strongly highlights one thing: \"this, and no other\". 今度こそ = this time for sure; こちらこそ = it's me who should say that.",
+  "one_liner_ja": "「こそ」は「ほかではなく、それだ」と{強|つよ}く{言|い}います。",
+  "requires": [],
+  "examples": [
+   {
+    "ja": "{今年|ことし}こそ{試験|しけん}に{合格|ごうかく}したい。",
+    "en": "This year, I'm going to pass the exam for sure."
+   },
+   {
+    "ja": "「ありがとうございました。」「こちらこそ、ありがとうございました。」",
+    "en": "\"Thank you very much.\" \"No, thank you.\""
+   }
+  ],
+  "items": [
+   {
+    "kind": "particle",
+    "ja": "{去年|きょねん}は{負|ま}けたが、{今年|ことし}［　］{優勝|ゆうしょう}するぞ。",
+    "options": [
+     "こそ",
+     "さえ",
+     "なんか"
+    ],
+    "answer": 0,
+    "why_ja": "「{今年|ことし}は{絶対|ぜったい}に」と{強|つよ}く{言|い}いたいので「こそ」です。",
+    "why_en": "Strong emphasis on this year: こそ."
+   },
+   {
+    "kind": "choice",
+    "ja": "「いつもお{世話|せわ}になっています。」「いえ、［　］お{世話|せわ}になっています。」",
+    "options": [
+     "こちらさえ",
+     "こちらこそ",
+     "こちらなんか"
+    ],
+    "answer": 1,
+    "why_ja": "「{私|わたし}のほうこそ」と{返|かえ}すあいさつは「こちらこそ」です。",
+    "why_en": "The set reply is こちらこそ."
+   },
+   {
+    "kind": "meaning",
+    "ja": "「これこそ{私|わたし}が{探|さが}していた{本|ほん}だ。」→［　］。",
+    "options": [
+     "これは{探|さが}していた{本|ほん}ではない",
+     "どの{本|ほん}でもいい",
+     "まさにこの{本|ほん}を{探|さが}していた"
+    ],
+    "answer": 2,
+    "why_ja": "「こそ」は「ほかではなく、まさにこれ」という{強|つよ}い{気持|きも}ちを{表|あらわ}します。",
+    "why_en": "こそ: this is exactly the book."
+   },
+   {
+    "kind": "choice",
+    "ja": "{失敗|しっぱい}した{今|いま}［　］、{基本|きほん}に{戻|もど}るべきだ。",
+    "options": [
+     "こそ",
+     "まで",
+     "しか"
+    ],
+    "answer": 0,
+    "why_ja": "「ほかの{時|とき}ではなく、{今|いま}が」と{強調|きょうちょう}しているので「こそ」です。",
+    "why_en": "Emphasizing now, of all times: こそ."
+   },
+   {
+    "kind": "particle",
+    "ja": "{健康|けんこう}［　］{一番|いちばん}{大切|たいせつ}なものだ。",
+    "options": [
+     "こそが",
+     "さえも",
+     "ばかりで"
+    ],
+    "answer": 0,
+    "why_ja": "「{健康|けんこう}が{何|なに}よりも」と{強|つよ}く{言|い}う{形|かたち}で「こそが」です。",
+    "why_en": "Health, above all else: こそが."
+   },
+   {
+    "kind": "choice",
+    "ja": "{今度|こんど}［　］{遅刻|ちこく}しないようにします。",
+    "options": [
+     "ほど",
+     "なら",
+     "こそ"
+    ],
+    "answer": 2,
+    "why_ja": "{前|まえ}は{遅刻|ちこく}したが、{次|つぎ}は{必|かなら}ず、という{気持|きも}ちなので「{今度|こんど}こそ」です。",
+    "why_en": "This time for sure: 今度こそ."
+   }
+  ]
+ },
+ {
+  "id": "n3_nanka",
+  "pattern": "〜なんか／〜なんて",
+  "level": "N3",
+  "meaning_en": "things like ~ (example, or making light of something); can't believe ~",
+  "explanation_ja": "「なんか」は{例|れい}を{挙|あ}げたり、「そんなもの」と{軽|かる}く{見|み}たりするときに{使|つか}う、くだけた{言|い}い{方|かた}です。「なんて」も{似|に}ていますが、{文|ぶん}の{終|お}わりで「〜なんて」と{言|い}うと、{驚|おどろ}きや{意外|いがい}な{気持|きも}ちを{表|あらわ}します。",
+  "explanation_en": "なんか gives a casual example or belittles something (\"the likes of ~\"). なんて is similar, and at the end of a clause shows surprise: 〜なんて信じられない.",
+  "one_liner_ja": "「なんか／なんて」は{例|れい}や{軽|かる}く{見|み}る{気持|きも}ち、{驚|おどろ}きを{表|あらわ}します。",
+  "requires": [],
+  "examples": [
+   {
+    "ja": "{飲|の}み{物|もの}は、お{茶|ちゃ}なんかどうですか。",
+    "en": "For a drink, how about something like tea?"
+   },
+   {
+    "ja": "あの{二人|ふたり}が{結婚|けっこん}するなんて、{信|しん}じられない。",
+    "en": "I can't believe those two are getting married."
+   }
+  ],
+  "items": [
+   {
+    "kind": "choice",
+    "ja": "{私|わたし}［　］、{彼|かれ}に{比|くら}べたらまだまだです。",
+    "options": [
+     "なんか",
+     "こそ",
+     "さえ"
+    ],
+    "answer": 0,
+    "why_ja": "{自分|じぶん}を{低|ひく}く{言|い}う{気持|きも}ちなので「なんか」です。",
+    "why_en": "Downplaying oneself: 私なんか."
+   },
+   {
+    "kind": "meaning",
+    "ja": "「{宿題|しゅくだい}を{一日|いちにち}で{全部|ぜんぶ}やるなんて、{無理|むり}だよ。」→［　］。",
+    "options": [
+     "{宿題|しゅくだい}は{一日|いちにち}で{終|お}わる",
+     "{一日|いちにち}で{全部|ぜんぶ}やるのは{驚|おどろ}くほど{大変|たいへん}だ",
+     "{宿題|しゅくだい}が{好|す}きだ"
+    ],
+    "answer": 1,
+    "why_ja": "「なんて」は、{驚|おどろ}きや「とてもできない」という{気持|きも}ちを{表|あらわ}します。",
+    "why_en": "なんて: doing it all in a day is unthinkable."
+   },
+   {
+    "kind": "choice",
+    "ja": "{彼|かれ}が{一位|いちい}になる［　］、{誰|だれ}も{思|おも}わなかった。",
+    "options": [
+     "なんか",
+     "こそ",
+     "なんて"
+    ],
+    "answer": 2,
+    "why_ja": "{文|ぶん}を{受|う}けて{意外|いがい}な{気持|きも}ちを{表|あらわ}すときは「なんて」です。",
+    "why_en": "Quoting a whole clause with surprise: なんて."
+   },
+   {
+    "kind": "choice",
+    "ja": "{雨|あめ}の{日|ひ}は、{映画|えいが}［　］どう？",
+    "options": [
+     "なんか",
+     "こそ",
+     "ほど"
+    ],
+    "answer": 0,
+    "why_ja": "{例|れい}を{一|ひと}つ{挙|あ}げて{提案|ていあん}しているので「なんか」です。",
+    "why_en": "Suggesting an example: 映画なんか."
+   },
+   {
+    "kind": "meaning",
+    "ja": "「お{化|ば}けなんか{怖|こわ}くない。」→［　］。",
+    "options": [
+     "お{化|ば}けがとても{怖|こわ}い",
+     "お{化|ば}けのようなものは{全然|ぜんぜん}{怖|こわ}くないと{軽|かる}く{見|み}ている",
+     "お{化|ば}けを{探|さが}している"
+    ],
+    "answer": 1,
+    "why_ja": "「なんか」は「そんなもの」と{軽|かる}く{見|み}る{気持|きも}ちを{表|あらわ}します。",
+    "why_en": "なんか belittles: ghosts don't scare me."
+   },
+   {
+    "kind": "choice",
+    "ja": "{一人|ひとり}で{海外|かいがい}{旅行|りょこう}に{行|い}く［　］、すごいね。",
+    "options": [
+     "さえ",
+     "しか",
+     "なんて"
+    ],
+    "answer": 2,
+    "why_ja": "{相手|あいて}のしたことに{驚|おどろ}いている{気持|きも}ちなので「なんて」です。",
+    "why_en": "Surprise at what someone does: なんて."
+   }
+  ]
+ },
+ {
+  "id": "n3_tara_dou",
+  "pattern": "〜たらどう？／〜たらいい",
+  "level": "N3",
+  "meaning_en": "why don't you ~?; you should ~ (suggestion / advice)",
+  "explanation_ja": "「〜たらどう（ですか）」は、{相手|あいて}に{何|なに}かをすすめる{言|い}い{方|かた}です。「〜たらいい」は「そうすれば{問題|もんだい}がない」というアドバイスです。「どうしたらいいですか」と{聞|き}くこともできます。",
+  "explanation_en": "〜たらどう(ですか) suggests something to the listener; 〜たらいい gives advice (\"you just need to ~\"). どうしたらいいですか asks for advice.",
+  "one_liner_ja": "「〜たらどう？」は{相手|あいて}へのすすめです。",
+  "requires": [
+   "n4_tara"
+  ],
+  "examples": [
+   {
+    "ja": "{疲|つか}れているなら、{少|すこ}し{休|やす}んだらどう？",
+    "en": "If you're tired, why don't you rest a bit?"
+   },
+   {
+    "ja": "{分|わ}からないときは、{先生|せんせい}に{聞|き}いたらいいですよ。",
+    "en": "When you don't understand, you should ask the teacher."
+   }
+  ],
+  "items": [
+   {
+    "kind": "conjugation",
+    "ja": "{熱|ねつ}があるなら、{早|はや}く{病院|びょういん}へ［　］どう？",
+    "options": [
+     "{行|い}ったら",
+     "{行|い}くと",
+     "{行|い}けば"
+    ],
+    "answer": 0,
+    "why_ja": "すすめるときは「〜たらどう？」の{形|かたち}です。",
+    "why_en": "The suggestion form is 〜たらどう？"
+   },
+   {
+    "kind": "meaning",
+    "ja": "「{彼女|かのじょ}に{直接|ちょくせつ}{聞|き}いてみたらどうですか。」→［　］。",
+    "options": [
+     "{聞|き}いてはいけない",
+     "{聞|き}くことをすすめている",
+     "もう{聞|き}いた"
+    ],
+    "answer": 1,
+    "why_ja": "「〜たらどうですか」は{相手|あいて}へのすすめです。",
+    "why_en": "〜たらどうですか suggests asking her."
+   },
+   {
+    "kind": "choice",
+    "ja": "「{道|みち}が{分|わ}からないんです。」「{駅|えき}の{人|ひと}に［　］。」",
+    "options": [
+     "{聞|き}いてはいけません",
+     "{聞|き}いたことがあります",
+     "{聞|き}いたらいいですよ"
+    ],
+    "answer": 2,
+    "why_ja": "{困|こま}っている{人|ひと}へのアドバイスなので「〜たらいい」です。",
+    "why_en": "Advice to someone in trouble: 〜たらいい."
+   },
+   {
+    "kind": "choice",
+    "ja": "パソコンが{動|うご}かないんですが、どう［　］いいですか。",
+    "options": [
+     "しよう",
+     "した",
+     "したら"
+    ],
+    "answer": 2,
+    "why_ja": "アドバイスを{求|もと}めるときは「どうしたらいいですか」です。",
+    "why_en": "Asking for advice: どうしたらいいですか."
+   },
+   {
+    "kind": "choice",
+    "ja": "そんなに{気|き}になるなら、{本人|ほんにん}に［　］。",
+    "options": [
+     "{言|い}ったらどう",
+     "{言|い}うそうだ",
+     "{言|い}ったばかりだ"
+    ],
+    "answer": 0,
+    "why_ja": "{相手|あいて}に{行動|こうどう}をすすめているので「〜たらどう」です。",
+    "why_en": "Suggesting action: 言ったらどう."
+   },
+   {
+    "kind": "conjugation",
+    "ja": "{寒|さむ}いなら、もう{一枚|いちまい}［　］どう？",
+    "options": [
+     "{着|き}れば",
+     "{着|き}ると",
+     "{着|き}たら"
+    ],
+    "answer": 2,
+    "why_ja": "「どう？」の{前|まえ}はた{形|けい}＋「ら」です。",
+    "why_en": "Before どう？ use the たら-form: 着たら."
+   }
+  ]
+ },
+ {
+  "id": "n3_ta_totan",
+  "pattern": "〜たとたん（に）",
+  "level": "N3",
+  "meaning_en": "the moment ~; as soon as ~ (something unexpected happens)",
+  "explanation_ja": "「〜たとたん（に）」は、ある{動作|どうさ}をしたすぐ{後|あと}に、{思|おも}っていなかったことが{起|お}きたときに{使|つか}います。{動詞|どうし}のた{形|けい}につきます。{後|あと}ろには{自分|じぶん}の{意志|いし}でしたことは{来|き}ません。",
+  "explanation_en": "〜たとたん(に) = \"the instant ~, (something unexpected) happened\". It follows the た-form, and what follows is not the speaker's deliberate action.",
+  "one_liner_ja": "「〜たとたん」は「〜したすぐ{後|あと}に、{思|おも}いがけず」です。",
+  "requires": [],
+  "examples": [
+   {
+    "ja": "{家|いえ}を{出|で}たとたん、{雨|あめ}が{降|ふ}り{出|だ}した。",
+    "en": "The moment I left the house, it started to rain."
+   },
+   {
+    "ja": "{立|た}ち{上|あ}がったとたんに、めまいがした。",
+    "en": "As soon as I stood up, I felt dizzy."
+   }
+  ],
+  "items": [
+   {
+    "kind": "conjugation",
+    "ja": "ドアを［　］とたん、{猫|ねこ}が{飛|と}び{込|こ}んできた。",
+    "options": [
+     "{開|あ}ける",
+     "{開|あ}けた",
+     "{開|あ}けて"
+    ],
+    "answer": 1,
+    "why_ja": "「とたん」の{前|まえ}は{動詞|どうし}のた{形|けい}です。",
+    "why_en": "た-form before とたん: 開けたとたん."
+   },
+   {
+    "kind": "choice",
+    "ja": "{電車|でんしゃ}に{乗|の}った［　］、{忘|わす}れ{物|もの}に{気|き}がついた。",
+    "options": [
+     "とたん",
+     "うちに",
+     "ために"
+    ],
+    "answer": 0,
+    "why_ja": "{乗|の}ったすぐ{後|あと}に、{思|おも}いがけず{気|き}がついたので「とたん」です。",
+    "why_en": "Right after boarding, I suddenly realized: とたん."
+   },
+   {
+    "kind": "meaning",
+    "ja": "「{薬|くすり}を{飲|の}んだとたんに、{気分|きぶん}が{悪|わる}くなった。」→［　］。",
+    "options": [
+     "{薬|くすり}を{飲|の}む{前|まえ}から{気分|きぶん}が{悪|わる}かった",
+     "{薬|くすり}を{飲|の}んでしばらくしてから{元気|げんき}になった",
+     "{薬|くすり}を{飲|の}んですぐに{気分|きぶん}が{悪|わる}くなった"
+    ],
+    "answer": 2,
+    "why_ja": "「〜たとたん」は「〜したすぐ{後|あと}に」という{意味|いみ}です。",
+    "why_en": "たとたん: immediately after taking it."
+   },
+   {
+    "kind": "choice",
+    "ja": "{彼|かれ}は{家|いえ}に{帰|かえ}ったとたん、［　］。",
+    "options": [
+     "{寝|ね}てしまった",
+     "{寝|ね}るつもりだ",
+     "{寝|ね}ようと{思|おも}う"
+    ],
+    "answer": 0,
+    "why_ja": "「とたん」の{後|あと}ろは、{実際|じっさい}に{起|お}きたことです。{予定|よてい}や{意志|いし}は{来|き}ません。",
+    "why_en": "After とたん comes what actually happened, not an intention."
+   },
+   {
+    "kind": "choice",
+    "ja": "{試合|しあい}が{始|はじ}まった［　］、{雨|あめ}が{強|つよ}くなった。",
+    "options": [
+     "とたんに",
+     "ついでに",
+     "かわりに"
+    ],
+    "answer": 0,
+    "why_ja": "{始|はじ}まってすぐに、{予想|よそう}していなかったことが{起|お}きたので「とたんに」です。",
+    "why_en": "Just as it started, the rain got heavier: とたんに."
+   },
+   {
+    "kind": "choice",
+    "ja": "{窓|まど}を{開|あ}けたとたん、［　］。",
+    "options": [
+     "{窓|まど}を{開|あ}けたいと{思|おも}った",
+     "{窓|まど}を{開|あ}けましょう",
+     "{冷|つめ}たい{風|かぜ}が{入|はい}ってきた"
+    ],
+    "answer": 2,
+    "why_ja": "{開|あ}けたすぐ{後|あと}に{起|お}きたことが{来|き}ます。",
+    "why_en": "What happened right after opening it: cold wind came in."
+   }
+  ]
+ },
+ {
+  "id": "n3_saichuu",
+  "pattern": "〜{最中|さいちゅう}に／〜{最中|さいちゅう}だ",
+  "level": "N3",
+  "meaning_en": "right in the middle of ~",
+  "explanation_ja": "「〜{最中|さいちゅう}に」は、ある{動作|どうさ}がちょうど{行|おこな}われているときに、{別|べつ}のことが{起|お}きた、という{意味|いみ}です。「{名詞|めいし}＋の{最中|さいちゅう}」か「〜ている{最中|さいちゅう}」の{形|かたち}で{使|つか}います。じゃまが{入|はい}ったときによく{使|つか}います。",
+  "explanation_en": "最中に = \"right in the middle of ~ (something interrupted)\". Use noun + の最中 or 〜ている最中.",
+  "one_liner_ja": "「〜{最中|さいちゅう}に」は「ちょうど〜しているときに」です。",
+  "requires": [],
+  "examples": [
+   {
+    "ja": "{会議|かいぎ}の{最中|さいちゅう}に、{電話|でんわ}が{鳴|な}った。",
+    "en": "The phone rang right in the middle of the meeting."
+   },
+   {
+    "ja": "シャワーを{浴|あ}びている{最中|さいちゅう}に、お{湯|ゆ}が{出|で}なくなった。",
+    "en": "The hot water stopped right while I was taking a shower."
+   }
+  ],
+  "items": [
+   {
+    "kind": "particle",
+    "ja": "{試験|しけん}［　］{最中|さいちゅう}に、おなかが{痛|いた}くなった。",
+    "options": [
+     "に",
+     "の",
+     "が"
+    ],
+    "answer": 1,
+    "why_ja": "{名詞|めいし}につくときは「〜の{最中|さいちゅう}に」です。",
+    "why_en": "With a noun: 試験の最中に."
+   },
+   {
+    "kind": "conjugation",
+    "ja": "{料理|りょうり}を［　］{最中|さいちゅう}に、{停電|ていでん}した。",
+    "options": [
+     "{作|つく}っている",
+     "{作|つく}る",
+     "{作|つく}った"
+    ],
+    "answer": 0,
+    "why_ja": "{動詞|どうし}は「〜ている{最中|さいちゅう}」の{形|かたち}です。",
+    "why_en": "With a verb: 〜ている最中."
+   },
+   {
+    "kind": "meaning",
+    "ja": "「{話|はな}している{最中|さいちゅう}に、{子|こ}どもが{泣|な}き{出|だ}した。」→［　］。",
+    "options": [
+     "{話|はな}す{前|まえ}に{泣|な}いた",
+     "{話|はな}し{終|お}わってから{泣|な}いた",
+     "ちょうど{話|はな}しているときに{泣|な}いた"
+    ],
+    "answer": 2,
+    "why_ja": "「{最中|さいちゅう}に」は「ちょうど〜しているときに」という{意味|いみ}です。",
+    "why_en": "最中に: right while talking."
+   },
+   {
+    "kind": "choice",
+    "ja": "{今|いま}、レポートを{書|か}いている［　］だから、{後|あと}で{電話|でんわ}するね。",
+    "options": [
+     "{最中|さいちゅう}",
+     "とたん",
+     "ついで"
+    ],
+    "answer": 0,
+    "why_ja": "ちょうど{書|か}いているところなので「{最中|さいちゅう}だ」です。",
+    "why_en": "I'm right in the middle of writing: 最中."
+   },
+   {
+    "kind": "choice",
+    "ja": "{食事|しょくじ}の{最中|さいちゅう}に、［　］。",
+    "options": [
+     "{食事|しょくじ}が{始|はじ}まった",
+     "{地震|じしん}があった",
+     "{食事|しょくじ}をするつもりだ"
+    ],
+    "answer": 1,
+    "why_ja": "「{最中|さいちゅう}に」の{後|あと}ろは、そのときに{起|お}きた{別|べつ}のことです。",
+    "why_en": "After 最中に comes a separate event that interrupted."
+   },
+   {
+    "kind": "choice",
+    "ja": "{運動会|うんどうかい}の［　］に{雨|あめ}が{降|ふ}ってきた。",
+    "options": [
+     "{最初|さいしょ}だけ",
+     "{前|まえ}より",
+     "{最中|さいちゅう}"
+    ],
+    "answer": 2,
+    "why_ja": "{運動会|うんどうかい}をしているちょうどそのときなので「{最中|さいちゅう}」です。",
+    "why_en": "Right during sports day: 最中."
+   }
+  ]
+ },
+ {
+  "id": "n3_zu_ni",
+  "pattern": "〜ずに",
+  "level": "N3",
+  "meaning_en": "without doing ~ (written/formal 〜ないで)",
+  "explanation_ja": "「〜ずに」は「〜ないで」と{同|おな}じ{意味|いみ}で、{少|すこ}しかたい{言|い}い{方|かた}です。ない{形|けい}の「ない」を「ず」に{変|か}えて{作|つく}ります。「する」は「せずに」になります。",
+  "explanation_en": "〜ずに = 〜ないで (\"without doing\"), slightly more formal. Replace ない with ず: 食べずに, 行かずに; する becomes せずに.",
+  "one_liner_ja": "「〜ずに」は「〜ないで」のかたい{言|い}い{方|かた}です。",
+  "requires": [
+   "n5_nai_form"
+  ],
+  "examples": [
+   {
+    "ja": "{朝|あさ}ご{飯|はん}を{食|た}べずに{家|いえ}を{出|で}た。",
+    "en": "I left home without eating breakfast."
+   },
+   {
+    "ja": "{彼|かれ}は{何|なに}も{言|い}わずに{帰|かえ}ってしまった。",
+    "en": "He went home without saying anything."
+   }
+  ],
+  "items": [
+   {
+    "kind": "conjugation",
+    "ja": "{辞書|じしょ}を［　］ずに{新聞|しんぶん}が{読|よ}めるようになりたい。",
+    "options": [
+     "{使|つか}わ",
+     "{使|つか}い",
+     "{使|つか}う"
+    ],
+    "answer": 0,
+    "why_ja": "ない{形|けい}「{使|つか}わない」の「ない」を「ず」に{変|か}えます。",
+    "why_en": "From 使わない, replace ない with ず: 使わずに."
+   },
+   {
+    "kind": "conjugation",
+    "ja": "{勉強|べんきょう}［　］ずに{試験|しけん}を{受|う}けた。",
+    "options": [
+     "し",
+     "せ",
+     "さ"
+    ],
+    "answer": 1,
+    "why_ja": "「する」は「せずに」になります。",
+    "why_en": "する becomes せずに."
+   },
+   {
+    "kind": "meaning",
+    "ja": "「{傘|かさ}を{持|も}たずに{出|で}かけた。」→［　］。",
+    "options": [
+     "{傘|かさ}を{持|も}って{出|で}かけた",
+     "{傘|かさ}を{買|か}いに{出|で}かけた",
+     "{傘|かさ}を{持|も}たないで{出|で}かけた"
+    ],
+    "answer": 2,
+    "why_ja": "「〜ずに」は「〜ないで」と{同|おな}じ{意味|いみ}です。",
+    "why_en": "ずに = ないで: went out without an umbrella."
+   },
+   {
+    "kind": "choice",
+    "ja": "{昨夜|ゆうべ}は{一晩中|ひとばんじゅう}［　］{勉強|べんきょう}した。",
+    "options": [
+     "{寝|ね}ずに",
+     "{寝|ね}ないで{寝|ね}て",
+     "{寝|ね}ずで"
+    ],
+    "answer": 0,
+    "why_ja": "「{寝|ね}ない」→「{寝|ね}ずに」です。",
+    "why_en": "寝ない → 寝ずに."
+   },
+   {
+    "kind": "conjugation",
+    "ja": "{彼女|かのじょ}は{一度|いちど}も［　］ずに{最後|さいご}まで{走|はし}った。",
+    "options": [
+     "{休|やす}ま",
+     "{休|やす}み",
+     "{休|やす}も"
+    ],
+    "answer": 0,
+    "why_ja": "「{休|やす}まない」から「{休|やす}まずに」になります。",
+    "why_en": "休まない → 休まずに."
+   },
+   {
+    "kind": "choice",
+    "ja": "{連絡|れんらく}［　］{会社|かいしゃ}を{休|やす}んではいけません。",
+    "options": [
+     "しずに",
+     "さずに",
+     "せずに"
+    ],
+    "answer": 2,
+    "why_ja": "「{連絡|れんらく}する」の「する」は「せずに」です。",
+    "why_en": "連絡する → 連絡せずに."
+   }
+  ]
+ },
+ {
+  "id": "n3_beki",
+  "pattern": "〜べきだ／〜べきではない",
+  "level": "N3",
+  "meaning_en": "should ~ / should not ~ (duty, strong advice)",
+  "explanation_ja": "「〜べきだ」は「そうするのが{正|ただ}しい、{当然|とうぜん}だ」という{意味|いみ}です。「〜べきではない」は「してはいけない」に{近|ちか}い{意味|いみ}です。{動詞|どうし}の{辞書形|じしょけい}につきます。「する」は「するべき」と「すべき」の{両方|りょうほう}を{使|つか}います。",
+  "explanation_en": "べきだ = \"ought to; it's right to ~\"; べきではない = \"ought not to\". It follows the dictionary form; する can be するべき or すべき.",
+  "one_liner_ja": "「〜べきだ」は「そうするのが{当然|とうぜん}だ」という{意味|いみ}です。",
+  "requires": [],
+  "examples": [
+   {
+    "ja": "{約束|やくそく}は{守|まも}るべきだ。",
+    "en": "You should keep your promises."
+   },
+   {
+    "ja": "{人|ひと}の{悪口|わるぐち}を{言|い}うべきではない。",
+    "en": "You shouldn't speak ill of others."
+   }
+  ],
+  "items": [
+   {
+    "kind": "conjugation",
+    "ja": "{間違|まちが}えたら、すぐに［　］べきだ。",
+    "options": [
+     "{謝|あやま}って",
+     "{謝|あやま}った",
+     "{謝|あやま}る"
+    ],
+    "answer": 2,
+    "why_ja": "「べき」の{前|まえ}は{辞書形|じしょけい}です。",
+    "why_en": "Dictionary form before べき: 謝るべきだ."
+   },
+   {
+    "kind": "conjugation",
+    "ja": "{学生|がくせい}は{勉強|べんきょう}［　］べきだ。",
+    "options": [
+     "す",
+     "し",
+     "さ"
+    ],
+    "answer": 0,
+    "why_ja": "「する」は「すべき」とも{言|い}います。「しべき」「さべき」とは{言|い}いません。",
+    "why_en": "する → すべき (or するべき); never しべき."
+   },
+   {
+    "kind": "meaning",
+    "ja": "「{電車|でんしゃ}の{中|なか}で{大|おお}きな{声|こえ}で{話|はな}すべきではない。」→［　］。",
+    "options": [
+     "{大|おお}きな{声|こえ}で{話|はな}したほうがいい",
+     "{大|おお}きな{声|こえ}で{話|はな}すことになった",
+     "{大|おお}きな{声|こえ}で{話|はな}さないのが{正|ただ}しい"
+    ],
+    "answer": 2,
+    "why_ja": "「〜べきではない」は「そうしないのが{正|ただ}しい」という{意味|いみ}です。",
+    "why_en": "べきではない: the right thing is not to talk loudly."
+   },
+   {
+    "kind": "choice",
+    "ja": "{体|からだ}の{調子|ちょうし}が{悪|わる}いなら、{無理|むり}を［　］。",
+    "options": [
+     "するべきではない",
+     "するべきだった",
+     "するべきだ"
+    ],
+    "answer": 0,
+    "why_ja": "{体調|たいちょう}が{悪|わる}いときは{無理|むり}をしないのが{正|ただ}しいので「べきではない」です。",
+    "why_en": "When unwell, you shouldn't overdo it: べきではない."
+   },
+   {
+    "kind": "choice",
+    "ja": "あのとき、もっと{勉強|べんきょう}しておく［　］。",
+    "options": [
+     "べきではない",
+     "べきだった",
+     "べきだろう"
+    ],
+    "answer": 1,
+    "why_ja": "{過去|かこ}にしなかったことを{後悔|こうかい}しているので「べきだった」です。",
+    "why_en": "Regret about the past: べきだった (should have)."
+   },
+   {
+    "kind": "choice",
+    "ja": "{自分|じぶん}のことは{自分|じぶん}で［　］だ。",
+    "options": [
+     "{決|き}めるはず",
+     "{決|き}めるところ",
+     "{決|き}めるべき"
+    ],
+    "answer": 2,
+    "why_ja": "「そうするのが{当然|とうぜん}だ」という{意見|いけん}なので「べき」です。",
+    "why_en": "It's only right to decide for yourself: べき."
+   }
+  ]
+ },
+ {
+  "id": "n3_hazu_ga_nai",
+  "pattern": "〜はずがない",
+  "level": "N3",
+  "meaning_en": "there's no way ~; it can't be that ~",
+  "explanation_ja": "「〜はずがない」は、{理由|りゆう}や{知|し}っていることから{考|かんが}えて「そんなことは{絶対|ぜったい}にない」と{強|つよ}く{言|い}う{言|い}い{方|かた}です。{普通形|ふつうけい}につきます（な{形容詞|けいようし}は「〜なはずがない」、{名詞|めいし}は「〜のはずがない」）。",
+  "explanation_en": "はずがない = \"there's no way ~\", a confident denial based on what you know. It follows plain forms (な-adj + な, noun + の).",
+  "one_liner_ja": "「〜はずがない」は「{絶対|ぜったい}にそうではない」と{強|つよ}く{言|い}います。",
+  "requires": [
+   "n3_hazu_da"
+  ],
+  "examples": [
+   {
+    "ja": "あんなにまじめな{彼|かれ}が、{約束|やくそく}を{忘|わす}れるはずがない。",
+    "en": "There's no way someone as serious as him would forget a promise."
+   },
+   {
+    "ja": "{鍵|かぎ}はかけたから、{開|あ}いているはずがない。",
+    "en": "I locked it, so it can't be open."
+   }
+  ],
+  "items": [
+   {
+    "kind": "conjugation",
+    "ja": "{彼女|かのじょ}は{日本|にほん}に{十年|じゅうねん}も{住|す}んでいるから、{日本語|にほんご}が［　］はずがない。",
+    "options": [
+     "{下手|へた}だ",
+     "{下手|へた}の",
+     "{下手|へた}な"
+    ],
+    "answer": 2,
+    "why_ja": "な{形容詞|けいようし}は「〜なはずがない」になります。",
+    "why_en": "な-adjectives: 下手なはずがない."
+   },
+   {
+    "kind": "meaning",
+    "ja": "「{今日|きょう}は{日曜日|にちようび}だから、{銀行|ぎんこう}が{開|あ}いているはずがない。」→［　］。",
+    "options": [
+     "{銀行|ぎんこう}は{絶対|ぜったい}に{開|あ}いていないと{思|おも}う",
+     "{銀行|ぎんこう}はたぶん{開|あ}いている",
+     "{銀行|ぎんこう}が{開|あ}いていてほしい"
+    ],
+    "answer": 0,
+    "why_ja": "「はずがない」は{強|つよ}い{否定|ひてい}の{判断|はんだん}です。",
+    "why_en": "はずがない: I'm sure the bank isn't open."
+   },
+   {
+    "kind": "choice",
+    "ja": "{一回|いっかい}{練習|れんしゅう}しただけで、{上手|じょうず}に{弾|ひ}ける［　］。",
+    "options": [
+     "はずだ",
+     "ことがある",
+     "はずがない"
+    ],
+    "answer": 2,
+    "why_ja": "{一回|いっかい}の{練習|れんしゅう}では{上手|じょうず}にならないと{考|かんが}えているので「はずがない」です。",
+    "why_en": "One practice can't make you good: はずがない."
+   },
+   {
+    "kind": "conjugation",
+    "ja": "あの{人|ひと}が［　］はずがない。{顔|かお}が{全然|ぜんぜん}{違|ちが}う。",
+    "options": [
+     "{犯人|はんにん}な",
+     "{犯人|はんにん}の",
+     "{犯人|はんにん}で"
+    ],
+    "answer": 1,
+    "why_ja": "{名詞|めいし}は「〜のはずがない」になります。",
+    "why_en": "Nouns take の: 犯人のはずがない."
+   },
+   {
+    "kind": "choice",
+    "ja": "さっき{食|た}べたばかりだから、もうおなかが［　］。",
+    "options": [
+     "すくはずがない",
+     "すくはずだ",
+     "すいたはずだ"
+    ],
+    "answer": 0,
+    "why_ja": "{食|た}べたばかりなので「おなかがすくことは{考|かんが}えられない」という{意味|いみ}です。",
+    "why_en": "Just ate, so there's no way you're hungry already."
+   },
+   {
+    "kind": "choice",
+    "ja": "「{山田|やまだ}さん、{会議|かいぎ}に{来|こ}ないのかな。」「{山田|やまだ}さんが{来|こ}ない［　］よ。{一番|いちばん}{楽|たの}しみにしていたから。」",
+    "options": [
+     "わけだ",
+     "ことにする",
+     "はずがない"
+    ],
+    "answer": 2,
+    "why_ja": "{楽|たの}しみにしていたという{理由|りゆう}から、{来|こ}ないことは{考|かんが}えられないので「はずがない」です。",
+    "why_en": "Given how excited they were, there's no way they won't come."
+   }
+  ]
+ },
+ {
+  "id": "n3_te_shikata_ga_nai",
+  "pattern": "〜てしかたがない／〜てしょうがない",
+  "level": "N3",
+  "meaning_en": "so ~ I can't stand it; extremely ~",
+  "explanation_ja": "「〜てしかたがない」は、ある{気持|きも}ちや{体|からだ}の{感|かん}じがとても{強|つよ}くて、{我慢|がまん}できないことを{表|あらわ}します。「{眠|ねむ}くて」「{心配|しんぱい}で」のように、て{形|けい}につきます。{話|はな}し{言葉|ことば}では「〜てしょうがない」をよく{使|つか}います。",
+  "explanation_en": "〜てしかたがない／〜てしょうがない = \"so ~ I can't bear it\", for strong feelings or sensations (眠くて, 心配で). しょうがない is the conversational form.",
+  "one_liner_ja": "「〜てしかたがない」は「とても〜で{我慢|がまん}できない」です。",
+  "requires": [],
+  "examples": [
+   {
+    "ja": "{昨日|きのう}あまり{寝|ね}ていないので、{眠|ねむ}くてしかたがない。",
+    "en": "I didn't sleep much last night, so I'm unbearably sleepy."
+   },
+   {
+    "ja": "{明日|あした}の{旅行|りょこう}が{楽|たの}しみでしょうがない。",
+    "en": "I'm so excited about tomorrow's trip I can hardly stand it."
+   }
+  ],
+  "items": [
+   {
+    "kind": "conjugation",
+    "ja": "{試験|しけん}の{結果|けっか}が［　］しかたがない。",
+    "options": [
+     "{気|き}になって",
+     "{気|き}になる",
+     "{気|き}になり"
+    ],
+    "answer": 0,
+    "why_ja": "「しかたがない」の{前|まえ}はて{形|けい}です。",
+    "why_en": "て-form before しかたがない: 気になってしかたがない."
+   },
+   {
+    "kind": "conjugation",
+    "ja": "{一人|ひとり}で{留守番|るすばん}をしている{子|こ}どもが［　］しょうがない。",
+    "options": [
+     "{心配|しんぱい}だ",
+     "{心配|しんぱい}で",
+     "{心配|しんぱい}な"
+    ],
+    "answer": 1,
+    "why_ja": "な{形容詞|けいようし}のて{形|けい}は「〜で」です。",
+    "why_en": "な-adjective て-form: 心配でしょうがない."
+   },
+   {
+    "kind": "meaning",
+    "ja": "「{歯|は}が{痛|いた}くてしかたがない。」→［　］。",
+    "options": [
+     "{歯|は}が{少|すこ}しだけ{痛|いた}い",
+     "{歯|は}が{痛|いた}いのは{仕方|しかた}がないことだ",
+     "{歯|は}がとても{痛|いた}くて{我慢|がまん}できない"
+    ],
+    "answer": 2,
+    "why_ja": "「〜てしかたがない」は、{感|かん}じ{方|かた}がとても{強|つよ}いことを{表|あらわ}します。",
+    "why_en": "てしかたがない: unbearably painful."
+   },
+   {
+    "kind": "conjugation",
+    "ja": "{今日|きょう}は{朝|あさ}から［　］しょうがない。",
+    "options": [
+     "{暑|あつ}い",
+     "{暑|あつ}く",
+     "{暑|あつ}くて"
+    ],
+    "answer": 2,
+    "why_ja": "い{形容詞|けいようし}のて{形|けい}「〜くて」につきます。",
+    "why_en": "い-adjective て-form: 暑くてしょうがない."
+   },
+   {
+    "kind": "choice",
+    "ja": "{好|す}きなチームが{負|ま}けて、［　］しかたがない。",
+    "options": [
+     "{悔|くや}しくて",
+     "{悔|くや}しいので",
+     "{悔|くや}しかったら"
+    ],
+    "answer": 0,
+    "why_ja": "{気持|きも}ちの{強|つよ}さを{表|あらわ}すので「〜くてしかたがない」の{形|かたち}です。",
+    "why_en": "Strong feeling: 悔しくてしかたがない."
+   },
+   {
+    "kind": "choice",
+    "ja": "{会|あ}えないと{分|わ}かると、{余計|よけい}に［　］。",
+    "options": [
+     "{会|あ}いたいはずがない",
+     "{会|あ}うしかない",
+     "{会|あ}いたくてしょうがない"
+    ],
+    "answer": 2,
+    "why_ja": "{会|あ}いたい{気持|きも}ちがとても{強|つよ}いことを{表|あらわ}しているので「〜たくてしょうがない」です。",
+    "why_en": "The longing is unbearable: 会いたくてしょうがない."
+   }
+  ]
+ },
+ {
+  "id": "n3_to_iu_koto_da",
+  "pattern": "〜ということだ",
+  "level": "N3",
+  "meaning_en": "I hear that ~ / that means ~ (hearsay or conclusion)",
+  "explanation_ja": "「〜ということだ」には{二|ふた}つの{使|つか}い{方|かた}があります。①{聞|き}いたことを{伝|つた}える（「〜そうだ」に{近|ちか}い）。②{前|まえ}の{話|はなし}から{分|わ}かる{結論|けつろん}を{言|い}う（「つまり〜だ」）。{普通形|ふつうけい}につきます。",
+  "explanation_en": "ということだ (1) reports hearsay, like そうだ; (2) states a conclusion: \"that means ~\". It follows plain forms.",
+  "one_liner_ja": "「〜ということだ」は{伝聞|でんぶん}や「つまり〜」という{結論|けつろん}を{表|あらわ}します。",
+  "requires": [
+   "n4_to_iu"
+  ],
+  "examples": [
+   {
+    "ja": "{天気|てんき}{予報|よほう}によると、{明日|あした}は{晴|は}れるということだ。",
+    "en": "According to the forecast, it'll be sunny tomorrow."
+   },
+   {
+    "ja": "{返事|へんじ}がないということは、{興味|きょうみ}がないということだろう。",
+    "en": "No reply probably means they're not interested."
+   }
+  ],
+  "items": [
+   {
+    "kind": "choice",
+    "ja": "ニュースによると、{事故|じこ}の{原因|げんいん}はまだ{分|わ}からない［　］。",
+    "options": [
+     "ということだ",
+     "ことにした",
+     "ようにする"
+    ],
+    "answer": 0,
+    "why_ja": "ニュースで{聞|き}いた{情報|じょうほう}を{伝|つた}えているので「ということだ」です。",
+    "why_en": "Reporting what the news said: ということだ."
+   },
+   {
+    "kind": "meaning",
+    "ja": "「{電気|でんき}がついていないということは、{誰|だれ}もいないということだ。」の「ということだ」は［　］。",
+    "options": [
+     "{聞|き}いた{話|はなし}を{伝|つた}えている",
+     "{分|わ}かったことから{結論|けつろん}を{言|い}っている",
+     "{命令|めいれい}している"
+    ],
+    "answer": 1,
+    "why_ja": "{電気|でんき}がついていないことから「つまり{誰|だれ}もいない」と{結論|けつろん}を{言|い}っています。",
+    "why_en": "Drawing a conclusion: \"that means no one's there\"."
+   },
+   {
+    "kind": "conjugation",
+    "ja": "{先生|せんせい}の{話|はなし}では、{来週|らいしゅう}は［　］ということだ。",
+    "options": [
+     "{休講|きゅうこう}な",
+     "{休講|きゅうこう}の",
+     "{休講|きゅうこう}だ"
+    ],
+    "answer": 2,
+    "why_ja": "{普通形|ふつうけい}につくので、{名詞|めいし}は「〜だということだ」です。",
+    "why_en": "Plain form: noun + だ + ということだ."
+   },
+   {
+    "kind": "choice",
+    "ja": "「{明日|あした}、{会社|かいしゃ}は{休|やす}みです。」「つまり、{会議|かいぎ}も［　］ね。」",
+    "options": [
+     "ないということです",
+     "ないことがあります",
+     "ないはずでした"
+    ],
+    "answer": 0,
+    "why_ja": "「{会社|かいしゃ}が{休|やす}み」から{分|わ}かる{結論|けつろん}を{言|い}っているので「ということです」です。",
+    "why_en": "\"So that means there's no meeting either\": ということです."
+   },
+   {
+    "kind": "choice",
+    "ja": "{山田|やまだ}さんからのメールによれば、{電車|でんしゃ}が{遅|おく}れて{少|すこ}し［　］。",
+    "options": [
+     "{遅|おく}れるべきだ",
+     "{遅|おく}れるということだ",
+     "{遅|おく}れることにした"
+    ],
+    "answer": 1,
+    "why_ja": "メールで{知|し}った{情報|じょうほう}を{伝|つた}えているので「ということだ」です。",
+    "why_en": "Passing on info from the email: ということだ."
+   },
+   {
+    "kind": "meaning",
+    "ja": "「{部長|ぶちょう}は{来月|らいげつ}{退職|たいしょく}するということだ。」に{近|ちか}いのは［　］。",
+    "options": [
+     "{部長|ぶちょう}は{来月|らいげつ}{退職|たいしょく}しそうだ",
+     "{部長|ぶちょう}は{来月|らいげつ}{退職|たいしょく}するべきだ",
+     "{部長|ぶちょう}は{来月|らいげつ}{退職|たいしょく}するそうだ"
+    ],
+    "answer": 2,
+    "why_ja": "{伝聞|でんぶん}の「ということだ」は、{普通形|ふつうけい}＋「そうだ」とほぼ{同|おな}じ{意味|いみ}です。",
+    "why_en": "Hearsay ということだ ≈ plain form + そうだ."
+   }
+  ]
+ },
+ {
+  "id": "n3_to_iu_yori",
+  "pattern": "〜というより",
+  "level": "N3",
+  "meaning_en": "rather than (calling it) ~; more ~ than ~",
+  "explanation_ja": "「AというよりB」は、「Aと{言|い}うこともできるが、Bと{言|い}ったほうが{正|ただ}しい」という{意味|いみ}です。{言|い}い{方|かた}をより{正確|せいかく}に{直|なお}すときに{使|つか}います。",
+  "explanation_en": "A というより B = \"it's not so much A as B\" — correcting to a more accurate description.",
+  "one_liner_ja": "「AというよりB」は「Bと{言|い}ったほうが{合|あ}っている」です。",
+  "requires": [
+   "n4_to_iu"
+  ],
+  "examples": [
+   {
+    "ja": "{今日|きょう}は{涼|すず}しいというより、{寒|さむ}い。",
+    "en": "Today isn't so much cool as cold."
+   },
+   {
+    "ja": "{彼|かれ}は{友達|ともだち}というより、{家族|かぞく}のような{存在|そんざい}だ。",
+    "en": "He's less a friend than a member of the family."
+   }
+  ],
+  "items": [
+   {
+    "kind": "choice",
+    "ja": "この{料理|りょうり}は{辛|から}い［　］、{痛|いた}いくらいだ。",
+    "options": [
+     "というより",
+     "にしては",
+     "のかわりに"
+    ],
+    "answer": 0,
+    "why_ja": "「{辛|から}い」より「{痛|いた}い」のほうが{正確|せいかく}だ、と{言|い}い{直|なお}しているので「というより」です。",
+    "why_en": "Correcting \"spicy\" to \"painful\": というより."
+   },
+   {
+    "kind": "meaning",
+    "ja": "「{彼女|かのじょ}は{先生|せんせい}というより、お{姉|ねえ}さんのような{人|ひと}だ。」→［　］。",
+    "options": [
+     "{彼女|かのじょ}は{先生|せんせい}ではない",
+     "{先生|せんせい}だが、お{姉|ねえ}さんのように{感|かん}じる",
+     "{彼女|かのじょ}は{本当|ほんとう}の{姉|あね}だ"
+    ],
+    "answer": 1,
+    "why_ja": "「AというよりB」は「Bと{言|い}ったほうが{合|あ}っている」という{意味|いみ}で、Aを{全部|ぜんぶ}{否定|ひてい}するわけではありません。",
+    "why_en": "She is a teacher, but feels more like an older sister."
+   },
+   {
+    "kind": "choice",
+    "ja": "{彼|かれ}は{話|はな}すのが{下手|へた}［　］、{話|はな}すのが{好|す}きではないのだと{思|おも}う。",
+    "options": [
+     "なのに",
+     "なせいで",
+     "というより"
+    ],
+    "answer": 2,
+    "why_ja": "「{下手|へた}」より「{好|す}きではない」のほうが{合|あ}っている、と{言|い}い{直|なお}しています。",
+    "why_en": "Not so much bad at talking as not liking it: というより."
+   },
+   {
+    "kind": "particle",
+    "ja": "これは{趣味|しゅみ}という［　］、もう{仕事|しごと}だね。",
+    "options": [
+     "から",
+     "より",
+     "ほど"
+    ],
+    "answer": 1,
+    "why_ja": "{決|き}まった{形|かたち}は「〜というより」です。",
+    "why_en": "The fixed form is というより."
+   },
+   {
+    "kind": "choice",
+    "ja": "{今日|きょう}の{雨|あめ}は、{雨|あめ}というより［　］。",
+    "options": [
+     "{雨|あめ}だ",
+     "{晴|は}れだ",
+     "{嵐|あらし}だ"
+    ],
+    "answer": 2,
+    "why_ja": "「というより」の{後|あと}ろには、より{正確|せいかく}な{言|い}い{方|かた}が{来|き}ます。{強|つよ}い{雨|あめ}なら「{嵐|あらし}」です。",
+    "why_en": "After というより comes a more accurate word: a storm."
+   },
+   {
+    "kind": "choice",
+    "ja": "{私|わたし}にとって{散歩|さんぽ}は、{運動|うんどう}［　］{気分転換|きぶんてんかん}だ。",
+    "options": [
+     "によると",
+     "だけで",
+     "というより"
+    ],
+    "answer": 2,
+    "why_ja": "「{運動|うんどう}」より「{気分転換|きぶんてんかん}」のほうが{合|あ}っていると{言|い}っています。",
+    "why_en": "More a change of mood than exercise: というより."
+   }
+  ]
+ },
+ {
+  "id": "n3_to_ieba",
+  "pattern": "〜といえば",
+  "level": "N3",
+  "meaning_en": "speaking of ~; when it comes to ~ (the first thing that comes to mind)",
+  "explanation_ja": "「〜といえば」は、ある{話題|わだい}を{出|だ}して、それから{思|おも}い{浮|う}かぶことを{言|い}うときに{使|つか}います。「{日本|にほん}の{夏|なつ}といえば{花火|はなび}だ」のように、{代表的|だいひょうてき}なものを{言|い}うことが{多|おお}いです。{会話|かいわ}で{相手|あいて}の{言葉|ことば}を{受|う}けて、{話題|わだい}を{広|ひろ}げるときにも{使|つか}います。",
+  "explanation_en": "といえば picks up a topic and names what it brings to mind: 日本の夏といえば花火 \"Japanese summer means fireworks\". In conversation it also bridges from the other person's words: \"speaking of ~\".",
+  "one_liner_ja": "「〜といえば」は{話題|わだい}から{思|おも}い{出|だ}すことを{言|い}います。",
+  "requires": [],
+  "examples": [
+   {
+    "ja": "{京都|きょうと}といえば、やはりお{寺|てら}だ。",
+    "en": "When you think of Kyoto, it's temples, of course."
+   },
+   {
+    "ja": "「{昨日|きのう}、{佐藤|さとう}さんに{会|あ}ったよ。」「{佐藤|さとう}さんといえば、{結婚|けっこん}したらしいね。」",
+    "en": "\"I saw Sato yesterday.\" \"Speaking of Sato, I hear she got married.\""
+   }
+  ],
+  "items": [
+   {
+    "kind": "choice",
+    "ja": "{冬|ふゆ}の{食|た}べ{物|もの}［　］、やっぱり{鍋|なべ}だね。",
+    "options": [
+     "といえば",
+     "にしては",
+     "というのに"
+    ],
+    "answer": 0,
+    "why_ja": "「{冬|ふゆ}の{食|た}べ{物|もの}」から{思|おも}い{浮|う}かぶ{代表|だいひょう}を{言|い}っているので「といえば」です。",
+    "why_en": "Winter food brings hotpot to mind: といえば."
+   },
+   {
+    "kind": "meaning",
+    "ja": "「{北海道|ほっかいどう}といえば、おいしい{魚|さかな}が{有名|ゆうめい}だ。」→［　］。",
+    "options": [
+     "{北海道|ほっかいどう}から{思|おも}い{浮|う}かぶものとして{魚|さかな}を{挙|あ}げている",
+     "{北海道|ほっかいどう}には{魚|さかな}しかない",
+     "{北海道|ほっかいどう}について{質問|しつもん}している"
+    ],
+    "answer": 0,
+    "why_ja": "「〜といえば」は、その{話題|わだい}から{思|おも}い{出|だ}すことを{言|い}う{表現|ひょうげん}です。",
+    "why_en": "といえば: naming what Hokkaido brings to mind."
+   },
+   {
+    "kind": "choice",
+    "ja": "「{来週|らいしゅう}、テストがあるね。」「テスト［　］、{前|まえ}のテストの{結果|けっか}はもう{出|で}た？」",
+    "options": [
+     "に{向|む}けて",
+     "によって",
+     "といえば"
+    ],
+    "answer": 2,
+    "why_ja": "{相手|あいて}の{言葉|ことば}「テスト」を{受|う}けて{話題|わだい}を{広|ひろ}げているので「といえば」です。",
+    "why_en": "Picking up the other person's word to move the topic: といえば."
+   },
+   {
+    "kind": "particle",
+    "ja": "{日本|にほん}の{山|やま}［　］いえば、{富士山|ふじさん}でしょう。",
+    "options": [
+     "を",
+     "と",
+     "に"
+    ],
+    "answer": 1,
+    "why_ja": "{決|き}まった{形|かたち}は「〜といえば」です。",
+    "why_en": "The fixed form is といえば."
+   },
+   {
+    "kind": "choice",
+    "ja": "{夏|なつ}といえば［　］。",
+    "options": [
+     "{雪|ゆき}だるまだ",
+     "{花火|はなび}だ",
+     "{紅葉|こうよう}だ"
+    ],
+    "answer": 1,
+    "why_ja": "「{夏|なつ}といえば」の{後|あと}ろには、{夏|なつ}を{代表|だいひょう}するものが{来|き}ます。",
+    "why_en": "After 夏といえば comes something typical of summer: fireworks."
+   },
+   {
+    "kind": "choice",
+    "ja": "「この{前|まえ}、{駅前|えきまえ}の{本屋|ほんや}に{行|い}ったよ。」「あ、{本屋|ほんや}［　］、あそこ{来月|らいげつ}{閉|し}まるらしいよ。」",
+    "options": [
+     "としても",
+     "のくせに",
+     "といえば"
+    ],
+    "answer": 2,
+    "why_ja": "{相手|あいて}の{話|はなし}から{思|おも}い{出|だ}したことを{話|はな}しているので「といえば」です。",
+    "why_en": "\"Speaking of the bookshop…\": といえば."
+   }
+  ]
+ },
+ {
+  "id": "n3_oki_ni",
+  "pattern": "〜おきに／〜ごとに",
+  "level": "N3",
+  "meaning_en": "every other ~ / at intervals of ~ (おきに); every ~, each ~ (ごとに)",
+  "explanation_ja": "「{数|かず}＋おきに」は、{間|あいだ}をその{数|かず}だけ{空|あ}けて、という{意味|いみ}です。「{一日|いちにち}おきに」は「{一日|いちにち}{休|やす}んで{次|つぎ}の{日|ひ}に」、つまり{二日|ふつか}に{一回|いっかい}です。「〜ごとに」は「〜のたびに{毎回|まいかい}」という{意味|いみ}で、「{一時間|いちじかん}ごとに」は{毎時間|まいじかん}です。",
+  "explanation_en": "Number + おきに = leaving that interval between: 一日おきに = every other day. ごとに = each time / every: 一時間ごとに = every hour. (With time and distance, おきに and ごとに can overlap.)",
+  "one_liner_ja": "「おきに」は{間|あいだ}を{空|あ}けて、「ごとに」は{毎回|まいかい}です。",
+  "requires": [],
+  "examples": [
+   {
+    "ja": "{一日|いちにち}おきにジョギングをしている。",
+    "en": "I go jogging every other day."
+   },
+   {
+    "ja": "このバスは{十五分|じゅうごふん}ごとに{来|き}ます。",
+    "en": "This bus comes every fifteen minutes."
+   }
+  ],
+  "items": [
+   {
+    "kind": "meaning",
+    "ja": "「{一日|いちにち}おきに{花|はな}に{水|みず}をやる。」→［　］。",
+    "options": [
+     "{毎日|まいにち}{水|みず}をやる",
+     "{二日|ふつか}に{一回|いっかい}{水|みず}をやる",
+     "{一日|いちにち}だけ{水|みず}をやる"
+    ],
+    "answer": 1,
+    "why_ja": "「{一日|いちにち}おき」は、{一日|いちにち}{空|あ}けて{次|つぎ}の{日|ひ}、つまり{二日|ふつか}に{一回|いっかい}です。",
+    "why_en": "一日おき = every other day."
+   },
+   {
+    "kind": "choice",
+    "ja": "{会議|かいぎ}は{月曜日|げつようび}［　］に{開|ひら}かれる。",
+    "options": [
+     "おき",
+     "ごと",
+     "ばかり"
+    ],
+    "answer": 1,
+    "why_ja": "{毎週|まいしゅう}の{月曜日|げつようび}のたびに、という{意味|いみ}なので「ごと」です。",
+    "why_en": "Every Monday: 月曜日ごとに."
+   },
+   {
+    "kind": "choice",
+    "ja": "{試合|しあい}に{勝|か}つ［　］、チームは{強|つよ}くなっていった。",
+    "options": [
+     "おきに",
+     "ほどに",
+     "ごとに"
+    ],
+    "answer": 2,
+    "why_ja": "{勝|か}つたびに{毎回|まいかい}、という{意味|いみ}なので「ごとに」です。「おきに」は{数|かず}といっしょに{使|つか}います。",
+    "why_en": "Each time they won: ごとに. おきに needs a number."
+   },
+   {
+    "kind": "meaning",
+    "ja": "「{座席|ざせき}は{一|ひと}つおきに{座|すわ}ってください。」→［　］。",
+    "options": [
+     "{隣|となり}の{席|せき}を{一|ひと}つ{空|あ}けて{座|すわ}る",
+     "{全部|ぜんぶ}の{席|せき}に{座|すわ}る",
+     "{一|ひと}つの{席|せき}に{二人|ふたり}で{座|すわ}る"
+    ],
+    "answer": 0,
+    "why_ja": "「{一|ひと}つおき」は、{間|あいだ}に{一|ひと}つ{空|あ}けるという{意味|いみ}です。",
+    "why_en": "一つおき: leave one seat empty between people."
+   },
+   {
+    "kind": "choice",
+    "ja": "{薬|くすり}は{六時間|ろくじかん}［　］に{一回|いっかい}{飲|の}んでください。",
+    "options": [
+     "ごと",
+     "だけ",
+     "しか"
+    ],
+    "answer": 0,
+    "why_ja": "{六時間|ろくじかん}のたびに{一回|いっかい}なので「ごと」です。",
+    "why_en": "Once every six hours: 六時間ごと."
+   },
+   {
+    "kind": "choice",
+    "ja": "この{道|みち}には、{百|ひゃく}メートル［　］{街灯|がいとう}が{立|た}っている。",
+    "options": [
+     "ほどに",
+     "しかに",
+     "おきに"
+    ],
+    "answer": 2,
+    "why_ja": "{百|ひゃく}メートルの{間|あいだ}を{空|あ}けて{並|なら}んでいるので「おきに」です。",
+    "why_en": "Spaced at 100-meter intervals: おきに."
+   }
+  ]
+ },
+ {
+  "id": "n3_kuse_ni",
+  "pattern": "〜くせに",
+  "level": "N3",
+  "meaning_en": "even though ~ (with criticism or contempt)",
+  "explanation_ja": "「〜くせに」は「〜のに」に{似|に}ていますが、{相手|あいて}を{責|せ}めたり、{不満|ふまん}を{言|い}ったりする{気持|きも}ちが{強|つよ}い{言|い}い{方|かた}です。{普通形|ふつうけい}につきます（な{形容詞|けいようし}は「〜なくせに」、{名詞|めいし}は「〜のくせに」）。{自分|じぶん}のことにはあまり{使|つか}いません。",
+  "explanation_en": "くせに is like のに but carries blame or contempt: \"even though (you should know better)\". It follows plain forms (な-adj + な, noun + の), and is rarely used about oneself.",
+  "one_liner_ja": "「〜くせに」は{不満|ふまん}や{非難|ひなん}を{込|こ}めた「〜のに」です。",
+  "requires": [
+   "n4_noni"
+  ],
+  "examples": [
+   {
+    "ja": "{知|し}っているくせに、{教|おし}えてくれない。",
+    "en": "He knows, but he won't tell me."
+   },
+   {
+    "ja": "{子|こ}どものくせに、{生意気|なまいき}なことを{言|い}うな。",
+    "en": "Don't talk so cheekily — you're just a kid."
+   }
+  ],
+  "items": [
+   {
+    "kind": "conjugation",
+    "ja": "{弟|おとうと}は［　］くせに、{料理|りょうり}に{文句|もんく}ばかり{言|い}う。",
+    "options": [
+     "{作|つく}れない",
+     "{作|つく}れなくて",
+     "{作|つく}れず"
+    ],
+    "answer": 0,
+    "why_ja": "「くせに」は{普通形|ふつうけい}につきます。",
+    "why_en": "くせに follows the plain form: 作れないくせに."
+   },
+   {
+    "kind": "conjugation",
+    "ja": "{彼|かれ}は［　］くせに、{自分|じぶん}でやろうとしない。",
+    "options": [
+     "{暇|ひま}だ",
+     "{暇|ひま}な",
+     "{暇|ひま}の"
+    ],
+    "answer": 1,
+    "why_ja": "な{形容詞|けいようし}は「〜なくせに」です。",
+    "why_en": "な-adjectives: 暇なくせに."
+   },
+   {
+    "kind": "meaning",
+    "ja": "「{若|わか}いくせに、すぐ{疲|つか}れたと{言|い}う。」→［　］。",
+    "options": [
+     "{若|わか}いから{疲|つか}れるのは{当然|とうぜん}だ",
+     "{若|わか}い{人|ひと}をほめている",
+     "{若|わか}いのにすぐ{疲|つか}れたと{言|い}うことに{不満|ふまん}がある"
+    ],
+    "answer": 2,
+    "why_ja": "「くせに」には{相手|あいて}を{責|せ}める{気持|きも}ちがあります。",
+    "why_en": "くせに shows criticism: young, yet always complaining of tiredness."
+   },
+   {
+    "kind": "particle",
+    "ja": "プロの{選手|せんしゅ}［　］くせに、こんな{簡単|かんたん}なミスをするなんて。",
+    "options": [
+     "な",
+     "の",
+     "だ"
+    ],
+    "answer": 1,
+    "why_ja": "{名詞|めいし}は「〜のくせに」です。",
+    "why_en": "Nouns take の: 選手のくせに."
+   },
+   {
+    "kind": "choice",
+    "ja": "{自分|じぶん}は{何|なに}もしない［　］、{人|ひと}にばかり{命令|めいれい}する。",
+    "options": [
+     "おかげで",
+     "くせに",
+     "ついでに"
+    ],
+    "answer": 1,
+    "why_ja": "{何|なに}もしない{人|ひと}を{責|せ}める{気持|きも}ちがあるので「くせに」です。",
+    "why_en": "Criticism of someone who does nothing: くせに."
+   },
+   {
+    "kind": "choice",
+    "ja": "{一生懸命|いっしょうけんめい}{練習|れんしゅう}した［　］、{試合|しあい}に{負|ま}けてしまった。（{自分|じぶん}のことを{残念|ざんねん}に{思|おも}う）",
+    "options": [
+     "くせに",
+     "ために",
+     "のに"
+    ],
+    "answer": 2,
+    "why_ja": "{自分|じぶん}のことを{残念|ざんねん}に{思|おも}う{気持|きも}ちなので「のに」です。「くせに」は{相手|あいて}を{責|せ}めるときに{使|つか}います。",
+    "why_en": "About yourself, with regret: のに. くせに is for blaming others."
+   }
+  ]
+ },
+ {
+  "id": "n3_wari_ni",
+  "pattern": "〜わりに（は）",
+  "level": "N3",
+  "meaning_en": "considering ~; for ~ (contrary to expectation)",
+  "explanation_ja": "「〜わりに」は、「〜から{考|かんが}えると{普通|ふつう}はこうだが、{実際|じっさい}は{違|ちが}う」という{意味|いみ}です。{普通形|ふつうけい}や「{名詞|めいし}＋の」につきます。「〜にしては」と{似|に}ていますが、「わりに」は{程度|ていど}を{表|あらわ}す{言葉|ことば}（{年|とし}・{値段|ねだん}など）とよくいっしょに{使|つか}います。",
+  "explanation_en": "わりに(は) = \"considering ~, it's surprisingly…\". It follows plain forms or noun + の, and often goes with words of degree (age, price). Similar to にしては.",
+  "one_liner_ja": "「〜わりに」は「〜から{考|かんが}えると{意外|いがい}に」です。",
+  "requires": [],
+  "examples": [
+   {
+    "ja": "この{店|みせ}は{値段|ねだん}のわりにおいしい。",
+    "en": "This place is tasty considering the price."
+   },
+   {
+    "ja": "{祖父|そふ}は{年|とし}のわりに{元気|げんき}だ。",
+    "en": "My grandfather is energetic for his age."
+   }
+  ],
+  "items": [
+   {
+    "kind": "particle",
+    "ja": "この{部屋|へや}は{広|ひろ}さ［　］わりに{家賃|やちん}が{安|やす}い。",
+    "options": [
+     "の",
+     "な",
+     "で"
+    ],
+    "answer": 0,
+    "why_ja": "{名詞|めいし}は「〜のわりに」です。",
+    "why_en": "Nouns take の: 広さのわりに."
+   },
+   {
+    "kind": "meaning",
+    "ja": "「{彼|かれ}はよく{食|た}べるわりに{太|ふと}らない。」→［　］。",
+    "options": [
+     "よく{食|た}べるので{太|ふと}っている",
+     "よく{食|た}べるのに、{意外|いがい}に{太|ふと}らない",
+     "{食|た}べないので{太|ふと}らない"
+    ],
+    "answer": 1,
+    "why_ja": "「わりに」は、{予想|よそう}と{違|ちが}う{結果|けっか}を{表|あらわ}します。",
+    "why_en": "わりに: eats a lot, yet surprisingly doesn't gain weight."
+   },
+   {
+    "kind": "conjugation",
+    "ja": "この{仕事|しごと}は［　］わりに{給料|きゅうりょう}が{安|やす}い。",
+    "options": [
+     "{大変|たいへん}だ",
+     "{大変|たいへん}に",
+     "{大変|たいへん}な"
+    ],
+    "answer": 2,
+    "why_ja": "な{形容詞|けいようし}は「〜なわりに」です。",
+    "why_en": "な-adjectives: 大変なわりに."
+   },
+   {
+    "kind": "choice",
+    "ja": "{一生懸命|いっしょうけんめい}{勉強|べんきょう}した［　］、{点数|てんすう}がよくなかった。",
+    "options": [
+     "わりに",
+     "おかげで",
+     "ように"
+    ],
+    "answer": 0,
+    "why_ja": "がんばったことから{考|かんが}えると{意外|いがい}な{結果|けっか}なので「わりに」です。",
+    "why_en": "Considering the effort, the score was surprisingly poor: わりに."
+   },
+   {
+    "kind": "choice",
+    "ja": "この{映画|えいが}は{評判|ひょうばん}のわりに［　］。",
+    "options": [
+     "{評判|ひょうばん}がよかった",
+     "あまり{面白|おもしろ}くなかった",
+     "{有名|ゆうめい}だった"
+    ],
+    "answer": 1,
+    "why_ja": "「わりに」の{後|あと}ろには、{予想|よそう}と{違|ちが}う{結果|けっか}が{来|き}ます。",
+    "why_en": "After わりに comes something contrary to expectation."
+   },
+   {
+    "kind": "choice",
+    "ja": "{母|はは}は{年|とし}の［　］{若|わか}く{見|み}える。",
+    "options": [
+     "かわりに",
+     "ために",
+     "わりに"
+    ],
+    "answer": 2,
+    "why_ja": "{年齢|ねんれい}から{考|かんが}えると{意外|いがい}に{若|わか}いので「{年|とし}のわりに」です。",
+    "why_en": "Young-looking for her age: 年のわりに."
+   }
+  ]
+ },
+ {
+  "id": "n3_masu_you_ni",
+  "pattern": "〜ますように",
+  "level": "N3",
+  "meaning_en": "I hope/pray that ~ (wish)",
+  "explanation_ja": "「〜ますように」は、{神様|かみさま}や{運|うん}に{祈|いの}るように、{強|つよ}く{願|ねが}うときの{言|い}い{方|かた}です。{動詞|どうし}のます{形|けい}（{否定|ひてい}は「〜ませんように」）につけます。{自分|じぶん}の{力|ちから}ではどうにもならないことによく{使|つか}います。",
+  "explanation_en": "〜ますように expresses a heartfelt wish or prayer: \"may ~ happen\". Attach to the ます-form (negative: 〜ませんように). Used for things beyond your control.",
+  "one_liner_ja": "「〜ますように」は{祈|いの}るような{願|ねが}いを{表|あらわ}します。",
+  "requires": [
+   "n3_you_ni"
+  ],
+  "examples": [
+   {
+    "ja": "{試験|しけん}に{合格|ごうかく}できますように。",
+    "en": "I hope I pass the exam."
+   },
+   {
+    "ja": "{明日|あした}、{雨|あめ}が{降|ふ}りませんように。",
+    "en": "Please don't let it rain tomorrow."
+   }
+  ],
+  "items": [
+   {
+    "kind": "conjugation",
+    "ja": "{家族|かぞく}がみんな{元気|げんき}で［　］ように。",
+    "options": [
+     "いて",
+     "いた",
+     "いられます"
+    ],
+    "answer": 2,
+    "why_ja": "「ように」で{祈|いの}るときは、ます{形|けい}につけます。",
+    "why_en": "For a wish, use the ます-form: いられますように."
+   },
+   {
+    "kind": "conjugation",
+    "ja": "{明日|あした}の{試合|しあい}で、けがをし［　］ように。",
+    "options": [
+     "ません",
+     "なかった",
+     "なくて"
+    ],
+    "answer": 0,
+    "why_ja": "{否定|ひてい}の{願|ねが}いは「〜ませんように」です。",
+    "why_en": "Negative wish: 〜ませんように."
+   },
+   {
+    "kind": "meaning",
+    "ja": "{神社|じんじゃ}で「いい{仕事|しごと}が{見|み}つかりますように。」と{言|い}った。→［　］。",
+    "options": [
+     "{仕事|しごと}がもう{見|み}つかった",
+     "{仕事|しごと}を{探|さが}すように{命令|めいれい}した",
+     "{仕事|しごと}が{見|み}つかるように{祈|いの}った"
+    ],
+    "answer": 2,
+    "why_ja": "「〜ますように」は{願|ねが}いや{祈|いの}りを{表|あらわ}します。",
+    "why_en": "〜ますように: a prayer for a job."
+   },
+   {
+    "kind": "choice",
+    "ja": "{七夕|たなばた}の{短冊|たんざく}に「{夢|ゆめ}が［　］」と{書|か}いた。",
+    "options": [
+     "{叶|かな}うそうだ",
+     "{叶|かな}いますように",
+     "{叶|かな}うべきだ"
+    ],
+    "answer": 1,
+    "why_ja": "{願|ねが}いごとを{書|か}くので「〜ますように」です。",
+    "why_en": "A written wish: 叶いますように."
+   },
+   {
+    "kind": "choice",
+    "ja": "{手術|しゅじゅつ}がうまく［　］ように。",
+    "options": [
+     "いった",
+     "いきます",
+     "いって"
+    ],
+    "answer": 1,
+    "why_ja": "{祈|いの}りの「ように」は、ます{形|けい}につきます。",
+    "why_en": "Prayer ように follows the ます-form: いきますように."
+   },
+   {
+    "kind": "choice",
+    "ja": "{初詣|はつもうで}で、{今年|ことし}もいい{一年|いちねん}に［　］とお{願|ねが}いした。",
+    "options": [
+     "なるそうだ",
+     "なったばかりだ",
+     "なりますように"
+    ],
+    "answer": 2,
+    "why_ja": "{神様|かみさま}にお{願|ねが}いしているので「〜ますように」です。",
+    "why_en": "Praying at New Year: なりますように."
+   }
+  ]
+ },
+ {
+  "id": "n3_tatoe_temo",
+  "pattern": "たとえ〜ても／いくら〜ても",
+  "level": "N3",
+  "meaning_en": "even if ~ (たとえ); no matter how (much) ~ (いくら)",
+  "explanation_ja": "「たとえ〜ても」は「もし〜という{場合|ばあい}でも」と、{仮定|かてい}を{強|つよ}める{言|い}い{方|かた}です。「いくら〜ても」は「どんなにたくさん〜しても」という{意味|いみ}で、{後|あと}ろには{期待|きたい}と{違|ちが}う{結果|けっか}が{来|き}ます。{名詞|めいし}やな{形容詞|けいようし}は「〜でも」になります。",
+  "explanation_en": "たとえ〜ても = \"even if ~\" (strengthening a hypothesis); いくら〜ても = \"no matter how much ~\", followed by an unexpected result. Nouns and な-adjectives take でも.",
+  "one_liner_ja": "「たとえ〜ても」「いくら〜ても」は「どんな{場合|ばあい}でも{結果|けっか}は{変|か}わらない」です。",
+  "requires": [],
+  "examples": [
+   {
+    "ja": "たとえ{反対|はんたい}されても、{留学|りゅうがく}するつもりだ。",
+    "en": "Even if people oppose it, I intend to study abroad."
+   },
+   {
+    "ja": "いくら{呼|よ}んでも、{返事|へんじ}がなかった。",
+    "en": "No matter how many times I called, there was no answer."
+   }
+  ],
+  "items": [
+   {
+    "kind": "conjugation",
+    "ja": "いくら［　］も、{眠|ねむ}れなかった。",
+    "options": [
+     "{寝|ね}よう",
+     "{寝|ね}ようとして",
+     "{寝|ね}る"
+    ],
+    "answer": 1,
+    "why_ja": "「いくら〜ても」なので、て{形|けい}が{必要|ひつよう}です。「{寝|ね}ようとしても」になります。",
+    "why_en": "いくら needs a て-form + も: 寝ようとしても."
+   },
+   {
+    "kind": "choice",
+    "ja": "［　］{雨|あめ}が{降|ふ}っても、{試合|しあい}は{行|おこな}います。",
+    "options": [
+     "たとえ",
+     "まるで",
+     "たしか"
+    ],
+    "answer": 0,
+    "why_ja": "「もし{雨|あめ}が{降|ふ}っても」という{仮定|かてい}を{強|つよ}めるので「たとえ」です。",
+    "why_en": "Strengthening \"even if it rains\": たとえ."
+   },
+   {
+    "kind": "conjugation",
+    "ja": "たとえ［　］でも、{約束|やくそく}は{守|まも}るべきだ。",
+    "options": [
+     "{小|ちい}さい{約束|やくそく}な",
+     "{小|ちい}さい{約束|やくそく}だ",
+     "{小|ちい}さい{約束|やくそく}"
+    ],
+    "answer": 2,
+    "why_ja": "{名詞|めいし}は「〜でも」の{形|かたち}になります。",
+    "why_en": "Nouns take でも: 小さい約束でも."
+   },
+   {
+    "kind": "meaning",
+    "ja": "「いくら{説明|せつめい}しても、{分|わ}かってもらえない。」→［　］。",
+    "options": [
+     "{説明|せつめい}したらすぐ{分|わ}かってもらえた",
+     "{何度|なんど}{説明|せつめい}しても{分|わ}かってもらえない",
+     "{説明|せつめい}するのをやめた"
+    ],
+    "answer": 1,
+    "why_ja": "「いくら〜ても」は「どんなに〜しても」という{意味|いみ}です。",
+    "why_en": "No matter how much I explain, they don't get it."
+   },
+   {
+    "kind": "choice",
+    "ja": "いくら{安|やす}く［　］、{要|い}らないものは{買|か}わない。",
+    "options": [
+     "ても",
+     "たら",
+     "れば"
+    ],
+    "answer": 0,
+    "why_ja": "「いくら」は「〜ても」といっしょに{使|つか}います。",
+    "why_en": "いくら pairs with 〜ても."
+   },
+   {
+    "kind": "choice",
+    "ja": "たとえ{家族|かぞく}に［　］、この{夢|ゆめ}はあきらめない。",
+    "options": [
+     "{反対|はんたい}されたら",
+     "{反対|はんたい}されるので",
+     "{反対|はんたい}されても"
+    ],
+    "answer": 2,
+    "why_ja": "「たとえ」は「〜ても」といっしょに{使|つか}います。",
+    "why_en": "たとえ pairs with 〜ても."
+   }
+  ]
+ },
+ {
+  "id": "n3_sasete_kudasai",
+  "pattern": "〜させてください／〜させてもらえませんか",
+  "level": "N3",
+  "meaning_en": "please let me ~; would you let me ~?",
+  "explanation_ja": "{使役形|しえきけい}のて{形|けい}に「ください」「もらえませんか」などをつけると、「{私|わたし}に〜する{許可|きょか}をください」という{丁寧|ていねい}なお{願|ねが}いになります。{自分|じぶん}がしたいことを、{相手|あいて}に{許|ゆる}してもらうときに{使|つか}います。",
+  "explanation_en": "Causative て-form + ください／もらえませんか asks permission politely: \"please let me ~\". You are the one who will do the action.",
+  "one_liner_ja": "「〜させてください」は「{私|わたし}に〜させて」という{丁寧|ていねい}なお{願|ねが}いです。",
+  "requires": [
+   "n3_saseru"
+  ],
+  "examples": [
+   {
+    "ja": "{少|すこ}し{考|かんが}えさせてください。",
+    "en": "Please let me think about it a little."
+   },
+   {
+    "ja": "{今日|きょう}は{早|はや}めに{帰|かえ}らせてもらえませんか。",
+    "en": "Could you let me go home a bit early today?"
+   }
+  ],
+  "items": [
+   {
+    "kind": "conjugation",
+    "ja": "その{仕事|しごと}、ぜひ{私|わたし}に［　］ください。",
+    "options": [
+     "やって",
+     "やらせて",
+     "やられて"
+    ],
+    "answer": 1,
+    "why_ja": "{自分|じぶん}がする{許可|きょか}をお{願|ねが}いするので、{使役|しえき}の「やらせて」です。",
+    "why_en": "Asking to be allowed: causative やらせてください."
+   },
+   {
+    "kind": "conjugation",
+    "ja": "{熱|ねつ}があるので、{今日|きょう}は［　］もらえませんか。",
+    "options": [
+     "{休|やす}ませて",
+     "{休|やす}んで",
+     "{休|やす}まれて"
+    ],
+    "answer": 0,
+    "why_ja": "「{休|やす}む」の{使役|しえき}は「{休|やす}ませる」です。{休|やす}む{許可|きょか}をもらうので「{休|やす}ませてもらえませんか」です。",
+    "why_en": "Causative of 休む: 休ませてもらえませんか."
+   },
+   {
+    "kind": "meaning",
+    "ja": "「この{写真|しゃしん}、{使|つか}わせてください。」→［　］。",
+    "options": [
+     "{写真|しゃしん}を{使|つか}ってほしい",
+     "{写真|しゃしん}を{使|つか}われた",
+     "{写真|しゃしん}を{使|つか}う{許可|きょか}がほしい"
+    ],
+    "answer": 2,
+    "why_ja": "「〜させてください」は、{自分|じぶん}がする{許可|きょか}を{求|もと}める{言|い}い{方|かた}です。",
+    "why_en": "〜させてください: asking permission to use the photo."
+   },
+   {
+    "kind": "conjugation",
+    "ja": "{一言|ひとこと}、お{礼|れい}を［　］ください。",
+    "options": [
+     "{言|い}って",
+     "{言|い}われて",
+     "{言|い}わせて"
+    ],
+    "answer": 2,
+    "why_ja": "{自分|じぶん}がお{礼|れい}を{言|い}いたいので「{言|い}わせてください」です。",
+    "why_en": "You want to say thanks: 言わせてください."
+   },
+   {
+    "kind": "choice",
+    "ja": "{会議|かいぎ}の{前|まえ}に、{資料|しりょう}を［　］。",
+    "options": [
+     "{確認|かくにん}させてください",
+     "{確認|かくにん}してあげてください",
+     "{確認|かくにん}されてください"
+    ],
+    "answer": 0,
+    "why_ja": "{自分|じぶん}が{確認|かくにん}する{許可|きょか}をお{願|ねが}いしています。",
+    "why_en": "Asking to be allowed to check: 確認させてください."
+   },
+   {
+    "kind": "conjugation",
+    "ja": "すみません、ここに{荷物|にもつ}を［　］もらってもいいですか。",
+    "options": [
+     "{置|お}いて",
+     "{置|お}かれて",
+     "{置|お}かせて"
+    ],
+    "answer": 2,
+    "why_ja": "{自分|じぶん}が{荷物|にもつ}を{置|お}く{許可|きょか}なので「{置|お}かせてもらう」です。",
+    "why_en": "Permission for yourself to leave luggage: 置かせてもらう."
+   }
+  ]
+ }
+]

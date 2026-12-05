@@ -1,0 +1,352 @@
+[
+ {
+  "id": "n2_rw_001",
+  "level": "N2",
+  "from": "{明日|あした}、そちらの{会社|かいしゃ}に{行|い}きます。",
+  "from_register": "polite",
+  "to_register": "honorific",
+  "answer": "{明日|あした}、{御社|おんしゃ}に{伺|うかが}います。",
+  "distractors": [
+   "{明日|あした}、{御社|おんしゃ}にいらっしゃいます。",
+   "{明日|あした}、{御社|おんしゃ}にお{行|い}きになります。"
+  ],
+  "en": "I'll visit your company tomorrow.",
+  "note": "Your own visit is humble: 伺う. いらっしゃる would raise yourself. A client's company is 御社."
+ },
+ {
+  "id": "n2_rw_002",
+  "level": "N2",
+  "from": "{資料|しりょう}を{見|み}ましたか。",
+  "from_register": "polite",
+  "to_register": "honorific",
+  "answer": "{資料|しりょう}をご{覧|らん}になりましたか。",
+  "distractors": [
+   "{資料|しりょう}を{拝見|はいけん}しましたか。",
+   "{資料|しりょう}をお{見|み}になりましたか。"
+  ],
+  "en": "Did you look at the materials?",
+  "note": "The respectful form of 見る is ご覧になる; 拝見する is humble, for your own looking."
+ },
+ {
+  "id": "n2_rw_003",
+  "level": "N2",
+  "from": "{私|わたし}が{説明|せつめい}します。",
+  "from_register": "polite",
+  "to_register": "honorific",
+  "answer": "{私|わたし}がご{説明|せつめい}いたします。",
+  "distractors": [
+   "{私|わたし}がご{説明|せつめい}なさいます。",
+   "{私|わたし}がご{説明|せつめい}になります。"
+  ],
+  "en": "I will explain.",
+  "note": "Humble pattern for your own action: ご＋noun＋いたす. なさる and ご〜になる are respectful."
+ },
+ {
+  "id": "n2_rw_004",
+  "level": "N2",
+  "from": "{部長|ぶちょう}は{今|いま}、{会議室|かいぎしつ}にいます。",
+  "from_register": "polite",
+  "to_register": "honorific",
+  "answer": "{部長|ぶちょう}は{今|いま}、{会議室|かいぎしつ}にいらっしゃいます。",
+  "distractors": [
+   "{部長|ぶちょう}は{今|いま}、{会議室|かいぎしつ}におります。",
+   "{部長|ぶちょう}は{今|いま}、{会議室|かいぎしつ}にいらっしゃります。"
+  ],
+  "en": "The department head is in the meeting room now.",
+  "note": "いる → いらっしゃる (ます form いらっしゃいます). おる is humble."
+ },
+ {
+  "id": "n2_rw_005",
+  "level": "N2",
+  "from": "{名前|なまえ}は{何|なん}と{言|い}いますか。",
+  "from_register": "polite",
+  "to_register": "honorific",
+  "answer": "お{名前|なまえ}は{何|なん}とおっしゃいますか。",
+  "distractors": [
+   "お{名前|なまえ}は{何|なん}と{申|もう}しますか。",
+   "お{名前|なまえ}は{何|なん}とおっしゃりますか。"
+  ],
+  "en": "What is your name?",
+  "note": "言う → おっしゃる for others; 申す is humble. Its ます form is おっしゃいます."
+ },
+ {
+  "id": "n2_rw_006",
+  "level": "N2",
+  "from": "この{件|けん}は{知|し}っていますか。",
+  "from_register": "polite",
+  "to_register": "honorific",
+  "answer": "この{件|けん}はご{存|ぞん}じですか。",
+  "distractors": [
+   "この{件|けん}は{存|ぞん}じておりますか。",
+   "この{件|けん}はお{知|し}りになっていますか。"
+  ],
+  "en": "Do you know about this matter?",
+  "note": "知っている → ご存じだ for others; 存じております is humble, for yourself."
+ },
+ {
+  "id": "n2_rw_007",
+  "level": "N2",
+  "from": "{少|すこ}し{待|ま}ってください。",
+  "from_register": "polite",
+  "to_register": "honorific",
+  "answer": "{少々|しょうしょう}お{待|ま}ちください。",
+  "distractors": [
+   "{少々|しょうしょう}お{待|ま}ちしてください。",
+   "{少々|しょうしょう}{待|ま}ちなさい。"
+  ],
+  "en": "Please wait a moment.",
+  "note": "お＋stem＋ください is the respectful request; お待ちして mixes in the humble お〜する, and なさい is a command."
+ },
+ {
+  "id": "n2_rw_008",
+  "level": "N2",
+  "from": "{田中|たなか}さんからメールをもらいました。",
+  "from_register": "polite",
+  "to_register": "honorific",
+  "answer": "{田中|たなか}{様|さま}からメールをいただきました。",
+  "distractors": [
+   "{田中|たなか}{様|さま}からメールをくださいました。",
+   "{田中|たなか}{様|さま}からメールをさしあげました。"
+  ],
+  "en": "I received an email from Mr Tanaka.",
+  "note": "もらう → いただく (humble). くださる needs the giver as subject; さしあげる means you gave."
+ },
+ {
+  "id": "n2_rw_009",
+  "level": "N2",
+  "from": "{社長|しゃちょう}はもう{昼|ひる}ご{飯|はん}を{食|た}べましたか。",
+  "from_register": "polite",
+  "to_register": "honorific",
+  "answer": "{社長|しゃちょう}はもう{昼|ひる}ご{飯|はん}を{召|め}し{上|あ}がりましたか。",
+  "distractors": [
+   "{社長|しゃちょう}はもう{昼|ひる}ご{飯|はん}をいただきましたか。",
+   "{社長|しゃちょう}はもう{昼|ひる}ご{飯|はん}をお{食|た}べしましたか。"
+  ],
+  "en": "Has the president had lunch yet?",
+  "note": "食べる → 召し上がる for others; いただく is humble, for your own eating."
+ },
+ {
+  "id": "n2_rw_010",
+  "level": "N2",
+  "from": "{来週|らいしゅう}、また{来|き}てください。",
+  "from_register": "polite",
+  "to_register": "honorific",
+  "answer": "{来週|らいしゅう}、またお{越|こ}しください。",
+  "distractors": [
+   "{来週|らいしゅう}、また{参|まい}ってください。",
+   "{来週|らいしゅう}、またお{来|き}になってください。"
+  ],
+  "en": "Please come again next week.",
+  "note": "来る → お越しになる / いらっしゃる; 参る is humble."
+ },
+ {
+  "id": "n2_rw_011",
+  "level": "N2",
+  "from": "その{仕事|しごと}は{私|わたし}がやります。",
+  "from_register": "polite",
+  "to_register": "honorific",
+  "answer": "その{仕事|しごと}は{私|わたし}がいたします。",
+  "distractors": [
+   "その{仕事|しごと}は{私|わたし}がなさいます。",
+   "その{仕事|しごと}は{私|わたし}がおやりになります。"
+  ],
+  "en": "I'll do that job.",
+  "note": "する/やる → いたす for yourself; なさる raises yourself, which is wrong."
+ },
+ {
+  "id": "n2_rw_012",
+  "level": "N2",
+  "from": "{課長|かちょう}に{会|あ}いたいです。",
+  "from_register": "polite",
+  "to_register": "honorific",
+  "answer": "{課長|かちょう}にお{目|め}にかかりたいです。",
+  "distractors": [
+   "{課長|かちょう}にお{会|あ}いになりたいです。",
+   "{課長|かちょう}にお{目|め}にかけたいです。"
+  ],
+  "en": "I'd like to see the section chief.",
+  "note": "会う (your action) → お目にかかる. お目にかける means 'to show'."
+ },
+ {
+  "id": "n2_rw_013",
+  "level": "N2",
+  "from": "ちょっと{聞|き}きたいことがあるんですが。",
+  "from_register": "polite",
+  "to_register": "honorific",
+  "answer": "{少々|しょうしょう}お{伺|うかが}いしたいことがあるのですが。",
+  "distractors": [
+   "{少々|しょうしょう}お{聞|き}きになりたいことがあるのですが。",
+   "{少々|しょうしょう}{伺|うかが}いになりたいことがあるのですが。"
+  ],
+  "en": "There's something I'd like to ask you.",
+  "note": "Your own asking → 伺う / お伺いする; お〜になる is respectful."
+ },
+ {
+  "id": "n2_rw_014",
+  "level": "N2",
+  "from": "{会議|かいぎ}は{三時|さんじ}からです。",
+  "from_register": "polite",
+  "to_register": "honorific",
+  "answer": "{会議|かいぎ}は{三時|さんじ}からでございます。",
+  "distractors": [
+   "{会議|かいぎ}は{三時|さんじ}からでいらっしゃいます。",
+   "{会議|かいぎ}は{三時|さんじ}からでござります。"
+  ],
+  "en": "The meeting is from three o'clock.",
+  "note": "です → でございます for things; でいらっしゃる is only for people."
+ },
+ {
+  "id": "n2_rw_015",
+  "level": "N2",
+  "from": "この{書類|しょるい}、{明日|あした}までに{出|だ}してくれる？",
+  "from_register": "casual",
+  "to_register": "polite",
+  "answer": "この{書類|しょるい}を{明日|あした}までに{出|だ}していただけますか。",
+  "distractors": [
+   "この{書類|しょるい}を{明日|あした}までに{出|だ}してあげますか。",
+   "この{書類|しょるい}を{明日|あした}までに{出|だ}してくれるですか。"
+  ],
+  "en": "Could you hand in this document by tomorrow?",
+  "note": "てくれる？ → ていただけますか. です cannot follow くれる; あげる would mean you do the favour."
+ },
+ {
+  "id": "n2_rw_016",
+  "level": "N2",
+  "from": "{遅|おく}れてごめん。{電車|でんしゃ}が{止|と}まってたんだ。",
+  "from_register": "casual",
+  "to_register": "polite",
+  "answer": "{遅|おく}れてすみません。{電車|でんしゃ}が{止|と}まっていたんです。",
+  "distractors": [
+   "{遅|おく}れてすみません。{電車|でんしゃ}が{止|と}まってたんだです。",
+   "{遅|おく}れてごめんです。{電車|でんしゃ}が{止|と}まっていました。"
+  ],
+  "en": "Sorry I'm late. The train had stopped.",
+  "note": "ごめん → すみません; てたんだ → ていたんです. ごめんです is not Japanese."
+ },
+ {
+  "id": "n2_rw_017",
+  "level": "N2",
+  "from": "{手伝|てつだ}ってもらって{助|たす}かった。ありがとう。",
+  "from_register": "casual",
+  "to_register": "polite",
+  "answer": "{手伝|てつだ}っていただいて{助|たす}かりました。ありがとうございました。",
+  "distractors": [
+   "{手伝|てつだ}ってさしあげて{助|たす}かりました。ありがとうございました。",
+   "{手伝|てつだ}っていただけて{助|たす}かるでした。ありがとうございました。"
+  ],
+  "en": "Thanks for helping me; it was a big help.",
+  "note": "てもらう → ていただく. てさしあげる means you helped them."
+ },
+ {
+  "id": "n2_rw_018",
+  "level": "N2",
+  "from": "{来週|らいしゅう}の{飲|の}み{会|かい}、{行|い}けそう？",
+  "from_register": "casual",
+  "to_register": "polite",
+  "answer": "{来週|らいしゅう}の{飲|の}み{会|かい}には{行|い}けそうですか。",
+  "distractors": [
+   "{来週|らいしゅう}の{飲|の}み{会|かい}には{行|い}けそうますか。",
+   "{来週|らいしゅう}の{飲|の}み{会|かい}には{行|い}けそうだですか。"
+  ],
+  "en": "Do you think you can make it to next week's drinks?",
+  "note": "そう is a na-type ending: そうですか. ます and だです are not possible here."
+ },
+ {
+  "id": "n2_rw_019",
+  "level": "N2",
+  "from": "そんなこと、{言|い}ってないよ。",
+  "from_register": "casual",
+  "to_register": "polite",
+  "answer": "そんなことは{言|い}っていませんよ。",
+  "distractors": [
+   "そんなことは{言|い}ってないですませんよ。",
+   "そんなことは{言|い}っていないませんよ。"
+  ],
+  "en": "I didn't say anything like that.",
+  "note": "てない → ていません. Don't stack two negatives."
+ },
+ {
+  "id": "n2_rw_020",
+  "level": "N2",
+  "from": "お{忙|いそが}しいところ、{恐|おそ}れ{入|い}りますが、ご{確認|かくにん}いただけますでしょうか。",
+  "from_register": "honorific",
+  "to_register": "casual",
+  "answer": "{忙|いそが}しいところ{悪|わる}いけど、{確認|かくにん}してくれる？",
+  "distractors": [
+   "{忙|いそが}しいところ{悪|わる}いけど、ご{確認|かくにん}してくれる？",
+   "{忙|いそが}しいところ{悪|わる}いけど、{確認|かくにん}してあげる？"
+  ],
+  "en": "Sorry to bother you when you're busy, but could you check it?",
+  "note": "Drop the keigo entirely: ご確認いただけますでしょうか → 確認してくれる？."
+ },
+ {
+  "id": "n2_rw_021",
+  "level": "N2",
+  "from": "{本日|ほんじつ}はお{越|こ}しいただき、{誠|まこと}にありがとうございます。",
+  "from_register": "honorific",
+  "to_register": "polite",
+  "answer": "{今日|きょう}は{来|き}てくださって、ありがとうございます。",
+  "distractors": [
+   "{今日|きょう}は{来|き}てくれまして、ありがとう。",
+   "{今日|きょう}は{来|き}てあげて、ありがとうございます。"
+  ],
+  "en": "Thank you for coming today.",
+  "note": "本日 → 今日, お越しいただき → 来てくださって. てあげる reverses who did the favour."
+ },
+ {
+  "id": "n2_rw_022",
+  "level": "N2",
+  "from": "{先日|せんじつ}{申|もう}し{上|あ}げた{件|けん}ですが、いかがでしょうか。",
+  "from_register": "honorific",
+  "to_register": "polite",
+  "answer": "この{間|あいだ}{話|はな}した{件|けん}ですが、どうですか。",
+  "distractors": [
+   "この{間|あいだ}おっしゃった{件|けん}ですが、どうですか。",
+   "この{間|あいだ}{話|はな}した{件|けん}ですが、どうでございますか。"
+  ],
+  "en": "About the matter I mentioned the other day — how is it?",
+  "note": "申し上げた is your own speaking, so plain 話した. おっしゃった would make it their speaking."
+ },
+ {
+  "id": "n2_rw_023",
+  "level": "N2",
+  "from": "{部長|ぶちょう}がお{呼|よ}びです。",
+  "from_register": "honorific",
+  "to_register": "casual",
+  "answer": "{部長|ぶちょう}が{呼|よ}んでるよ。",
+  "distractors": [
+   "{部長|ぶちょう}がお{呼|よ}びしてるよ。",
+   "{部長|ぶちょう}が{呼|よ}ばれてるよ。"
+  ],
+  "en": "The department head is calling for you.",
+  "note": "お呼びです → 呼んでる. お呼びする is humble; 呼ばれてる means the head is being called."
+ },
+ {
+  "id": "n2_rw_024",
+  "level": "N2",
+  "from": "{承知|しょうち}いたしました。すぐに{対応|たいおう}いたします。",
+  "from_register": "honorific",
+  "to_register": "casual",
+  "answer": "{分|わ}かった。すぐやるね。",
+  "distractors": [
+   "{分|わ}かった。すぐいたすね。",
+   "{承知|しょうち}した。すぐ{対応|たいおう}なさるね。"
+  ],
+  "en": "Got it. I'll deal with it right away.",
+  "note": "承知いたしました → 分かった; いたす → やる. Keigo verbs don't mix with ね-casual speech."
+ },
+ {
+  "id": "n2_rw_025",
+  "level": "N2",
+  "from": "{父|ちち}は{今|いま}、{出|で}かけています。",
+  "from_register": "polite",
+  "to_register": "honorific",
+  "answer": "{父|ちち}は{今|いま}、{出|で}かけております。",
+  "distractors": [
+   "{父|ちち}は{今|いま}、お{出|で}かけになっています。",
+   "{父|ちち}は{今|いま}、{出|で}かけていらっしゃいます。"
+  ],
+  "en": "My father is out at the moment.",
+  "note": "Your own family is your in-group: use humble ておる, never respectful forms, when speaking to outsiders."
+ }
+]

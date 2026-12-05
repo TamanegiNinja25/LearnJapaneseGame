@@ -1,0 +1,462 @@
+[
+ {
+  "id": "n2_sc_m_report_mistake",
+  "level": "N2",
+  "register": "business",
+  "title_ja": "{上司|じょうし}にミスを{報告|ほうこく}する",
+  "title_en": "Reporting a mistake to your manager",
+  "location": "{会社|かいしゃ}",
+  "turns": [
+   {
+    "speaker": "{課長|かちょう}",
+    "line_ja": "どうしたの？{顔色|かおいろ}が{悪|わる}いけど。",
+    "line_en": "What's wrong? You look pale.",
+    "options": [
+     {
+      "ja": "{課長|かちょう}、{申|もう}し{訳|わけ}ありません。{実|じつ}は、{取引先|とりひきさき}に{送|おく}った{見積書|みつもりしょ}の{金額|きんがく}に{誤|あやま}りがありました。",
+      "en": "I'm very sorry, sir. The fact is, there was an error in the amount on the estimate I sent to the client.",
+      "verdict": "correct",
+      "register": "business",
+      "feedback_ja": "まず{謝|あやま}り、「{実|じつ}は」で{何|なに}が{起|お}きたかをはっきり{報告|ほうこく}しています。",
+      "feedback_en": "You apologize first, then state clearly what happened."
+     },
+     {
+      "ja": "あー、ちょっとやっちゃって。",
+      "en": "Ah, I kind of messed up.",
+      "verdict": "unnatural",
+      "register": "casual",
+      "feedback_ja": "{意味|いみ}は{通|つう}じますが、{上司|じょうし}への{報告|ほうこく}としてはくだけすぎていて、{何|なに}が{起|お}きたかも{分|わ}かりません。",
+      "feedback_en": "Understandable, but too casual and too vague for a report to your boss."
+     },
+     {
+      "ja": "{課長|かちょう}、{見積書|みつもりしょ}の{金額|きんがく}に{誤|あやま}りがあったにすぎません。",
+      "en": "Sir, there was merely an error in the estimate's amount.",
+      "verdict": "wrong",
+      "feedback_ja": "「にすぎない」は「{大|たい}したことではない」という{意味|いみ}で、ミスを{小|ちい}さく{見|み}せてしまいます。{謝罪|しゃざい}の{場面|ばめん}には{合|あ}いません。",
+      "feedback_en": "にすぎない plays the mistake down; it's wrong for an apology."
+     }
+    ],
+    "typed": [
+     "申し訳ありません。見積書の金額に誤りがありました",
+     "見積書の金額に誤りがありました",
+     "見積書の金額が間違っていました"
+    ]
+   },
+   {
+    "speaker": "{課長|かちょう}",
+    "line_ja": "それは{困|こま}ったね。{先方|せんぽう}にはもう{連絡|れんらく}したの？",
+    "line_en": "That's a problem. Have you contacted them yet?",
+    "options": [
+     {
+      "ja": "いいえ、まだです。{課長|かちょう}にご{相談|そうだん}した{上|うえ}で、すぐにお{詫|わ}びの{電話|でんわ}を{入|い}れようと{思|おも}っております。",
+      "en": "No, not yet. I intend to call them right away to apologize, after consulting with you.",
+      "verdict": "correct",
+      "register": "business",
+      "feedback_ja": "「ご{相談|そうだん}した{上|うえ}で」で{順番|じゅんばん}を{示|しめ}し、{謙譲語|けんじょうご}で{丁寧|ていねい}に{答|こた}えています。",
+      "feedback_en": "上で shows the order of steps, and the humble forms keep it polite."
+     },
+     {
+      "ja": "いいえ。{課長|かちょう}が{電話|でんわ}してくれませんか。",
+      "en": "No. Won't you call them for me?",
+      "verdict": "unnatural",
+      "register": "polite",
+      "feedback_ja": "{丁寧語|ていねいご}ですが、{自分|じぶん}のミスの{処理|しょり}を{上司|じょうし}に{任|まか}せるのは{社会人|しゃかいじん}として{不自然|ふしぜん}です。",
+      "feedback_en": "Polite enough, but asking your boss to handle your own mistake is not what a professional would do."
+     },
+     {
+      "ja": "はい、もう{連絡|れんらく}するものか。",
+      "en": "Yes, as if I'd contact them.",
+      "verdict": "wrong",
+      "feedback_ja": "「ものか」は「{絶対|ぜったい}に〜ない」という{意味|いみ}で、{返事|へんじ}になっていません。",
+      "feedback_en": "ものか means 'never', so it makes no sense as an answer."
+     }
+    ],
+    "typed": [
+     "まだです。すぐにお詫びの電話を入れます",
+     "いいえ、まだです。すぐに連絡します",
+     "まだ連絡していません。すぐにお詫びします"
+    ]
+   },
+   {
+    "speaker": "{課長|かちょう}",
+    "line_ja": "{分|わ}かった。{正|ただ}しい{見積書|みつもりしょ}も{一緒|いっしょ}に{送|おく}っておいてね。",
+    "line_en": "All right. Send them the correct estimate too.",
+    "options": [
+     {
+      "ja": "かしこまりました。{今後|こんご}は{送|おく}る{前|まえ}に{必|かなら}ず{確認|かくにん}を{徹底|てってい}いたします。",
+      "en": "Certainly. From now on, I'll make sure to check thoroughly before sending anything.",
+      "verdict": "correct",
+      "register": "business",
+      "feedback_ja": "{指示|しじ}を{受|う}け{止|と}め、{再発|さいはつ}{防止|ぼうし}も{伝|つた}えています。ビジネスで{理想的|りそうてき}な{答|こた}えです。",
+      "feedback_en": "You accept the instruction and promise it won't happen again: ideal at work."
+     },
+     {
+      "ja": "はーい、りょうかいです。",
+      "en": "Okey-dokey, got it.",
+      "verdict": "unnatural",
+      "register": "casual",
+      "feedback_ja": "{返事|へんじ}としては{通|つう}じますが、ミスを{報告|ほうこく}した{直後|ちょくご}の{上司|じょうし}への{返事|へんじ}としては{軽|かる}すぎます。",
+      "feedback_en": "It answers, but it's far too light right after reporting a mistake."
+     },
+     {
+      "ja": "かしこまりました。{正|ただ}しい{見積書|みつもりしょ}は{送|おく}りっぱなしにします。",
+      "en": "Certainly. I'll leave the correct estimate sent and forget it.",
+      "verdict": "wrong",
+      "feedback_ja": "「〜っぱなし」は「そのままにしておく」という{悪|わる}い{意味|いみ}で、ここでは{意味|いみ}が{通|とお}りません。",
+      "feedback_en": "っぱなし means leaving something undone; it doesn't fit here."
+     }
+    ],
+    "typed": [
+     "かしこまりました",
+     "承知しました",
+     "かしこまりました。今後は必ず確認します"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "n2_sc_m_lost_item",
+  "level": "N2",
+  "register": "polite",
+  "title_ja": "{駅|えき}で{忘|わす}れ{物|もの}を{問|と}い{合|あ}わせる",
+  "title_en": "Asking about a lost item at the station",
+  "location": "{駅|えき}",
+  "turns": [
+   {
+    "speaker": "{駅員|えきいん}",
+    "line_ja": "どうされましたか。",
+    "line_en": "How can I help you?",
+    "options": [
+     {
+      "ja": "すみません、{先|さき}ほど{電車|でんしゃ}の{中|なか}に{傘|かさ}を{忘|わす}れてしまったんですが、{届|とど}いていないでしょうか。",
+      "en": "Excuse me, I left my umbrella on the train a little while ago. Has it been handed in?",
+      "verdict": "correct",
+      "register": "polite",
+      "feedback_ja": "「〜んですが」で{事情|じじょう}を{説明|せつめい}し、「{届|とど}いていないでしょうか」と{丁寧|ていねい}に{聞|き}いています。",
+      "feedback_en": "You explain with んですが and ask politely with ないでしょうか."
+     },
+     {
+      "ja": "{傘|かさ}、ない？",
+      "en": "Got my umbrella?",
+      "verdict": "unnatural",
+      "register": "casual",
+      "feedback_ja": "{知|し}らない{駅員|えきいん}さんに{対|たい}して、くだけすぎていて{事情|じじょう}も{分|わ}かりません。",
+      "feedback_en": "Too casual for a station employee you don't know, and it doesn't explain anything."
+     },
+     {
+      "ja": "すみません、{電車|でんしゃ}の{中|なか}に{傘|かさ}を{忘|わす}れずにはいられませんでした。",
+      "en": "Excuse me, I couldn't help forgetting my umbrella on the train.",
+      "verdict": "wrong",
+      "feedback_ja": "「ずにはいられない」は「どうしてもしてしまう」という{意味|いみ}で、{忘|わす}れ{物|もの}の{説明|せつめい}には{使|つか}いません。",
+      "feedback_en": "ずにはいられない means 'can't help doing'; it doesn't describe forgetting something."
+     }
+    ],
+    "typed": [
+     "電車の中に傘を忘れてしまったんですが",
+     "傘を忘れたんですが、届いていませんか",
+     "かさをわすれてしまったんですが"
+    ]
+   },
+   {
+    "speaker": "{駅員|えきいん}",
+    "line_ja": "どの{電車|でんしゃ}で、どんな{傘|かさ}でしょうか。",
+    "line_en": "Which train was it, and what kind of umbrella?",
+    "options": [
+     {
+      "ja": "{十時|じゅうじ}ごろ{着|つ}いた{快速|かいそく}の{前|まえ}から{二両目|にりょうめ}です。{紺色|こんいろ}で、{持|も}ち{手|て}が{木|き}でできている{長|なが}い{傘|かさ}です。",
+      "en": "The second car from the front of the rapid train that arrived around ten. It's a long navy umbrella with a wooden handle.",
+      "verdict": "correct",
+      "register": "polite",
+      "feedback_ja": "{時間|じかん}・{場所|ばしょ}・{特徴|とくちょう}を{具体的|ぐたいてき}に{伝|つた}えています。",
+      "feedback_en": "Time, place and features, all concrete."
+     },
+     {
+      "ja": "{普通|ふつう}の{傘|かさ}です。",
+      "en": "A normal umbrella.",
+      "verdict": "unnatural",
+      "register": "polite",
+      "feedback_ja": "{文法|ぶんぽう}は{正|ただ}しいですが、これでは{探|さが}しようがありません。{特徴|とくちょう}を{伝|つた}えましょう。",
+      "feedback_en": "Grammatical, but useless for finding it; give its features."
+     },
+     {
+      "ja": "{十時|じゅうじ}ごろの{電車|でんしゃ}にかけて、{紺色|こんいろ}の{傘|かさ}です。",
+      "en": "Through around the ten o'clock train, a navy umbrella.",
+      "verdict": "wrong",
+      "feedback_ja": "「にかけて」は「から〜にかけて」の{形|かたち}で{時間|じかん}の{範囲|はんい}を{表|あらわ}します。ここでは「{電車|でんしゃ}で」が{正|ただ}しいです。",
+      "feedback_en": "にかけて needs から〜にかけて for a span; here you need 電車で."
+     }
+    ],
+    "typed": [
+     "十時ごろの快速です。紺色の長い傘です",
+     "紺色の長い傘です",
+     "持ち手が木の紺色の傘です"
+    ]
+   },
+   {
+    "speaker": "{駅員|えきいん}",
+    "line_ja": "{確認|かくにん}しますので、こちらの{用紙|ようし}にお{名前|なまえ}とご{連絡先|れんらくさき}をお{願|ねが}いします。",
+    "line_en": "We'll check, so please write your name and contact details on this form.",
+    "options": [
+     {
+      "ja": "{分|わ}かりました。お{手数|てすう}をおかけしますが、よろしくお{願|ねが}いします。",
+      "en": "Understood. I'm sorry for the trouble, and thank you.",
+      "verdict": "correct",
+      "register": "polite",
+      "feedback_ja": "「お{手数|てすう}をおかけしますが」で、{手間|てま}をかける{相手|あいて}への{気遣|きづか}いを{表|あらわ}しています。",
+      "feedback_en": "お手数をおかけしますが shows consideration for the extra work."
+     },
+     {
+      "ja": "え、{書|か}くの？めんどくさいなあ。",
+      "en": "What, I have to write? What a pain.",
+      "verdict": "unnatural",
+      "register": "casual",
+      "feedback_ja": "{気持|きも}ちは{分|わ}かりますが、{手伝|てつだ}ってくれる{人|ひと}の{前|まえ}で{言|い}うのは{失礼|しつれい}です。",
+      "feedback_en": "Understandable, but rude to say to the person helping you."
+     },
+     {
+      "ja": "{分|わ}かりました。{名前|なまえ}と{連絡先|れんらくさき}をお{書|か}きになります。",
+      "en": "Understood. I will honorably write my name and contact details.",
+      "verdict": "wrong",
+      "feedback_ja": "「お〜になる」は{相手|あいて}を{高|たか}める{尊敬語|そんけいご}で、{自分|じぶん}の{動作|どうさ}には{使|つか}いません。「お{書|か}きします」か「{書|か}きます」です。",
+      "feedback_en": "お〜になる is respectful, for others' actions; use 書きます for yourself."
+     }
+    ],
+    "typed": [
+     "分かりました。よろしくお願いします",
+     "お手数をおかけしますが、よろしくお願いします",
+     "わかりました"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "n2_sc_m_wrong_order",
+  "level": "N2",
+  "register": "polite",
+  "title_ja": "{注文|ちゅうもん}と{違|ちが}う{料理|りょうり}が{来|き}た",
+  "title_en": "The wrong dish arrives at a restaurant",
+  "location": "レストラン",
+  "turns": [
+   {
+    "speaker": "{店員|てんいん}",
+    "line_ja": "お{待|ま}たせいたしました。ハンバーグセットでございます。",
+    "line_en": "Sorry to keep you waiting. Here's the hamburger steak set.",
+    "options": [
+     {
+      "ja": "あの、すみません。{注文|ちゅうもん}したのはハンバーグではなく、{魚|さかな}の{定食|ていしょく}なんですが…。",
+      "en": "Um, excuse me. What I ordered was the fish set meal, not the hamburger steak...",
+      "verdict": "correct",
+      "register": "polite",
+      "feedback_ja": "「あの、すみません」と{前置|まえお}きしてから、{何|なに}が{違|ちが}うのかを{柔|やわ}らかく{伝|つた}えています。",
+      "feedback_en": "A soft opener, then a gentle explanation of what's wrong."
+     },
+     {
+      "ja": "{違|ちが}う。{魚|さかな}だよ。",
+      "en": "Wrong. It's fish.",
+      "verdict": "unnatural",
+      "register": "casual",
+      "feedback_ja": "{内容|ないよう}は{正|ただ}しいですが、{店員|てんいん}さんに{対|たい}してぶっきらぼうで{失礼|しつれい}に{聞|き}こえます。",
+      "feedback_en": "Correct content, but curt and rude to the server."
+     },
+     {
+      "ja": "あの、すみません。ハンバーグを{注文|ちゅうもん}した{以上|いじょう}、{魚|さかな}の{定食|ていしょく}です。",
+      "en": "Um, excuse me. Since I ordered the hamburger steak, it's the fish set.",
+      "verdict": "wrong",
+      "feedback_ja": "「{以上|いじょう}」は「〜したのだから{当然|とうぜん}」という{意味|いみ}で、{文|ぶん}の{意味|いみ}がめちゃくちゃになっています。",
+      "feedback_en": "以上 means 'since', so the sentence becomes nonsense."
+     }
+    ],
+    "typed": [
+     "注文したのは魚の定食なんですが",
+     "すみません、魚の定食を注文したんですが",
+     "頼んだのは魚の定食なんですが"
+    ]
+   },
+   {
+    "speaker": "{店員|てんいん}",
+    "line_ja": "{大変|たいへん}{失礼|しつれい}いたしました。すぐにお{取|と}り{替|か}えいたします。{少々|しょうしょう}お{時間|じかん}をいただいてもよろしいでしょうか。",
+    "line_en": "I'm terribly sorry. I'll swap it right away. Would it be all right to give us a little time?",
+    "options": [
+     {
+      "ja": "はい、{大丈夫|だいじょうぶ}です。{急|いそ}いでいないので、ゆっくりで{構|かま}いませんよ。",
+      "en": "Yes, that's fine. I'm not in a hurry, so take your time.",
+      "verdict": "correct",
+      "register": "polite",
+      "feedback_ja": "{相手|あいて}の{謝罪|しゃざい}を{受|う}け{入|い}れ、{気|き}を{遣|つか}わせない{言|い}い{方|かた}をしています。",
+      "feedback_en": "You accept the apology and put the server at ease."
+     },
+     {
+      "ja": "{早|はや}くしてくれる？おなかすいてるんだけど。",
+      "en": "Can you hurry? I'm hungry, you know.",
+      "verdict": "unnatural",
+      "register": "casual",
+      "feedback_ja": "{気持|きも}ちは{分|わ}かりますが、{謝|あやま}っている{相手|あいて}に{対|たい}してきつすぎる{言|い}い{方|かた}です。",
+      "feedback_en": "Understandable, but too harsh toward someone who is apologizing."
+     },
+     {
+      "ja": "はい、{大丈夫|だいじょうぶ}です。{時間|じかん}をいただきます。",
+      "en": "Yes, fine. I will humbly receive the time.",
+      "verdict": "wrong",
+      "feedback_ja": "「いただく」は{自分|じぶん}がもらうときの{謙譲語|けんじょうご}です。{時間|じかん}をもらうのはお{店|みせ}のほうなので、{意味|いみ}が{反対|はんたい}です。",
+      "feedback_en": "いただく is for what you receive; here it's the restaurant asking for time."
+     }
+    ],
+    "typed": [
+     "はい、大丈夫です",
+     "大丈夫です。ゆっくりで構いません",
+     "はい、待ちます"
+    ]
+   },
+   {
+    "speaker": "{店員|てんいん}",
+    "line_ja": "お{詫|わ}びに、こちらのデザートをサービスさせていただきます。",
+    "line_en": "By way of apology, please accept this dessert on the house.",
+    "options": [
+     {
+      "ja": "え、いいんですか。かえって{気|き}を{遣|つか}わせてしまって、すみません。ありがとうございます。",
+      "en": "Oh, are you sure? Sorry to make you go to the trouble. Thank you.",
+      "verdict": "correct",
+      "register": "polite",
+      "feedback_ja": "{遠慮|えんりょ}の{気持|きも}ちとお{礼|れい}を{両方|りょうほう}{伝|つた}えています。{日本|にほん}でよくある{自然|しぜん}な{返事|へんじ}です。",
+      "feedback_en": "Both modest reluctance and thanks: a very natural Japanese reply."
+     },
+     {
+      "ja": "{当然|とうぜん}でしょう。",
+      "en": "Well, naturally.",
+      "verdict": "unnatural",
+      "register": "polite",
+      "feedback_ja": "{文法|ぶんぽう}は{正|ただ}しいですが、{親切|しんせつ}にしてくれた{相手|あいて}に{対|たい}して{偉|えら}そうに{聞|き}こえます。",
+      "feedback_en": "Grammatical, but arrogant toward someone being kind."
+     },
+     {
+      "ja": "え、いいんですか。ありがたいことか。",
+      "en": "Oh, are you sure? How grateful!",
+      "verdict": "wrong",
+      "feedback_ja": "「〜ことか」は「どんなに〜ことか」のように{使|つか}う{感嘆|かんたん}の{形|かたち}で、ここでは{文|ぶん}が{不完全|ふかんぜん}です。「ありがとうございます」が{自然|しぜん}です。",
+      "feedback_en": "ことか needs どんなに etc.; on its own it's broken. Say ありがとうございます."
+     }
+    ],
+    "typed": [
+     "いいんですか。ありがとうございます",
+     "すみません、ありがとうございます",
+     "ありがとうございます"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "n2_sc_m_library_reserve",
+  "level": "N2",
+  "register": "polite",
+  "title_ja": "{図書館|としょかん}で{本|ほん}を{予約|よやく}する",
+  "title_en": "Reserving a book at the library",
+  "location": "{図書館|としょかん}",
+  "turns": [
+   {
+    "speaker": "{司書|ししょ}",
+    "line_ja": "こんにちは。{何|なに}かお{探|さが}しですか。",
+    "line_en": "Hello. Are you looking for something?",
+    "options": [
+     {
+      "ja": "はい。{環境|かんきょう}{問題|もんだい}に{関|かん}する{本|ほん}を{探|さが}しているんですが、この{本|ほん}は{今|いま}{貸|か}し{出|だ}し{中|ちゅう}でしょうか。",
+      "en": "Yes. I'm looking for books on environmental issues. Is this one checked out at the moment?",
+      "verdict": "correct",
+      "register": "polite",
+      "feedback_ja": "「に{関|かん}する」で{分野|ぶんや}をはっきりさせ、{丁寧|ていねい}に{状況|じょうきょう}を{聞|き}いています。",
+      "feedback_en": "に関する pins down the topic, and the question is polite."
+     },
+     {
+      "ja": "この{本|ほん}、ある？ない？",
+      "en": "This book, got it? Not got it?",
+      "verdict": "unnatural",
+      "register": "casual",
+      "feedback_ja": "{意味|いみ}は{分|わ}かりますが、{初|はじ}めて{話|はな}す{司書|ししょ}さんには{失礼|しつれい}で{子|こ}どもっぽい{言|い}い{方|かた}です。",
+      "feedback_en": "Understandable but rude and childish to a librarian you've just met."
+     },
+     {
+      "ja": "はい。{環境|かんきょう}{問題|もんだい}に{反|はん}して{本|ほん}を{探|さが}しています。",
+      "en": "Yes. I'm looking for books contrary to environmental issues.",
+      "verdict": "wrong",
+      "feedback_ja": "「に{反|はん}して」は「〜と{反対|はんたい}に」という{意味|いみ}です。テーマを{言|い}うときは「に{関|かん}する」を{使|つか}います。",
+      "feedback_en": "に反して means 'contrary to'; for a topic use に関する."
+     }
+    ],
+    "typed": [
+     "環境問題に関する本を探しているんですが",
+     "この本は貸し出し中でしょうか",
+     "環境問題についての本を探しています"
+    ]
+   },
+   {
+    "speaker": "{司書|ししょ}",
+    "line_ja": "{申|もう}し{訳|わけ}ありません、その{本|ほん}は{来週|らいしゅう}の{水曜日|すいようび}まで{貸|か}し{出|だ}し{中|ちゅう}です。",
+    "line_en": "I'm sorry, that book is checked out until next Wednesday.",
+    "options": [
+     {
+      "ja": "そうですか。では、{予約|よやく}させていただくことはできますか。",
+      "en": "I see. In that case, would it be possible for me to reserve it?",
+      "verdict": "correct",
+      "register": "polite",
+      "feedback_ja": "「させていただく」で{丁寧|ていねい}に{許可|きょか}を{求|もと}めています。",
+      "feedback_en": "させていただく politely asks permission."
+     },
+     {
+      "ja": "じゃ、{予約|よやく}。",
+      "en": "Reserve, then.",
+      "verdict": "unnatural",
+      "register": "casual",
+      "feedback_ja": "{単語|たんご}だけでは{命令|めいれい}のように{聞|き}こえて{失礼|しつれい}です。",
+      "feedback_en": "A single word sounds like an order and is rude."
+     },
+     {
+      "ja": "そうですか。では、{予約|よやく}してさしあげます。",
+      "en": "I see. Then I'll do you the favor of reserving it.",
+      "verdict": "wrong",
+      "feedback_ja": "「〜てさしあげる」は{相手|あいて}のために{何|なに}かをする{言|い}い{方|かた}です。{予約|よやく}は{自分|じぶん}のためなので{意味|いみ}が{合|あ}いません。",
+      "feedback_en": "てさしあげる means doing it for them; the reservation is for you."
+     }
+    ],
+    "typed": [
+     "予約させていただくことはできますか",
+     "予約できますか",
+     "予約をお願いします"
+    ]
+   },
+   {
+    "speaker": "{司書|ししょ}",
+    "line_ja": "はい、できます。{本|ほん}が{戻|もど}りましたら、メールでお{知|し}らせしますね。",
+    "line_en": "Yes, you can. When the book comes back, we'll let you know by email.",
+    "options": [
+     {
+      "ja": "{助|たす}かります。{連絡|れんらく}をいただいたら、すぐに{取|と}りに{来|き}ます。",
+      "en": "That helps a lot. As soon as I hear from you, I'll come to pick it up.",
+      "verdict": "correct",
+      "register": "polite",
+      "feedback_ja": "お{礼|れい}の{気持|きも}ちと{次|つぎ}の{行動|こうどう}を{伝|つた}えていて、{自然|しぜん}な{会話|かいわ}の{終|お}わり{方|かた}です。",
+      "feedback_en": "Thanks plus what you'll do next: a natural close."
+     },
+     {
+      "ja": "メール{来|こ}なかったら、どうするの？",
+      "en": "What if no email comes?",
+      "verdict": "unnatural",
+      "register": "casual",
+      "feedback_ja": "{質問|しつもん}は{分|わ}かりますが、くだけすぎていて、{親切|しんせつ}な{説明|せつめい}に{対|たい}するお{礼|れい}もありません。",
+      "feedback_en": "Too casual, and no thanks for the helpful explanation."
+     },
+     {
+      "ja": "{助|たす}かります。メールをいただいたところで、{取|と}りに{来|き}ます。",
+      "en": "That helps. Even if I get the email, I'll come to pick it up.",
+      "verdict": "wrong",
+      "feedback_ja": "「たところで」は「〜しても{無駄|むだ}だ」という{意味|いみ}で、ここでは{使|つか}えません。「いただいたら」が{正|ただ}しいです。",
+      "feedback_en": "たところで means 'even if (no use)'; say いただいたら."
+     }
+    ],
+    "typed": [
+     "助かります。連絡をいただいたらすぐに取りに来ます",
+     "ありがとうございます",
+     "よろしくお願いします"
+    ]
+   }
+  ]
+ }
+]

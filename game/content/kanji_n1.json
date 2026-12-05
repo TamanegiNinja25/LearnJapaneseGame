@@ -37,8 +37,11 @@
   "level": "N1",
   "words": [
    "w_07b07383cc",
+   "w_3316f1b370",
    "w_1a208a2605",
-   "w_e2b2e2f4a1"
+   "w_e2b2e2f4a1",
+   "w_7c96cf26a3",
+   "w_a1da603a98"
   ]
  },
  {
@@ -58,7 +61,8 @@
   "level": "N1",
   "words": [
    "w_f79b69f0a2",
-   "w_8576dac4d0"
+   "w_8576dac4d0",
+   "w_21a1cc2d24"
   ]
  },
  {
@@ -79,7 +83,8 @@
   "words": [
    "w_0b6d517d27",
    "w_d65d9b83ba",
-   "w_84ceaaf6f3"
+   "w_84ceaaf6f3",
+   "w_0b20666407"
   ]
  },
  {
@@ -105,7 +110,9 @@
    "w_0273293408",
    "w_f522265c9b",
    "w_d3c7cfc21f",
-   "w_a94e466abb"
+   "w_a94e466abb",
+   "w_ec3d28ca40",
+   "w_6832ca7e6c"
   ]
  },
  {
@@ -128,7 +135,9 @@
   "freq": 257,
   "level": "N1",
   "words": [
-   "w_a2bf3eab1f"
+   "w_a2bf3eab1f",
+   "w_1ab8b098b3",
+   "w_f86cdcc25c"
   ]
  },
  {
@@ -150,7 +159,9 @@
   "freq": 278,
   "level": "N1",
   "words": [
+   "w_1770c46a6b",
    "w_8f07b7fb54",
+   "w_a9ae27fc88",
    "w_f48a6b415f"
   ]
  },
@@ -193,7 +204,9 @@
   "strokes": 7,
   "freq": 296,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_0c2d8a4103"
+  ]
  },
  {
   "kanji": "裁",
@@ -214,9 +227,11 @@
   "freq": 297,
   "level": "N1",
   "words": [
+   "w_cda98941d0",
    "w_ab6a5873d3",
    "w_c4e4a964ba",
-   "w_23c60ae69d"
+   "w_23c60ae69d",
+   "w_791ef899b0"
   ]
  },
  {
@@ -238,7 +253,8 @@
   "words": [
    "w_2e2080556c",
    "w_4bd2cfc266",
-   "w_95e3d17a9e"
+   "w_95e3d17a9e",
+   "w_7625f2d758"
   ]
  },
  {
@@ -280,6 +296,7 @@
   "level": "N1",
   "words": [
    "w_92ae0d459c",
+   "w_e00c0d48fd",
    "w_84ceaaf6f3",
    "w_82b8f60bbc"
   ]
@@ -323,6 +340,7 @@
   "level": "N1",
   "words": [
    "w_915c224d7a",
+   "w_2322105dce",
    "w_84a5713dad"
   ]
  },
@@ -347,7 +365,8 @@
    "w_0f72c8019a",
    "w_cfc513face",
    "w_223cd8a460",
-   "w_02d7768d36"
+   "w_02d7768d36",
+   "w_f65c206b43"
   ]
  },
  {
@@ -392,7 +411,9 @@
   "words": [
    "w_18948c0444",
    "w_37298c118a",
-   "w_2809a9472c"
+   "w_2809a9472c",
+   "w_e752ab2abf",
+   "w_d0dcede10b"
   ]
  },
  {
@@ -413,7 +434,8 @@
   "freq": 364,
   "level": "N1",
   "words": [
-   "w_b91952b437"
+   "w_b91952b437",
+   "w_f4e367551c"
   ]
  },
  {
@@ -452,7 +474,9 @@
   "strokes": 16,
   "freq": 400,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_90fbfea70d"
+  ]
  },
  {
   "kanji": "監",
@@ -469,7 +493,10 @@
   "strokes": 15,
   "freq": 408,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_a106db41e6",
+   "w_e6ce9a294d"
+  ]
  },
  {
   "kanji": "審",
@@ -489,6 +516,8 @@
   "freq": 412,
   "level": "N1",
   "words": [
+   "w_2b47aa50a0",
+   "w_ff9c929d7a",
    "w_2cc49a48fd"
   ]
  },
@@ -510,7 +539,9 @@
   "words": [
    "w_d1d7f38f9e",
    "w_dd239dcbc6",
-   "w_7ec9988d9c"
+   "w_7ec9988d9c",
+   "w_b581ab56d7",
+   "w_154ac866c4"
   ]
  },
  {
@@ -551,7 +582,9 @@
   "strokes": 10,
   "freq": 432,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_c43393f476"
+  ]
  },
  {
   "kanji": "姿",
@@ -608,7 +641,9 @@
   "strokes": 12,
   "freq": 450,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_397a1b529f"
+  ]
  },
  {
   "kanji": "影",
@@ -627,7 +662,8 @@
   "freq": 464,
   "level": "N1",
   "words": [
-   "w_36b5fe649e"
+   "w_36b5fe649e",
+   "w_8b24003d2d"
   ]
  },
  {
@@ -663,7 +699,10 @@
   "strokes": 15,
   "freq": 473,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_051c74b8a3",
+   "w_edd9c4d564"
+  ]
  },
  {
   "kanji": "佐",
@@ -713,6 +752,7 @@
   "freq": 481,
   "level": "N1",
   "words": [
+   "w_fe067109cd",
    "w_85c3978421"
   ]
  },
@@ -753,7 +793,8 @@
   "freq": 499,
   "level": "N1",
   "words": [
-   "w_928f3ed694"
+   "w_928f3ed694",
+   "w_e175312a9a"
   ]
  },
  {
@@ -799,8 +840,11 @@
   "words": [
    "w_f26a72701a",
    "w_d6dd2b586e",
+   "w_3602bfa973",
    "w_5dbdedb3bd",
-   "w_eff7eb7f8e"
+   "w_eff7eb7f8e",
+   "w_12d636433e",
+   "w_3e8c876d02"
   ]
  },
  {
@@ -824,6 +868,7 @@
   "level": "N1",
   "words": [
    "w_b412c4c6e9",
+   "w_8e821cbdaa",
    "w_efd32e22f0"
   ]
  },
@@ -864,7 +909,8 @@
   "freq": 528,
   "level": "N1",
   "words": [
-   "w_cf1ead8b1d"
+   "w_cf1ead8b1d",
+   "w_7baaa528b1"
   ]
  },
  {
@@ -884,7 +930,11 @@
   "strokes": 7,
   "freq": 532,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_051c74b8a3",
+   "w_55eb37810a",
+   "w_bba0e052a8"
+  ]
  },
  {
   "kanji": "崎",
@@ -921,7 +971,10 @@
   "strokes": 13,
   "freq": 534,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_a106db41e6",
+   "w_15016fa25d"
+  ]
  },
  {
   "kanji": "催",
@@ -943,6 +996,7 @@
   "words": [
    "w_e6cd4a627b",
    "w_c8efe759c2",
+   "w_7a5c97be2b",
    "w_c576db3a23"
   ]
  },
@@ -987,7 +1041,9 @@
   "strokes": 16,
   "freq": 551,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_51860be5b9"
+  ]
  },
  {
   "kanji": "離",
@@ -1011,6 +1067,7 @@
    "w_e48f615aa3",
    "w_94266ebdf5",
    "w_1f28cec5a6",
+   "w_b78ff6bb15",
    "w_e0adcc9625"
   ]
  },
@@ -1033,7 +1090,9 @@
   "level": "N1",
   "words": [
    "w_3a44bcf2ba",
-   "w_7c2c750c4a"
+   "w_7c2c750c4a",
+   "w_49c4db44b4",
+   "w_0cbe3141c4"
   ]
  },
  {
@@ -1070,7 +1129,9 @@
   "strokes": 7,
   "freq": 567,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_7c96cf26a3"
+  ]
  },
  {
   "kanji": "郎",
@@ -1103,7 +1164,9 @@
   "strokes": 13,
   "freq": 587,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_50fb0274a2"
+  ]
  },
  {
   "kanji": "従",
@@ -1127,7 +1190,8 @@
   "freq": 601,
   "level": "N1",
   "words": [
-   "w_ba68d6cd0b"
+   "w_ba68d6cd0b",
+   "w_8f4b292060"
   ]
  },
  {
@@ -1168,7 +1232,8 @@
   "freq": 608,
   "level": "N1",
   "words": [
-   "w_e5f7cc552e"
+   "w_e5f7cc552e",
+   "w_1bbc6081bd"
   ]
  },
  {
@@ -1192,7 +1257,10 @@
   "level": "N1",
   "words": [
    "w_77b5728aba",
+   "w_109f4857b2",
    "w_65f391356e",
+   "w_399a2e1198",
+   "w_6cdf775f47",
    "w_028c3d2ea0",
    "w_01d4d461b7"
   ]
@@ -1244,7 +1312,9 @@
   "freq": 624,
   "level": "N1",
   "words": [
-   "w_b211cc6a64"
+   "w_b211cc6a64",
+   "w_6222cbb19c",
+   "w_4340692166"
   ]
  },
  {
@@ -1266,6 +1336,7 @@
   "freq": 637,
   "level": "N1",
   "words": [
+   "w_55a884bffb",
    "w_50d7d854b0"
   ]
  },
@@ -1292,7 +1363,9 @@
   "level": "N1",
   "words": [
    "w_6d157a6a84",
-   "w_5c8482438c"
+   "w_2577acdc1a",
+   "w_5c8482438c",
+   "w_1ceb869003"
   ]
  },
  {
@@ -1349,6 +1422,7 @@
   "freq": 647,
   "level": "N1",
   "words": [
+   "w_5e248bc8a4",
    "w_34ca135db0"
   ]
  },
@@ -1444,6 +1518,7 @@
   "words": [
    "w_5c3c42e820",
    "w_51b39a3963",
+   "w_1c396f6c92",
    "w_4c0267a92b"
   ]
  },
@@ -1465,7 +1540,9 @@
   "freq": 666,
   "level": "N1",
   "words": [
-   "w_ee9736f48f"
+   "w_ee9736f48f",
+   "w_b19557aeff",
+   "w_e24e153999"
   ]
  },
  {
@@ -1486,7 +1563,8 @@
   "words": [
    "w_542d1f6746",
    "w_0d611b18db",
-   "w_6112eb8d63"
+   "w_6112eb8d63",
+   "w_3084ecb0b9"
   ]
  },
  {
@@ -1508,7 +1586,9 @@
   "strokes": 12,
   "freq": 669,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_0e0c2cf587"
+  ]
  },
  {
   "kanji": "益",
@@ -1551,7 +1631,9 @@
   "freq": 677,
   "level": "N1",
   "words": [
-   "w_06f51aed6b"
+   "w_06f51aed6b",
+   "w_086c18dc10",
+   "w_1514f9afd1"
   ]
  },
  {
@@ -1570,7 +1652,9 @@
   "strokes": 9,
   "freq": 695,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_dc33f8d5c3"
+  ]
  },
  {
   "kanji": "昭",
@@ -1701,7 +1785,13 @@
   "freq": 712,
   "level": "N1",
   "words": [
-   "w_898c8579fe"
+   "w_898c8579fe",
+   "w_a2629b4fb6",
+   "w_6e29d93d24",
+   "w_9f05300ecb",
+   "w_093c59878f",
+   "w_76e60ea54e",
+   "w_0edf56b5bf"
   ]
  },
  {
@@ -1828,7 +1918,9 @@
   "freq": 734,
   "level": "N1",
   "words": [
-   "w_6061c5dabf"
+   "w_6061c5dabf",
+   "w_e45cb1f885",
+   "w_db069cf934"
   ]
  },
  {
@@ -1847,7 +1939,8 @@
   "freq": 738,
   "level": "N1",
   "words": [
-   "w_a73f6dddbd"
+   "w_a73f6dddbd",
+   "w_231b33473d"
   ]
  },
  {
@@ -1867,6 +1960,8 @@
   "level": "N1",
   "words": [
    "w_deb5369ab7",
+   "w_7582a8f87e",
+   "w_de0a307fe9",
    "w_9729b8f95f"
   ]
  },
@@ -1891,7 +1986,10 @@
   "strokes": 12,
   "freq": 741,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_a13adb7381",
+   "w_2b05873d2d"
+  ]
  },
  {
   "kanji": "障",
@@ -1911,6 +2009,7 @@
   "level": "N1",
   "words": [
    "w_b082ff9565",
+   "w_1b95954e0a",
    "w_4134904122"
   ]
  },
@@ -1932,7 +2031,15 @@
   "strokes": 13,
   "freq": 743,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_ba0b569521",
+   "w_9ac5bf1fb8",
+   "w_fe974397b3",
+   "w_80f57fdaec",
+   "w_3934795664",
+   "w_200a82991a",
+   "w_124a0fa717"
+  ]
  },
  {
   "kanji": "筋",
@@ -1954,7 +2061,10 @@
   "words": [
    "w_160a092d80",
    "w_fd692923c6",
-   "w_e85c44b748"
+   "w_46eed939db",
+   "w_bc5eef1382",
+   "w_e85c44b748",
+   "w_d699960f1d"
   ]
  },
  {
@@ -1974,7 +2084,8 @@
   "freq": 751,
   "level": "N1",
   "words": [
-   "w_6980071ac1"
+   "w_6980071ac1",
+   "w_960f19f6e2"
   ]
  },
  {
@@ -1993,7 +2104,9 @@
   "strokes": 12,
   "freq": 754,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_33d0014a91"
+  ]
  },
  {
   "kanji": "避",
@@ -2014,7 +2127,9 @@
   "freq": 756,
   "level": "N1",
   "words": [
-   "w_60b48dc4bf"
+   "w_2640addfe2",
+   "w_60b48dc4bf",
+   "w_1f2c9dd641"
   ]
  },
  {
@@ -2030,7 +2145,9 @@
   "strokes": 11,
   "freq": 766,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_3087ce65bc"
+  ]
  },
  {
   "kanji": "迫",
@@ -2050,7 +2167,9 @@
   "freq": 773,
   "level": "N1",
   "words": [
-   "w_7d78d2791c"
+   "w_7d78d2791c",
+   "w_1514f9afd1",
+   "w_48485fd73a"
   ]
  },
  {
@@ -2070,7 +2189,10 @@
   "freq": 777,
   "level": "N1",
   "words": [
-   "w_4ee86afe9e"
+   "w_4ee86afe9e",
+   "w_e6574a70ea",
+   "w_4782bbcc1b",
+   "w_2b155d5b01"
   ]
  },
  {
@@ -2093,7 +2215,8 @@
   "freq": 778,
   "level": "N1",
   "words": [
-   "w_eeb6b48ebf"
+   "w_eeb6b48ebf",
+   "w_c832e68b14"
   ]
  },
  {
@@ -2154,8 +2277,10 @@
   "level": "N1",
   "words": [
    "w_bc40a0552d",
+   "w_23ff5561b3",
    "w_a189cd3ca8",
-   "w_bf3ce9e069"
+   "w_bf3ce9e069",
+   "w_b504691645"
   ]
  },
  {
@@ -2195,7 +2320,10 @@
   "strokes": 11,
   "freq": 796,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_b4bb021c55",
+   "w_0de23550b5"
+  ]
  },
  {
   "kanji": "締",
@@ -2220,7 +2348,9 @@
   "level": "N1",
   "words": [
    "w_b5793d43af",
-   "w_f15db70e1b"
+   "w_f15db70e1b",
+   "w_4b41ec3299",
+   "w_86d512acf2"
   ]
  },
  {
@@ -2242,7 +2372,11 @@
   "freq": 800,
   "level": "N1",
   "words": [
-   "w_421551f9eb"
+   "w_421551f9eb",
+   "w_caba89c671",
+   "w_cd22d3bc00",
+   "w_9f86c1e433",
+   "w_a5e0d13969"
   ]
  },
  {
@@ -2309,7 +2443,8 @@
   "words": [
    "w_65075b245b",
    "w_9446c125f9",
-   "w_8b402ff53a"
+   "w_8b402ff53a",
+   "w_0dcf36e328"
   ]
  },
  {
@@ -2333,7 +2468,8 @@
    "w_e37cecb587",
    "w_1af9d63814",
    "w_5c8482438c",
-   "w_d5693884aa"
+   "w_d5693884aa",
+   "w_0057f6ea23"
   ]
  },
  {
@@ -2375,7 +2511,10 @@
   "strokes": 13,
   "freq": 825,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_b20e1456be",
+   "w_237577f972"
+  ]
  },
  {
   "kanji": "陣",
@@ -2417,7 +2556,10 @@
   "words": [
    "w_9d73e683ab",
    "w_69a78f95cd",
-   "w_8340ed03d1"
+   "w_5e5158f96c",
+   "w_8340ed03d1",
+   "w_95ce32d33f",
+   "w_2ca163f7be"
   ]
  },
  {
@@ -2507,7 +2649,10 @@
   "freq": 837,
   "level": "N1",
   "words": [
-   "w_c4e37493bc"
+   "w_c4e37493bc",
+   "w_d054cf382e",
+   "w_362afede19",
+   "w_9ad4430168"
   ]
  },
  {
@@ -2549,7 +2694,12 @@
   "strokes": 13,
   "freq": 845,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_29ccb06c1d",
+   "w_43584abea5",
+   "w_4286eefa86",
+   "w_c4be9661b3"
+  ]
  },
  {
   "kanji": "択",
@@ -2615,7 +2765,8 @@
   "freq": 850,
   "level": "N1",
   "words": [
-   "w_463a344b96"
+   "w_463a344b96",
+   "w_0bc51725bb"
   ]
  },
  {
@@ -2644,7 +2795,9 @@
   "freq": 853,
   "level": "N1",
   "words": [
-   "w_12532e1bf7"
+   "w_12532e1bf7",
+   "w_6b5947a369",
+   "w_c0bcdba51e"
   ]
  },
  {
@@ -2688,7 +2841,8 @@
   "level": "N1",
   "words": [
    "w_c958e354ba",
-   "w_55970aec05"
+   "w_55970aec05",
+   "w_eea459e6ee"
   ]
  },
  {
@@ -2712,7 +2866,8 @@
   "words": [
    "w_95e3d17a9e",
    "w_d45e1d77f0",
-   "w_8dede052e9"
+   "w_8dede052e9",
+   "w_0e0c2cf587"
   ]
  },
  {
@@ -2814,7 +2969,8 @@
   "words": [
    "w_8a8f28c156",
    "w_241e31851c",
-   "w_117b1f0797"
+   "w_117b1f0797",
+   "w_6cd0948034"
   ]
  },
  {
@@ -2835,7 +2991,9 @@
   "freq": 872,
   "level": "N1",
   "words": [
-   "w_987e82b52c"
+   "w_987e82b52c",
+   "w_b65523ab29",
+   "w_d59ab3d046"
   ]
  },
  {
@@ -2856,7 +3014,8 @@
   "freq": 875,
   "level": "N1",
   "words": [
-   "w_646b8a62d6"
+   "w_646b8a62d6",
+   "w_a544f14727"
   ]
  },
  {
@@ -2952,7 +3111,9 @@
   "strokes": 12,
   "freq": 885,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_b8328a7409"
+  ]
  },
  {
   "kanji": "伴",
@@ -2996,7 +3157,10 @@
   "level": "N1",
   "words": [
    "w_1829687cc4",
-   "w_a10e40e295"
+   "w_a10e40e295",
+   "w_ccfb0e2b27",
+   "w_bfec786852",
+   "w_e4a4a3d8e6"
   ]
  },
  {
@@ -3020,6 +3184,7 @@
   "level": "N1",
   "words": [
    "w_df0010e17d",
+   "w_fe8555e1fd",
    "w_cafe377776"
   ]
  },
@@ -3061,7 +3226,8 @@
   "freq": 898,
   "level": "N1",
   "words": [
-   "w_fb52b8058c"
+   "w_fb52b8058c",
+   "w_37728973b8"
   ]
  },
  {
@@ -3082,6 +3248,7 @@
   "freq": 899,
   "level": "N1",
   "words": [
+   "w_a3b2beddf7",
    "w_597bd52291"
   ]
  },
@@ -3125,7 +3292,8 @@
   "level": "N1",
   "words": [
    "w_ff9d7dd287",
-   "w_da8f8ce431"
+   "w_da8f8ce431",
+   "w_fdd276d53d"
   ]
  },
  {
@@ -3159,7 +3327,10 @@
   "strokes": 20,
   "freq": 907,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_a9688014f6",
+   "w_1cfbaa8198"
+  ]
  },
  {
   "kanji": "縮",
@@ -3184,6 +3355,10 @@
   "level": "N1",
   "words": [
    "w_bcfa68f445",
+   "w_0b47bf4d47",
+   "w_a545cf93ab",
+   "w_d8e5a94b82",
+   "w_121a9765e2",
    "w_2d6597b85a"
   ]
  },
@@ -3202,7 +3377,9 @@
   "strokes": 16,
   "freq": 910,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_b0753e3c03"
+  ]
  },
  {
   "kanji": "属",
@@ -3224,7 +3401,12 @@
   "strokes": 12,
   "freq": 912,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_04759209fa",
+   "w_0e58e41976",
+   "w_c561664dcf",
+   "w_bacbd5fc1a"
+  ]
  },
  {
   "kanji": "慮",
@@ -3247,7 +3429,8 @@
   "words": [
    "w_5ded6b83de",
    "w_6685ebe7c8",
-   "w_ce39a33da1"
+   "w_ce39a33da1",
+   "w_f72115149f"
   ]
  },
  {
@@ -3336,6 +3519,7 @@
   "level": "N1",
   "words": [
    "w_86ec44b744",
+   "w_79e3fe172b",
    "w_4594b305cb",
    "w_cb83f1885c"
   ]
@@ -3355,7 +3539,8 @@
   "freq": 935,
   "level": "N1",
   "words": [
-   "w_e79d9f9c2a"
+   "w_e79d9f9c2a",
+   "w_5740915d0b"
   ]
  },
  {
@@ -3378,7 +3563,8 @@
   "freq": 937,
   "level": "N1",
   "words": [
-   "w_23872ac8f0"
+   "w_23872ac8f0",
+   "w_5cbe716318"
   ]
  },
  {
@@ -3394,7 +3580,9 @@
   "strokes": 17,
   "freq": 945,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_0b046f5252"
+  ]
  },
  {
   "kanji": "揮",
@@ -3414,7 +3602,8 @@
   "freq": 946,
   "level": "N1",
   "words": [
-   "w_d603cb59ee"
+   "w_d603cb59ee",
+   "w_43a8b48add"
   ]
  },
  {
@@ -3433,7 +3622,10 @@
   "strokes": 6,
   "freq": 949,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_4e5cf5f8b6",
+   "w_33351c835b"
+  ]
  },
  {
   "kanji": "跡",
@@ -3452,7 +3644,12 @@
   "strokes": 13,
   "freq": 953,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_14db452356",
+   "w_5e248bc8a4",
+   "w_15345ce0a7",
+   "w_3934795664"
+  ]
  },
  {
   "kanji": "貢",
@@ -3490,7 +3687,9 @@
   "strokes": 11,
   "freq": 957,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_ae35ac5e9f"
+  ]
  },
  {
   "kanji": "却",
@@ -3537,8 +3736,11 @@
   "freq": 960,
   "level": "N1",
   "words": [
+   "w_db7563c4ed",
    "w_e1129b4d99",
-   "w_fde78fbbdc"
+   "w_ee701dc172",
+   "w_fde78fbbdc",
+   "w_1f89f06e54"
   ]
  },
  {
@@ -3614,6 +3816,7 @@
   "freq": 968,
   "level": "N1",
   "words": [
+   "w_9e49ab3cdd",
    "w_45053e2912",
    "w_030d090787"
   ]
@@ -3685,6 +3888,7 @@
   "level": "N1",
   "words": [
    "w_c0577db697",
+   "w_773d10efff",
    "w_385cef9d21"
   ]
  },
@@ -3726,6 +3930,7 @@
   "level": "N1",
   "words": [
    "w_3bdb98e871",
+   "w_9e3168df73",
    "w_0b64323c8e"
   ]
  },
@@ -3814,7 +4019,8 @@
   "freq": 985,
   "level": "N1",
   "words": [
-   "w_93d878b985"
+   "w_93d878b985",
+   "w_1f939ed46b"
   ]
  },
  {
@@ -3841,7 +4047,10 @@
   "freq": 987,
   "level": "N1",
   "words": [
-   "w_25fa050488"
+   "w_bd4c17054e",
+   "w_25fa050488",
+   "w_1eaf463198",
+   "w_49337d1993"
   ]
  },
  {
@@ -3953,7 +4162,9 @@
   "level": "N1",
   "words": [
    "w_ece25310da",
-   "w_deddb353b5"
+   "w_deddb353b5",
+   "w_9caa0eb0f9",
+   "w_c30ac7647e"
   ]
  },
  {
@@ -3974,7 +4185,9 @@
   "strokes": 8,
   "freq": 997,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_6f6857c050"
+  ]
  },
  {
   "kanji": "促",
@@ -3996,7 +4209,8 @@
   "words": [
    "w_c8efe759c2",
    "w_fd707070ac",
-   "w_1f8ff0f161"
+   "w_1f8ff0f161",
+   "w_15016fa25d"
   ]
  },
  {
@@ -4020,7 +4234,8 @@
   "freq": 999,
   "level": "N1",
   "words": [
-   "w_0b16c5a2e1"
+   "w_0b16c5a2e1",
+   "w_dbeb1fd726"
   ]
  },
  {
@@ -4081,6 +4296,7 @@
   "level": "N1",
   "words": [
    "w_2f34258b97",
+   "w_c2a754e443",
    "w_ffc3077737",
    "w_c195d245cf"
   ]
@@ -4144,7 +4360,9 @@
   "freq": 1011,
   "level": "N1",
   "words": [
-   "w_9921b8a9d7"
+   "w_9921b8a9d7",
+   "w_0fb1b59386",
+   "w_12d9e2658a"
   ]
  },
  {
@@ -4209,6 +4427,7 @@
   "level": "N1",
   "words": [
    "w_9cda20c72c",
+   "w_3dbfab68ff",
    "w_e5ed2b05fe"
   ]
  },
@@ -4231,7 +4450,9 @@
   "strokes": 10,
   "freq": 1021,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_0abcc31198"
+  ]
  },
  {
   "kanji": "撮",
@@ -4251,7 +4472,8 @@
   "freq": 1023,
   "level": "N1",
   "words": [
-   "w_154280bbcf"
+   "w_154280bbcf",
+   "w_8b24003d2d"
   ]
  },
  {
@@ -4270,7 +4492,8 @@
   "freq": 1024,
   "level": "N1",
   "words": [
-   "w_63b2fb9beb"
+   "w_63b2fb9beb",
+   "w_00de656a04"
   ]
  },
  {
@@ -4290,7 +4513,9 @@
   "strokes": 9,
   "freq": 1025,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_4ed1a98fde"
+  ]
  },
  {
   "kanji": "括",
@@ -4310,7 +4535,9 @@
   "freq": 1026,
   "level": "N1",
   "words": [
-   "w_2f5db3c22e"
+   "w_2f5db3c22e",
+   "w_a1da603a98",
+   "w_4176853f5a"
   ]
  },
  {
@@ -4344,7 +4571,10 @@
   "level": "N1",
   "words": [
    "w_278770406a",
-   "w_9aa755e6e0"
+   "w_c857775212",
+   "w_875700905b",
+   "w_9aa755e6e0",
+   "w_db15e1f643"
   ]
  },
  {
@@ -4365,7 +4595,8 @@
   "level": "N1",
   "words": [
    "w_82e2367113",
-   "w_255103d277"
+   "w_255103d277",
+   "w_aa4da0e1af"
   ]
  },
  {
@@ -4403,7 +4634,12 @@
   "freq": 1033,
   "level": "N1",
   "words": [
-   "w_bcd50a6f88"
+   "w_678f06d3b7",
+   "w_bcd50a6f88",
+   "w_5832af17a5",
+   "w_812fb7a815",
+   "w_a9e6a7e521",
+   "w_7d6833bd3c"
   ]
  },
  {
@@ -4428,7 +4664,10 @@
   "freq": 1035,
   "level": "N1",
   "words": [
-   "w_124344b9b4"
+   "w_c893f3b816",
+   "w_93f93f6f61",
+   "w_124344b9b4",
+   "w_f650e2e187"
   ]
  },
  {
@@ -4448,7 +4687,10 @@
   "strokes": 9,
   "freq": 1036,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_a4642b851c",
+   "w_db069cf934"
+  ]
  },
  {
   "kanji": "稲",
@@ -4486,7 +4728,11 @@
   "strokes": 12,
   "freq": 1041,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_9c93c2530e",
+   "w_5140810b57",
+   "w_b78ff6bb15"
+  ]
  },
  {
   "kanji": "敏",
@@ -4529,7 +4775,9 @@
   "freq": 1045,
   "level": "N1",
   "words": [
-   "w_265416389f"
+   "w_11b9ea136d",
+   "w_265416389f",
+   "w_422f9efedf"
   ]
  },
  {
@@ -4547,7 +4795,9 @@
   "strokes": 11,
   "freq": 1047,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_d9cc65c10b"
+  ]
  },
  {
   "kanji": "裕",
@@ -4585,7 +4835,10 @@
   "strokes": 12,
   "freq": 1049,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_bc951160b2",
+   "w_8d351a1b14"
+  ]
  },
  {
   "kanji": "訳",
@@ -4609,6 +4862,7 @@
    "w_6926b75180",
    "w_245ff53660",
    "w_17a366bfe3",
+   "w_1de13b4fb1",
    "w_b8e7d4cfef",
    "w_feb8af1e7d",
    "w_42487d5ac0"
@@ -4629,7 +4883,10 @@
   "strokes": 6,
   "freq": 1052,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_dc0cc9543c",
+   "w_c09cd53319"
+  ]
  },
  {
   "kanji": "綱",
@@ -4669,7 +4926,10 @@
   "strokes": 8,
   "freq": 1055,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_e9df0d82ab",
+   "w_d9e4a28bf9"
+  ]
  },
  {
   "kanji": "賀",
@@ -4708,7 +4968,8 @@
   "freq": 1057,
   "level": "N1",
   "words": [
-   "w_57acefccf4"
+   "w_57acefccf4",
+   "w_e75abcbcbd"
   ]
  },
  {
@@ -4782,7 +5043,8 @@
   "freq": 1062,
   "level": "N1",
   "words": [
-   "w_6137782a56"
+   "w_6137782a56",
+   "w_f6b8c771d7"
   ]
  },
  {
@@ -4837,7 +5099,9 @@
   "strokes": 15,
   "freq": 1065,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_18a37be788"
+  ]
  },
  {
   "kanji": "奏",
@@ -4879,7 +5143,9 @@
   "level": "N1",
   "words": [
    "w_f3e5818f43",
-   "w_f045486a40"
+   "w_f045486a40",
+   "w_55f8423c69",
+   "w_d5bea824ea"
   ]
  },
  {
@@ -4903,7 +5169,10 @@
   "level": "N1",
   "words": [
    "w_96fa93af7f",
-   "w_860a2986f5"
+   "w_b524b92e32",
+   "w_860a2986f5",
+   "w_88c27e6a93",
+   "w_f6b372ca49"
   ]
  },
  {
@@ -4959,7 +5228,9 @@
   "strokes": 15,
   "freq": 1075,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_ead8c6514d"
+  ]
  },
  {
   "kanji": "郷",
@@ -5009,7 +5280,8 @@
   "freq": 1079,
   "level": "N1",
   "words": [
-   "w_6762a588ce"
+   "w_6762a588ce",
+   "w_4aff7e6175"
   ]
  },
  {
@@ -5090,7 +5362,8 @@
   "freq": 1083,
   "level": "N1",
   "words": [
-   "w_d96a43c7d4"
+   "w_d96a43c7d4",
+   "w_afbfeab047"
   ]
  },
  {
@@ -5111,7 +5384,10 @@
   "strokes": 10,
   "freq": 1085,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_794d73df78",
+   "w_2e4f234e1f"
+  ]
  },
  {
   "kanji": "範",
@@ -5248,7 +5524,10 @@
   "strokes": 11,
   "freq": 1097,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_af527ed4ef",
+   "w_f027183b59"
+  ]
  },
  {
   "kanji": "己",
@@ -5267,7 +5546,9 @@
   "strokes": 3,
   "freq": 1098,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_711a18a198"
+  ]
  },
  {
   "kanji": "妥",
@@ -5286,7 +5567,8 @@
   "level": "N1",
   "words": [
    "w_4367753bba",
-   "w_234b43d69a"
+   "w_234b43d69a",
+   "w_411a0e0431"
   ]
  },
  {
@@ -5308,7 +5590,11 @@
   "strokes": 9,
   "freq": 1103,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_608be651a7",
+   "w_5af8c1726a",
+   "w_ab1ae07188"
+  ]
  },
  {
   "kanji": "豪",
@@ -5327,7 +5613,9 @@
   "strokes": 14,
   "freq": 1104,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_794d73df78"
+  ]
  },
  {
   "kanji": "熊",
@@ -5365,6 +5653,7 @@
   "level": "N1",
   "words": [
    "w_9921b8a9d7",
+   "w_c1099eac75",
    "w_331fe04e69",
    "w_5a5cc1ff40"
   ]
@@ -5386,7 +5675,9 @@
   "freq": 1108,
   "level": "N1",
   "words": [
-   "w_ab664eb9b7"
+   "w_ab664eb9b7",
+   "w_f8f18cfba6",
+   "w_9a54842ad4"
   ]
  },
  {
@@ -5419,7 +5710,9 @@
   "strokes": 10,
   "freq": 1111,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_5759b17948"
+  ]
  },
  {
   "kanji": "暫",
@@ -5475,7 +5768,9 @@
   "strokes": 10,
   "freq": 1114,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_2b0b7a612a"
+  ]
  },
  {
   "kanji": "彦",
@@ -5573,7 +5868,10 @@
   "level": "N1",
   "words": [
    "w_ab664eb9b7",
-   "w_dee823018d"
+   "w_ed2ce7300e",
+   "w_ec88ffa8cb",
+   "w_dee823018d",
+   "w_41fef1ce7b"
   ]
  },
  {
@@ -5593,7 +5891,11 @@
   "strokes": 11,
   "freq": 1123,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_6832ca7e6c",
+   "w_6255bb9414",
+   "w_dd0bd62cf9"
+  ]
  },
  {
   "kanji": "阿",
@@ -5633,7 +5935,8 @@
   "level": "N1",
   "words": [
    "w_447becbe98",
-   "w_0d611b18db"
+   "w_0d611b18db",
+   "w_3084ecb0b9"
   ]
  },
  {
@@ -5654,7 +5957,8 @@
   "freq": 1128,
   "level": "N1",
   "words": [
-   "w_e40370e627"
+   "w_e40370e627",
+   "w_dd3fb373bb"
   ]
  },
  {
@@ -5676,6 +5980,7 @@
   "freq": 1130,
   "level": "N1",
   "words": [
+   "w_e0daa46ab5",
    "w_7acca4fad9"
   ]
  },
@@ -5696,7 +6001,9 @@
   "strokes": 17,
   "freq": 1135,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_cadbe290c0"
+  ]
  },
  {
   "kanji": "俳",
@@ -5711,7 +6018,9 @@
   "strokes": 10,
   "freq": 1137,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_7d4aa90101"
+  ]
  },
  {
   "kanji": "柄",
@@ -5733,7 +6042,8 @@
   "freq": 1140,
   "level": "N1",
   "words": [
-   "w_b760ed9d56"
+   "w_b760ed9d56",
+   "w_d80bda12ac"
   ]
  },
  {
@@ -5756,6 +6066,8 @@
   "level": "N1",
   "words": [
    "w_58fcc45b95",
+   "w_2fbe4af6ee",
+   "w_d529d43e09",
    "w_de5ac1cb5b"
   ]
  },
@@ -5832,7 +6144,9 @@
   "strokes": 10,
   "freq": 1151,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_b9a85e8464"
+  ]
  },
  {
   "kanji": "瀬",
@@ -5851,7 +6165,10 @@
   "strokes": 19,
   "freq": 1152,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_ac9c9e0dfc",
+   "w_2931dfafdb"
+  ]
  },
  {
   "kanji": "趣",
@@ -5873,7 +6190,8 @@
   "level": "N1",
   "words": [
    "w_fa36e94a74",
-   "w_08c5672c95"
+   "w_08c5672c95",
+   "w_982e4fcb18"
   ]
  },
  {
@@ -5896,7 +6214,8 @@
   "level": "N1",
   "words": [
    "w_695bc78c93",
-   "w_712b35808d"
+   "w_712b35808d",
+   "w_5095ea2dd4"
   ]
  },
  {
@@ -5921,7 +6240,9 @@
   "strokes": 11,
   "freq": 1155,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_4e4be02144"
+  ]
  },
  {
   "kanji": "貫",
@@ -6007,7 +6328,9 @@
   "freq": 1160,
   "level": "N1",
   "words": [
-   "w_b5fd039a79"
+   "w_f359f5f95a",
+   "w_b5fd039a79",
+   "w_eea459e6ee"
   ]
  },
  {
@@ -6025,7 +6348,11 @@
   "strokes": 6,
   "freq": 1162,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_f9e4eafa29",
+   "w_5e77632333",
+   "w_5396423450"
+  ]
  },
  {
   "kanji": "兼",
@@ -6045,7 +6372,11 @@
   "strokes": 10,
   "freq": 1164,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_1e5f42fbfd",
+   "w_c95d557773",
+   "w_ff14c2ec7c"
+  ]
  },
  {
   "kanji": "聖",
@@ -6109,7 +6440,10 @@
   "freq": 1167,
   "level": "N1",
   "words": [
-   "w_9b8999ed9b"
+   "w_9b8999ed9b",
+   "w_c948afb895",
+   "w_1a1d638138",
+   "w_41fef1ce7b"
   ]
  },
  {
@@ -6172,7 +6506,9 @@
   "level": "N1",
   "words": [
    "w_17132a8ddc",
-   "w_9b2e084980"
+   "w_9b2e084980",
+   "w_e096d113d9",
+   "w_f882cb967d"
   ]
  },
  {
@@ -6214,7 +6550,8 @@
   "freq": 1178,
   "level": "N1",
   "words": [
-   "w_a884cca31d"
+   "w_a884cca31d",
+   "w_bee5f330a9"
   ]
  },
  {
@@ -6232,7 +6569,9 @@
   "freq": 1182,
   "level": "N1",
   "words": [
-   "w_ee9736f48f"
+   "w_694b112849",
+   "w_ee9736f48f",
+   "w_1ce36b6601"
   ]
  },
  {
@@ -6389,6 +6728,7 @@
   "freq": 1194,
   "level": "N1",
   "words": [
+   "w_a0c9013793",
    "w_b110dc6b7c"
   ]
  },
@@ -6410,7 +6750,9 @@
   "strokes": 10,
   "freq": 1195,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_9e7e262a92"
+  ]
  },
  {
   "kanji": "詩",
@@ -6427,7 +6769,9 @@
   "strokes": 13,
   "freq": 1196,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_33150203c8"
+  ]
  },
  {
   "kanji": "繁",
@@ -6448,7 +6792,8 @@
   "freq": 1198,
   "level": "N1",
   "words": [
-   "w_e314e82d2f"
+   "w_e314e82d2f",
+   "w_093c59878f"
   ]
  },
  {
@@ -6506,7 +6851,8 @@
   "level": "N1",
   "words": [
    "w_692a559445",
-   "w_daebe39eed"
+   "w_daebe39eed",
+   "w_4e844c0fe1"
   ]
  },
  {
@@ -6552,6 +6898,7 @@
    "w_d0f9b301b8",
    "w_218f317bb1",
    "w_c88152b21f",
+   "w_b1de8da5eb",
    "w_8895d1710e"
   ]
  },
@@ -6657,7 +7004,9 @@
   "freq": 1218,
   "level": "N1",
   "words": [
-   "w_87750d9798"
+   "w_87750d9798",
+   "w_2be99042fd",
+   "w_c1df175fd2"
   ]
  },
  {
@@ -6698,7 +7047,10 @@
   "strokes": 13,
   "freq": 1222,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_f515b0441d",
+   "w_b78ff6bb15"
+  ]
  },
  {
   "kanji": "礎",
@@ -6742,6 +7094,7 @@
   "level": "N1",
   "words": [
    "w_d35aa20f28",
+   "w_22a3a001fc",
    "w_66f3033e17"
   ]
  },
@@ -6765,6 +7118,7 @@
   "freq": 1228,
   "level": "N1",
   "words": [
+   "w_2965e60110",
    "w_44b11d2e67"
   ]
  },
@@ -6835,7 +7189,10 @@
    "w_bb95bcb50b",
    "w_4b3da1d882",
    "w_6e01b0e1d5",
-   "w_b110dc6b7c"
+   "w_b110dc6b7c",
+   "w_b57304a97b",
+   "w_9a1cd5d406",
+   "w_9e71aa3e39"
   ]
  },
  {
@@ -6897,6 +7254,8 @@
   "level": "N1",
   "words": [
    "w_2687e63cc8",
+   "w_b980bcff73",
+   "w_9946ea9fed",
    "w_e0f1bf045e"
   ]
  },
@@ -6913,7 +7272,9 @@
   "strokes": 9,
   "freq": 1239,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_960f19f6e2"
+  ]
  },
  {
   "kanji": "炎",
@@ -6964,7 +7325,8 @@
   "freq": 1244,
   "level": "N1",
   "words": [
-   "w_9beab70007"
+   "w_9beab70007",
+   "w_efb05a71d6"
   ]
  },
  {
@@ -7111,7 +7473,8 @@
   "words": [
    "w_88e1c0d169",
    "w_9c7e72dd45",
-   "w_84e21c7d14"
+   "w_84e21c7d14",
+   "w_0cbe3141c4"
   ]
  },
  {
@@ -7131,7 +7494,10 @@
   "strokes": 16,
   "freq": 1258,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_661406989e",
+   "w_9a1cd5d406"
+  ]
  },
  {
   "kanji": "輝",
@@ -7151,7 +7517,8 @@
   "freq": 1259,
   "level": "N1",
   "words": [
-   "w_f86ffc4032"
+   "w_f86ffc4032",
+   "w_3535c46365"
   ]
  },
  {
@@ -7172,6 +7539,7 @@
   "freq": 1260,
   "level": "N1",
   "words": [
+   "w_832fae56a6",
    "w_522ef8382d"
   ]
  },
@@ -7230,7 +7598,8 @@
   "freq": 1264,
   "level": "N1",
   "words": [
-   "w_ce04992546"
+   "w_ce04992546",
+   "w_af353c24fc"
   ]
  },
  {
@@ -7250,7 +7619,10 @@
   "strokes": 18,
   "freq": 1265,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_b1db31578c",
+   "w_b831f2e90d"
+  ]
  },
  {
   "kanji": "砲",
@@ -7284,7 +7656,9 @@
   "strokes": 15,
   "freq": 1270,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_d9898c8b2d"
+  ]
  },
  {
   "kanji": "誇",
@@ -7305,7 +7679,8 @@
   "level": "N1",
   "words": [
    "w_87accaee35",
-   "w_078365a7fd"
+   "w_078365a7fd",
+   "w_c144ffb2d5"
   ]
  },
  {
@@ -7420,7 +7795,8 @@
   "freq": 1278,
   "level": "N1",
   "words": [
-   "w_c4edefdbc2"
+   "w_c4edefdbc2",
+   "w_a86d12b0f7"
   ]
  },
  {
@@ -7442,6 +7818,7 @@
   "level": "N1",
   "words": [
    "w_db4ca5e240",
+   "w_810fb1b533",
    "w_9658071afb"
   ]
  },
@@ -7460,7 +7837,9 @@
   "strokes": 10,
   "freq": 1281,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_cf59aba0c6"
+  ]
  },
  {
   "kanji": "賄",
@@ -7638,7 +8017,10 @@
   "strokes": 5,
   "freq": 1294,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_da5ede6183",
+   "w_418dc64b4c"
+  ]
  },
  {
   "kanji": "耐",
@@ -7673,7 +8055,9 @@
   "strokes": 14,
   "freq": 1297,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_13500e3b0b"
+  ]
  },
  {
   "kanji": "漏",
@@ -7731,7 +8115,9 @@
   "strokes": 11,
   "freq": 1301,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_fbdafc1c72"
+  ]
  },
  {
   "kanji": "芳",
@@ -7771,7 +8157,11 @@
   "strokes": 18,
   "freq": 1303,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_f6b8c771d7",
+   "w_97e5a93b96",
+   "w_d5bea824ea"
+  ]
  },
  {
   "kanji": "剣",
@@ -7893,7 +8283,8 @@
   "level": "N1",
   "words": [
    "w_695a71f27a",
-   "w_110fecebb5"
+   "w_110fecebb5",
+   "w_2ee7d30128"
   ]
  },
  {
@@ -7970,7 +8361,8 @@
   "freq": 1323,
   "level": "N1",
   "words": [
-   "w_66f3033e17"
+   "w_66f3033e17",
+   "w_a117ee379b"
   ]
  },
  {
@@ -7989,7 +8381,8 @@
   "level": "N1",
   "words": [
    "w_1a361630ed",
-   "w_8bcafb4b80"
+   "w_8bcafb4b80",
+   "w_3a9879f4c6"
   ]
  },
  {
@@ -8014,8 +8407,10 @@
   "freq": 1329,
   "level": "N1",
   "words": [
+   "w_386f6c46e3",
    "w_560bbdc89f",
-   "w_90030fe4a7"
+   "w_90030fe4a7",
+   "w_2c2f00aef4"
   ]
  },
  {
@@ -8112,6 +8507,8 @@
    "w_dfde4dc324",
    "w_4fdbcf6683",
    "w_3031e97d77",
+   "w_d40a87bb1e",
+   "w_c466146a7c",
    "w_cbb85e0381",
    "w_5b4778c71a"
   ]
@@ -8152,7 +8549,9 @@
   "strokes": 13,
   "freq": 1337,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_f9a7b7b809"
+  ]
  },
  {
   "kanji": "黙",
@@ -8175,7 +8574,8 @@
   "level": "N1",
   "words": [
    "w_d1b8fad77a",
-   "w_e316afc347"
+   "w_e316afc347",
+   "w_4071d04fc1"
   ]
  },
  {
@@ -8220,7 +8620,8 @@
   "freq": 1340,
   "level": "N1",
   "words": [
-   "w_021e817809"
+   "w_021e817809",
+   "w_cab826f7f1"
   ]
  },
  {
@@ -8260,7 +8661,8 @@
   "words": [
    "w_257bedcc10",
    "w_c423a6843e",
-   "w_1c17219c7a"
+   "w_1c17219c7a",
+   "w_237577f972"
   ]
  },
  {
@@ -8294,7 +8696,10 @@
   "strokes": 8,
   "freq": 1348,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_c11a3e9d39",
+   "w_05ce5bfcd5"
+  ]
  },
  {
   "kanji": "亀",
@@ -8332,7 +8737,9 @@
   "strokes": 18,
   "freq": 1354,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_47c38c0d15"
+  ]
  },
  {
   "kanji": "簿",
@@ -8347,7 +8754,9 @@
   "strokes": 19,
   "freq": 1358,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_d3f42cee54"
+  ]
  },
  {
   "kanji": "炉",
@@ -8385,7 +8794,9 @@
   "strokes": 8,
   "freq": 1360,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_9ce7e2fc27"
+  ]
  },
  {
   "kanji": "殊",
@@ -8403,7 +8814,9 @@
   "strokes": 10,
   "freq": 1361,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_2bd3be26a2"
+  ]
  },
  {
   "kanji": "殖",
@@ -8460,7 +8873,8 @@
   "freq": 1365,
   "level": "N1",
   "words": [
-   "w_2a3ffb3f86"
+   "w_2a3ffb3f86",
+   "w_dd0b925955"
   ]
  },
  {
@@ -8480,7 +8894,9 @@
   "strokes": 5,
   "freq": 1366,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_66832b301e"
+  ]
  },
  {
   "kanji": "奇",
@@ -8501,7 +8917,12 @@
   "strokes": 8,
   "freq": 1367,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_83e3e2eae9",
+   "w_ec88ffa8cb",
+   "w_687290c7c7",
+   "w_1b6f9e67d8"
+  ]
  },
  {
   "kanji": "慢",
@@ -8518,7 +8939,8 @@
   "level": "N1",
   "words": [
    "w_69a78f95cd",
-   "w_53d7bb0a1b"
+   "w_53d7bb0a1b",
+   "w_5e5158f96c"
   ]
  },
  {
@@ -8559,7 +8981,9 @@
   "freq": 1370,
   "level": "N1",
   "words": [
-   "w_d9ace73d37"
+   "w_d9ace73d37",
+   "w_b7261bcbc0",
+   "w_f72115149f"
   ]
  },
  {
@@ -8617,7 +9041,9 @@
   "strokes": 10,
   "freq": 1374,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_ce549aa7cf"
+  ]
  },
  {
   "kanji": "丈",
@@ -8641,6 +9067,8 @@
    "w_60a0090c9c",
    "w_9de4f005a2",
    "w_041d18d0b8",
+   "w_f7308f6e24",
+   "w_218fa03178",
    "w_28ca286c71"
   ]
  },
@@ -8688,6 +9116,7 @@
   "freq": 1378,
   "level": "N1",
   "words": [
+   "w_2243675cc9",
    "w_4eb4b6e9d2"
   ]
  },
@@ -8725,7 +9154,9 @@
   "strokes": 13,
   "freq": 1382,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_85acd12739"
+  ]
  },
  {
   "kanji": "浄",
@@ -8805,7 +9236,9 @@
   "strokes": 9,
   "freq": 1387,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_254912e32e"
+  ]
  },
  {
   "kanji": "貞",
@@ -8863,7 +9296,9 @@
   "freq": 1391,
   "level": "N1",
   "words": [
-   "w_ff8cd79797"
+   "w_a8499c2d89",
+   "w_ff8cd79797",
+   "w_074cdd1faa"
   ]
  },
  {
@@ -8883,7 +9318,9 @@
   "strokes": 13,
   "freq": 1392,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_23308f98bc"
+  ]
  },
  {
   "kanji": "陰",
@@ -8903,7 +9340,10 @@
   "strokes": 11,
   "freq": 1393,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_39c0d418f4",
+   "w_b7261bcbc0"
+  ]
  },
  {
   "kanji": "銘",
@@ -8918,7 +9358,9 @@
   "strokes": 14,
   "freq": 1394,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_3052317a9a"
+  ]
  },
  {
   "kanji": "随",
@@ -8938,7 +9380,9 @@
   "strokes": 12,
   "freq": 1396,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_778d459d20"
+  ]
  },
  {
   "kanji": "烈",
@@ -8998,7 +9442,9 @@
   "strokes": 15,
   "freq": 1400,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_4a104271cd"
+  ]
  },
  {
   "kanji": "丹",
@@ -9074,7 +9520,9 @@
   "strokes": 5,
   "freq": 1405,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_2f11cdc8d4"
+  ]
  },
  {
   "kanji": "棟",
@@ -9131,7 +9579,8 @@
   "freq": 1408,
   "level": "N1",
   "words": [
-   "w_9fd7dd39d9"
+   "w_9fd7dd39d9",
+   "w_8f47df8a68"
   ]
  },
  {
@@ -9175,7 +9624,8 @@
   "freq": 1410,
   "level": "N1",
   "words": [
-   "w_c82a595907"
+   "w_c82a595907",
+   "w_e34d89ebb9"
   ]
  },
  {
@@ -9196,6 +9646,7 @@
   "freq": 1411,
   "level": "N1",
   "words": [
+   "w_5e359bf988",
    "w_164b87e41f"
   ]
  },
@@ -9254,7 +9705,10 @@
   "level": "N1",
   "words": [
    "w_7b820b129d",
-   "w_05a50555f4"
+   "w_14b427f8b2",
+   "w_05a50555f4",
+   "w_dffe62636a",
+   "w_4b4382ef92"
   ]
  },
  {
@@ -9289,7 +9743,10 @@
   "strokes": 10,
   "freq": 1418,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_f0c1a42519",
+   "w_deeb79e015"
+  ]
  },
  {
   "kanji": "騰",
@@ -9357,7 +9814,10 @@
   "strokes": 7,
   "freq": 1422,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_22a3a001fc",
+   "w_bd4c17054e"
+  ]
  },
  {
   "kanji": "遂",
@@ -9379,6 +9839,7 @@
   "level": "N1",
   "words": [
    "w_b4da2e892b",
+   "w_f464c19594",
    "w_ea611330e6"
   ]
  },
@@ -9401,7 +9862,9 @@
   "strokes": 7,
   "freq": 1425,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_c520509c17"
+  ]
  },
  {
   "kanji": "岐",
@@ -9419,7 +9882,9 @@
   "strokes": 7,
   "freq": 1428,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_cce94cf23b"
+  ]
  },
  {
   "kanji": "陛",
@@ -9455,6 +9920,7 @@
   "freq": 1430,
   "level": "N1",
   "words": [
+   "w_ed4f2f7b57",
    "w_17e4b150d7"
   ]
  },
@@ -9495,7 +9961,9 @@
   "level": "N1",
   "words": [
    "w_48723175e7",
-   "w_e1b9faa244"
+   "w_e1b9faa244",
+   "w_38a1798c53",
+   "w_0edf56b5bf"
   ]
  },
  {
@@ -9533,7 +10001,9 @@
   "level": "N1",
   "words": [
    "w_1dec5d01b7",
-   "w_97b76d2257"
+   "w_6042f741d2",
+   "w_97b76d2257",
+   "w_d035c1db6b"
   ]
  },
  {
@@ -9555,7 +10025,9 @@
   "strokes": 8,
   "freq": 1435,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_2de1981f7f"
+  ]
  },
  {
   "kanji": "淡",
@@ -9574,7 +10046,10 @@
   "strokes": 11,
   "freq": 1436,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_df008acb63",
+   "w_98baf49f35"
+  ]
  },
  {
   "kanji": "抽",
@@ -9701,7 +10176,9 @@
   "freq": 1445,
   "level": "N1",
   "words": [
-   "w_9c7e72dd45"
+   "w_00eb612f95",
+   "w_9c7e72dd45",
+   "w_12d636433e"
   ]
  },
  {
@@ -9724,7 +10201,9 @@
   "freq": 1447,
   "level": "N1",
   "words": [
-   "w_124344b9b4"
+   "w_f5f16907cd",
+   "w_124344b9b4",
+   "w_2e81831c41"
   ]
  },
  {
@@ -9767,7 +10246,8 @@
   "level": "N1",
   "words": [
    "w_35744e312f",
-   "w_d7f3b7957b"
+   "w_d7f3b7957b",
+   "w_4e844c0fe1"
   ]
  },
  {
@@ -9826,7 +10306,8 @@
   "freq": 1454,
   "level": "N1",
   "words": [
-   "w_2021871cdd"
+   "w_2021871cdd",
+   "w_f882cb967d"
   ]
  },
  {
@@ -9845,7 +10326,9 @@
   "strokes": 15,
   "freq": 1458,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_8464fde1f3"
+  ]
  },
  {
   "kanji": "帳",
@@ -9864,7 +10347,10 @@
   "strokes": 11,
   "freq": 1459,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_ad8615a91b",
+   "w_1de2c94c69"
+  ]
  },
  {
   "kanji": "悔",
@@ -9930,7 +10416,11 @@
   "strokes": 11,
   "freq": 1463,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_a3369f9ac8",
+   "w_adbdcabac0",
+   "w_88eb508264"
+  ]
  },
  {
   "kanji": "虐",
@@ -9947,7 +10437,9 @@
   "strokes": 9,
   "freq": 1464,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_f05e1ce7bf"
+  ]
  },
  {
   "kanji": "翻",
@@ -10030,7 +10522,10 @@
   "strokes": 11,
   "freq": 1468,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_439c851eba",
+   "w_092864ae47"
+  ]
  },
  {
   "kanji": "肥",
@@ -10053,7 +10548,9 @@
   "strokes": 8,
   "freq": 1469,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_9ff40190bf"
+  ]
  },
  {
   "kanji": "徐",
@@ -10163,7 +10660,9 @@
   "strokes": 13,
   "freq": 1478,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_f84b00346f"
+  ]
  },
  {
   "kanji": "軌",
@@ -10246,6 +10745,8 @@
   "freq": 1485,
   "level": "N1",
   "words": [
+   "w_5d5526c321",
+   "w_3c7009a7d4",
    "w_cbbbd4908c"
   ]
  },
@@ -10340,7 +10841,9 @@
   "strokes": 14,
   "freq": 1492,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_395a71a2cb"
+  ]
  },
  {
   "kanji": "懐",
@@ -10461,7 +10964,8 @@
   "freq": 1501,
   "level": "N1",
   "words": [
-   "w_ac56db4832"
+   "w_ac56db4832",
+   "w_4ea78d4a8c"
   ]
  },
  {
@@ -10480,7 +10984,9 @@
   "strokes": 9,
   "freq": 1503,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_3db096708d"
+  ]
  },
  {
   "kanji": "斜",
@@ -10499,7 +11005,9 @@
   "strokes": 11,
   "freq": 1504,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_8cdf5fb97a"
+  ]
  },
  {
   "kanji": "鏡",
@@ -10521,7 +11029,8 @@
   "level": "N1",
   "words": [
    "w_427aced592",
-   "w_037a317132"
+   "w_037a317132",
+   "w_9a54842ad4"
   ]
  },
  {
@@ -10632,7 +11141,9 @@
   "strokes": 16,
   "freq": 1512,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_784d83e506"
+  ]
  },
  {
   "kanji": "勲",
@@ -10689,7 +11200,8 @@
   "freq": 1515,
   "level": "N1",
   "words": [
-   "w_530293ca22"
+   "w_530293ca22",
+   "w_612ba8c86d"
   ]
  },
  {
@@ -10777,7 +11289,10 @@
   "strokes": 16,
   "freq": 1521,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_e45cb1f885",
+   "w_960f19f6e2"
+  ]
  },
  {
   "kanji": "欄",
@@ -10819,7 +11334,9 @@
   "level": "N1",
   "words": [
    "w_a189cd3ca8",
-   "w_64973d53eb"
+   "w_64973d53eb",
+   "w_b1dc577aab",
+   "w_ee44cc204b"
   ]
  },
  {
@@ -10876,7 +11393,8 @@
   "freq": 1527,
   "level": "N1",
   "words": [
-   "w_427aced592"
+   "w_427aced592",
+   "w_e2c7ec5e34"
   ]
  },
  {
@@ -10972,7 +11490,8 @@
   "level": "N1",
   "words": [
    "w_b7d63d6ff7",
-   "w_a9bdca230c"
+   "w_a9bdca230c",
+   "w_500fb4aaeb"
   ]
  },
  {
@@ -10992,6 +11511,7 @@
   "freq": 1536,
   "level": "N1",
   "words": [
+   "w_9a54842ad4",
    "w_bd66d5f812"
   ]
  },
@@ -11014,7 +11534,8 @@
   "freq": 1537,
   "level": "N1",
   "words": [
-   "w_dee823018d"
+   "w_dee823018d",
+   "w_3c8da36f38"
   ]
  },
  {
@@ -11097,7 +11618,8 @@
   "level": "N1",
   "words": [
    "w_366f7cc9fb",
-   "w_f5cef74326"
+   "w_f5cef74326",
+   "w_058ee2db41"
   ]
  },
  {
@@ -11116,7 +11638,10 @@
   "strokes": 6,
   "freq": 1543,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_a37ea5630e",
+   "w_2c88e29462"
+  ]
  },
  {
   "kanji": "萩",
@@ -11147,7 +11672,9 @@
   "strokes": 12,
   "freq": 1545,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_4f249544f8"
+  ]
  },
  {
   "kanji": "隻",
@@ -11184,7 +11711,8 @@
   "freq": 1549,
   "level": "N1",
   "words": [
-   "w_835f3311a7"
+   "w_835f3311a7",
+   "w_4fb5e48547"
   ]
  },
  {
@@ -11222,7 +11750,9 @@
   "strokes": 13,
   "freq": 1551,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_d4513443d6"
+  ]
  },
  {
   "kanji": "嘉",
@@ -11282,7 +11812,9 @@
   "strokes": 9,
   "freq": 1555,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_6020f7e9bd"
+  ]
  },
  {
   "kanji": "鬼",
@@ -11397,7 +11929,8 @@
   "freq": 1565,
   "level": "N1",
   "words": [
-   "w_ff8762f8a3"
+   "w_ff8762f8a3",
+   "w_c29e76b121"
   ]
  },
  {
@@ -11433,7 +11966,9 @@
   "strokes": 14,
   "freq": 1567,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_fb84ffd429"
+  ]
  },
  {
   "kanji": "把",
@@ -11516,7 +12051,8 @@
   "words": [
    "w_fb02d85ad3",
    "w_30cce42bc9",
-   "w_c981661da1"
+   "w_c981661da1",
+   "w_46fed071cd"
   ]
  },
  {
@@ -11540,7 +12076,9 @@
   "strokes": 6,
   "freq": 1573,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_e49251116a"
+  ]
  },
  {
   "kanji": "剛",
@@ -11555,7 +12093,9 @@
   "strokes": 10,
   "freq": 1576,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_8206ce0e8a"
+  ]
  },
  {
   "kanji": "疾",
@@ -11607,7 +12147,11 @@
   "strokes": 9,
   "freq": 1579,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_effc2f88b9",
+   "w_7894bc4821",
+   "w_e5f2e0bcb0"
+  ]
  },
  {
   "kanji": "謡",
@@ -11710,7 +12254,8 @@
   "freq": 1584,
   "level": "N1",
   "words": [
-   "w_b34b03b67e"
+   "w_b34b03b67e",
+   "w_6e1c0e9323"
   ]
  },
  {
@@ -11862,6 +12407,8 @@
   "freq": 1595,
   "level": "N1",
   "words": [
+   "w_aecb383ab3",
+   "w_c0a1e96f26",
    "w_3d38bfba3a",
    "w_cc7cbf8ec1"
   ]
@@ -11884,7 +12431,8 @@
   "freq": 1596,
   "level": "N1",
   "words": [
-   "w_0381a9fa38"
+   "w_0381a9fa38",
+   "w_5c75ab2f42"
   ]
  },
  {
@@ -11985,7 +12533,9 @@
   "strokes": 17,
   "freq": 1603,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_1662dcfb0d"
+  ]
  },
  {
   "kanji": "伏",
@@ -12056,6 +12606,7 @@
   "freq": 1611,
   "level": "N1",
   "words": [
+   "w_e8daf6b97b",
    "w_a94cca583c"
   ]
  },
@@ -12133,7 +12684,9 @@
   "strokes": 18,
   "freq": 1617,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_94908fa3d5"
+  ]
  },
  {
   "kanji": "洞",
@@ -12174,6 +12727,7 @@
   "level": "N1",
   "words": [
    "w_86ea02f2cc",
+   "w_88d102aa74",
    "w_8ab0d8c7ba",
    "w_9d6223c672"
   ]
@@ -12234,7 +12788,9 @@
   "strokes": 8,
   "freq": 1622,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_239e872694"
+  ]
  },
  {
   "kanji": "娠",
@@ -12294,7 +12850,8 @@
   "freq": 1625,
   "level": "N1",
   "words": [
-   "w_b1a77b940f"
+   "w_b1a77b940f",
+   "w_0de23550b5"
   ]
  },
  {
@@ -12417,7 +12974,8 @@
   "freq": 1640,
   "level": "N1",
   "words": [
-   "w_f50303aa31"
+   "w_f50303aa31",
+   "w_4ad3ceba29"
   ]
  },
  {
@@ -12440,7 +12998,10 @@
   "level": "N1",
   "words": [
    "w_89125f78d6",
-   "w_aa7994d045"
+   "w_aa7994d045",
+   "w_4075a0af70",
+   "w_735c8feeb7",
+   "w_6bb203c1c7"
   ]
  },
  {
@@ -12456,7 +13017,9 @@
   "strokes": 18,
   "freq": 1642,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_038d6f671a"
+  ]
  },
  {
   "kanji": "佳",
@@ -12496,6 +13059,7 @@
   "level": "N1",
   "words": [
    "w_3633f7ebfb",
+   "w_e9214d9edf",
    "w_8f2d833934"
   ]
  },
@@ -12747,7 +13311,9 @@
   "strokes": 10,
   "freq": 1659,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_a0520a34c7"
+  ]
  },
  {
   "kanji": "傍",
@@ -12770,7 +13336,9 @@
   "strokes": 12,
   "freq": 1660,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_9fe87f76a3"
+  ]
  },
  {
   "kanji": "疫",
@@ -12836,7 +13404,9 @@
   "strokes": 13,
   "freq": 1664,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_c39b678acc"
+  ]
  },
  {
   "kanji": "晃",
@@ -12873,7 +13443,10 @@
   "strokes": 18,
   "freq": 1667,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_ac24aae307",
+   "w_3ccc0c1a31"
+  ]
  },
  {
   "kanji": "桐",
@@ -12981,7 +13554,10 @@
   "strokes": 6,
   "freq": 1674,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_819f8f31c4",
+   "w_19389aab36"
+  ]
  },
  {
   "kanji": "宴",
@@ -12999,7 +13575,9 @@
   "strokes": 10,
   "freq": 1675,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_0a16d3bd73"
+  ]
  },
  {
   "kanji": "鷹",
@@ -13126,7 +13704,9 @@
   "strokes": 11,
   "freq": 1684,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_fbdafc1c72"
+  ]
  },
  {
   "kanji": "紘",
@@ -13196,7 +13776,9 @@
   "strokes": 8,
   "freq": 1688,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_d90638b30b"
+  ]
  },
  {
   "kanji": "粗",
@@ -13216,8 +13798,10 @@
   "freq": 1689,
   "level": "N1",
   "words": [
+   "w_c7cbe5d4ff",
    "w_3ad3087a50",
-   "w_74106a84cd"
+   "w_74106a84cd",
+   "w_bc5eef1382"
   ]
  },
  {
@@ -13255,7 +13839,9 @@
   "strokes": 8,
   "freq": 1691,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_73cf550ebc"
+  ]
  },
  {
   "kanji": "庄",
@@ -13432,6 +14018,7 @@
   "level": "N1",
   "words": [
    "w_e50303ee4d",
+   "w_7cdaf22852",
    "w_82427150b7"
   ]
  },
@@ -13608,7 +14195,9 @@
   "freq": 1715,
   "level": "N1",
   "words": [
-   "w_001aae32ea"
+   "w_863baef691",
+   "w_001aae32ea",
+   "w_c96e315fb6"
   ]
  },
  {
@@ -13630,7 +14219,9 @@
   "strokes": 13,
   "freq": 1716,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_dfc22bffd7"
+  ]
  },
  {
   "kanji": "匠",
@@ -13671,7 +14262,9 @@
   "strokes": 8,
   "freq": 1720,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_9005de2cae"
+  ]
  },
  {
   "kanji": "蛇",
@@ -13692,7 +14285,9 @@
   "strokes": 11,
   "freq": 1721,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_a96a1a3137"
+  ]
  },
  {
   "kanji": "澄",
@@ -13713,7 +14308,10 @@
   "strokes": 15,
   "freq": 1722,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_2ca0d1873c",
+   "w_55030e0dec"
+  ]
  },
  {
   "kanji": "縫",
@@ -13731,7 +14329,9 @@
   "strokes": 16,
   "freq": 1723,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_cce7b05e80"
+  ]
  },
  {
   "kanji": "僧",
@@ -13846,7 +14446,9 @@
   "strokes": 7,
   "freq": 1729,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_c3c95b8b20"
+  ]
  },
  {
   "kanji": "凡",
@@ -13964,7 +14566,9 @@
   "strokes": 4,
   "freq": 1738,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_dbb583d2fc"
+  ]
  },
  {
   "kanji": "睡",
@@ -14004,6 +14608,8 @@
   "level": "N1",
   "words": [
    "w_835cec70ff",
+   "w_6fcfd1b47f",
+   "w_dd1b242481",
    "w_3e7d5e63aa"
   ]
  },
@@ -14052,7 +14658,9 @@
   "strokes": 14,
   "freq": 1744,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_615c45bf9d"
+  ]
  },
  {
   "kanji": "陵",
@@ -14091,6 +14699,7 @@
   "freq": 1747,
   "level": "N1",
   "words": [
+   "w_a87078f0d6",
    "w_2cde8bf77c"
   ]
  },
@@ -14226,6 +14835,7 @@
   "freq": 1757,
   "level": "N1",
   "words": [
+   "w_a7297da3b7",
    "w_c195d245cf"
   ]
  },
@@ -14247,7 +14857,10 @@
   "strokes": 19,
   "freq": 1758,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_4e9895fb1e",
+   "w_efb05a71d6"
+  ]
  },
  {
   "kanji": "綾",
@@ -14288,7 +14901,9 @@
   "freq": 1760,
   "level": "N1",
   "words": [
-   "w_0ea09195c1"
+   "w_0ea09195c1",
+   "w_0e037b9b6a",
+   "w_7fd1339350"
   ]
  },
  {
@@ -14349,7 +14964,9 @@
   "freq": 1764,
   "level": "N1",
   "words": [
-   "w_b1409a6869"
+   "w_b1409a6869",
+   "w_2d6b8ae8e0",
+   "w_ead8c6514d"
   ]
  },
  {
@@ -14386,7 +15003,9 @@
   "strokes": 8,
   "freq": 1766,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_1a192b54de"
+  ]
  },
  {
   "kanji": "盲",
@@ -14424,7 +15043,8 @@
   "freq": 1768,
   "level": "N1",
   "words": [
-   "w_c8ff56466d"
+   "w_c8ff56466d",
+   "w_b6f4fad4f7"
   ]
  },
  {
@@ -14443,7 +15063,9 @@
   "strokes": 10,
   "freq": 1769,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_d035c1db6b"
+  ]
  },
  {
   "kanji": "毅",
@@ -14564,7 +15186,11 @@
   "strokes": 8,
   "freq": 1777,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_2e0f7b3bd6",
+   "w_6887577a38",
+   "w_fae0b59317"
+  ]
  },
  {
   "kanji": "洪",
@@ -14580,7 +15206,9 @@
   "strokes": 9,
   "freq": 1778,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_aefdf80f20"
+  ]
  },
  {
   "kanji": "摂",
@@ -14602,7 +15230,9 @@
   "strokes": 13,
   "freq": 1779,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_a7e002459c"
+  ]
  },
  {
   "kanji": "飽",
@@ -14713,7 +15343,9 @@
   "strokes": 12,
   "freq": 1789,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_be41649ab5"
+  ]
  },
  {
   "kanji": "紳",
@@ -14750,7 +15382,9 @@
   "strokes": 8,
   "freq": 1791,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_816ac251c8"
+  ]
  },
  {
   "kanji": "碑",
@@ -14807,6 +15441,7 @@
   "freq": 1794,
   "level": "N1",
   "words": [
+   "w_440f0e5035",
    "w_43f6a058b3"
   ]
  },
@@ -14827,7 +15462,9 @@
   "strokes": 13,
   "freq": 1795,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_8c101d2b94"
+  ]
  },
  {
   "kanji": "裸",
@@ -14944,7 +15581,9 @@
   "strokes": 15,
   "freq": 1803,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_581fb5e21a"
+  ]
  },
  {
   "kanji": "膜",
@@ -14975,7 +15614,10 @@
   "strokes": 10,
   "freq": 1805,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_86a815661b",
+   "w_df302466ab"
+  ]
  },
  {
   "kanji": "腸",
@@ -15110,7 +15752,9 @@
   "strokes": 14,
   "freq": 1818,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_4439d4754c"
+  ]
  },
  {
   "kanji": "糾",
@@ -15230,7 +15874,9 @@
   "strokes": 10,
   "freq": 1827,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_4b7d725b97"
+  ]
  },
  {
   "kanji": "吾",
@@ -15287,6 +15933,7 @@
   "freq": 1830,
   "level": "N1",
   "words": [
+   "w_75c359deda",
    "w_79a96ca325"
   ]
  },
@@ -15307,7 +15954,9 @@
   "strokes": 19,
   "freq": 1831,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_5f8d4294c5"
+  ]
  },
  {
   "kanji": "峡",
@@ -15445,7 +16094,9 @@
   "strokes": 4,
   "freq": 1840,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_5be1ce3350"
+  ]
  },
  {
   "kanji": "乙",
@@ -15487,7 +16138,9 @@
   "strokes": 5,
   "freq": 1843,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_acfe3c1a89"
+  ]
  },
  {
   "kanji": "尼",
@@ -15661,7 +16314,9 @@
   "strokes": 11,
   "freq": 1858,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_1b23bc4842"
+  ]
  },
  {
   "kanji": "敢",
@@ -15772,7 +16427,8 @@
   "freq": 1865,
   "level": "N1",
   "words": [
-   "w_df49b2bccc"
+   "w_df49b2bccc",
+   "w_a4ee0662d5"
   ]
  },
  {
@@ -15954,7 +16610,10 @@
   "strokes": 9,
   "freq": 1877,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_5aa7069105",
+   "w_57349644f7"
+  ]
  },
  {
   "kanji": "肪",
@@ -15969,7 +16628,9 @@
   "strokes": 8,
   "freq": 1878,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_8e191e08ce"
+  ]
  },
  {
   "kanji": "扶",
@@ -16070,6 +16731,7 @@
   "freq": 1883,
   "level": "N1",
   "words": [
+   "w_a6378df7d2",
    "w_aba07b696d"
   ]
  },
@@ -16193,7 +16855,9 @@
   "strokes": 6,
   "freq": 1891,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_9525a4db2f"
+  ]
  },
  {
   "kanji": "殻",
@@ -16304,6 +16968,7 @@
   "freq": 1897,
   "level": "N1",
   "words": [
+   "w_e545ccd90a",
    "w_2e79e45649"
   ]
  },
@@ -16465,7 +17130,9 @@
   "strokes": 12,
   "freq": 1910,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_f0d0c80a08"
+  ]
  },
  {
   "kanji": "椎",
@@ -16581,7 +17248,10 @@
   "strokes": 11,
   "freq": 1921,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_e5629fdcbf",
+   "w_ebb39c4c5f"
+  ]
  },
  {
   "kanji": "淑",
@@ -16615,7 +17285,9 @@
   "strokes": 6,
   "freq": 1923,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_351d43ba62"
+  ]
  },
  {
   "kanji": "暁",
@@ -16874,7 +17546,9 @@
   "strokes": 9,
   "freq": 1941,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_be745101ed"
+  ]
  },
  {
   "kanji": "篤",
@@ -16930,7 +17604,9 @@
   "strokes": 11,
   "freq": 1944,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_458b27f46d"
+  ]
  },
  {
   "kanji": "叔",
@@ -17006,7 +17682,9 @@
   "strokes": 12,
   "freq": 1953,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_68d76f8fd7"
+  ]
  },
  {
   "kanji": "叙",
@@ -17045,7 +17723,9 @@
   "strokes": 12,
   "freq": 1955,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_1734d90c90"
+  ]
  },
  {
   "kanji": "吟",
@@ -17216,7 +17896,10 @@
   "strokes": 18,
   "freq": 1973,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_4c6af24596",
+   "w_09d2473014"
+  ]
  },
  {
   "kanji": "愉",
@@ -17235,7 +17918,10 @@
   "strokes": 12,
   "freq": 1974,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_80142366d9",
+   "w_11f4fe5861"
+  ]
  },
  {
   "kanji": "寅",
@@ -17456,7 +18142,9 @@
   "strokes": 10,
   "freq": 1992,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_b8202a10bf"
+  ]
  },
  {
   "kanji": "睦",
@@ -17609,7 +18297,9 @@
   "strokes": 9,
   "freq": 2003,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_42df4184e5"
+  ]
  },
  {
   "kanji": "侮",
@@ -17854,7 +18544,9 @@
   "strokes": 11,
   "freq": 2022,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_9b2c63e90c"
+  ]
  },
  {
   "kanji": "匿",
@@ -17910,7 +18602,9 @@
   "strokes": 11,
   "freq": 2031,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_951f57db2c"
+  ]
  },
  {
   "kanji": "蕉",
@@ -18289,7 +18983,9 @@
   "strokes": 7,
   "freq": 2062,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_33f6534078"
+  ]
  },
  {
   "kanji": "渓",
@@ -18473,7 +19169,9 @@
   "strokes": 17,
   "freq": 2074,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_c6f7d599bd"
+  ]
  },
  {
   "kanji": "升",
@@ -19357,7 +20055,8 @@
   "freq": 2171,
   "level": "N1",
   "words": [
-   "w_42e73069cc"
+   "w_42e73069cc",
+   "w_c96e315fb6"
   ]
  },
  {
@@ -19432,7 +20131,9 @@
   "strokes": 9,
   "freq": 2177,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_c6c1afd911"
+  ]
  },
  {
   "kanji": "欽",
@@ -19506,7 +20207,9 @@
   "strokes": 15,
   "freq": 2190,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_40e5d24a42"
+  ]
  },
  {
   "kanji": "嵯",
@@ -19560,7 +20263,10 @@
   "strokes": 18,
   "freq": 2195,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_919cabde66",
+   "w_5af36eed81"
+  ]
  },
  {
   "kanji": "栓",
@@ -19780,7 +20486,9 @@
   "strokes": 9,
   "freq": 2229,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_498978fa77"
+  ]
  },
  {
   "kanji": "逐",
@@ -20403,7 +21111,8 @@
   "freq": 2312,
   "level": "N1",
   "words": [
-   "w_e67a1683de"
+   "w_e67a1683de",
+   "w_5486926c3f"
   ]
  },
  {
@@ -20615,7 +21324,9 @@
   "strokes": 7,
   "freq": 2341,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_7a3bf54eb2"
+  ]
  },
  {
   "kanji": "旺",
@@ -20634,7 +21345,9 @@
   "strokes": 8,
   "freq": 2342,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_76e60ea54e"
+  ]
  },
  {
   "kanji": "萌",
@@ -20810,7 +21523,9 @@
   "strokes": 12,
   "freq": 2376,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_2b599a984b"
+  ]
  },
  {
   "kanji": "矩",
@@ -21724,7 +22439,9 @@
   "strokes": 9,
   "freq": null,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_f75f0e2deb"
+  ]
  },
  {
   "kanji": "崚",
@@ -22163,6 +22880,7 @@
   "freq": null,
   "level": "N1",
   "words": [
+   "w_e545ccd90a",
    "w_c8738a581a",
    "w_2e79e45649"
   ]
@@ -22515,7 +23233,9 @@
   "strokes": 17,
   "freq": null,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_a279eac9af"
+  ]
  },
  {
   "kanji": "碩",
@@ -22585,7 +23305,9 @@
   "strokes": 14,
   "freq": null,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_209ec4fdff"
+  ]
  },
  {
   "kanji": "紗",
@@ -22671,7 +23393,9 @@
   "strokes": 10,
   "freq": null,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_6fab52fa78"
+  ]
  },
  {
   "kanji": "耶",
@@ -23073,7 +23797,9 @@
   "strokes": 15,
   "freq": null,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_551590f936"
+  ]
  },
  {
   "kanji": "醇",
@@ -23114,7 +23840,10 @@
   "strokes": 8,
   "freq": null,
   "level": "N1",
-  "words": []
+  "words": [
+   "w_1b23bc4842",
+   "w_008fb7d6b6"
+  ]
  },
  {
   "kanji": "銑",

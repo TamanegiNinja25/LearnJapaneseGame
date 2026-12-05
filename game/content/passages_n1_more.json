@@ -1,0 +1,272 @@
+[
+ {
+  "id": "n1_rd_m01",
+  "level": "N1",
+  "title_ja": "「{待|ま}つ」ことの{価値|かち}",
+  "text_ja": "{現代|げんだい}の{生活|せいかつ}は、{待|ま}たなくてよい{仕組|しく}みであふれている。{注文|ちゅうもん}した{品物|しなもの}は{翌日|よくじつ}に{届|とど}き、{知|し}りたいことは{数秒|すうびょう}で{調|しら}べられる。その{便利|べんり}さの{恩恵|おんけい}は{計|はか}り{知|し}れないが、{一方|いっぽう}で、{私|わたし}たちは{待|ま}つことにすっかり{弱|よわ}くなった。{信号|しんごう}が{変|か}わるまでの{数十秒|すうじゅうびょう}さえ、スマートフォンを{見|み}ずにはいられない{人|ひと}も{多|おお}い。しかし、{待|ま}つ{時間|じかん}は{本当|ほんとう}に{無駄|むだ}なのだろうか。{手紙|てがみ}の{返事|へんじ}を{何日|なんにち}も{待|ま}つ{間|あいだ}、{人|ひと}は{相手|あいて}のことを{思|おも}い、{自分|じぶん}の{言葉|ことば}をふり{返|かえ}った。{待|ま}つことは、{考|かんが}えを{熟|じゅく}させる{時間|じかん}でもあったのだ。すぐに{答|こた}えが{出|で}ないことに{耐|た}える{力|ちから}なくして、{深|ふか}い{思考|しこう}は{生|う}まれない。{便利|べんり}さを{手放|てばな}す{必要|ひつよう}はないが、あえて{待|ま}つ{時間|じかん}を{持|も}つことも、{時|とき}には{大切|たいせつ}ではないだろうか。",
+  "text_en": "Modern life is full of systems that spare us from waiting. Goods we order arrive the next day, and anything we want to know can be looked up in seconds. The benefits of this convenience are immeasurable, but we have also become very bad at waiting. Many people can't get through even the few dozen seconds before a traffic light changes without looking at their phones. But is time spent waiting really wasted? While waiting days for a reply to a letter, people thought about the other person and reflected on their own words. Waiting was also time for ideas to mature. Without the ability to endure not getting an answer right away, deep thinking cannot arise. There's no need to give up convenience, but sometimes it may be important to deliberately make time to wait.",
+  "questions": [
+   {
+    "q_ja": "{筆者|ひっしゃ}によると、{手紙|てがみ}の{返事|へんじ}を{待|ま}つ{間|あいだ}、{人|ひと}は{何|なに}をしていたか。",
+    "q_en": "According to the writer, what did people do while waiting for a reply?",
+    "options": [
+     "{相手|あいて}のことを{思|おも}い、{自分|じぶん}の{言葉|ことば}をふり{返|かえ}った",
+     "{次|つぎ}の{手紙|てがみ}をすぐに{書|か}いた",
+     "{待|ま}つことに{耐|た}えられず、{電話|でんわ}をかけた"
+    ],
+    "answer": 0,
+    "why_ja": "「{相手|あいて}のことを{思|おも}い、{自分|じぶん}の{言葉|ことば}をふり{返|かえ}った」とあります。",
+    "why_en": "The text says they thought of the other person and reflected on their words."
+   },
+   {
+    "q_ja": "「すぐに{答|こた}えが{出|で}ないことに{耐|た}える{力|ちから}なくして、{深|ふか}い{思考|しこう}は{生|う}まれない」とはどういう{意味|いみ}か。",
+    "q_en": "What does the sentence about enduring not getting an answer mean?",
+    "options": [
+     "{答|こた}えをすぐに{出|だ}す{力|ちから}が{最|もっと}も{大切|たいせつ}だ",
+     "{答|こた}えが{出|で}ないことに{耐|た}えられなければ、{深|ふか}く{考|かんが}えることはできない",
+     "{深|ふか}く{考|かんが}えると、{答|こた}えが{出|で}なくなる"
+    ],
+    "answer": 1,
+    "why_ja": "「なくして〜ない」は「〜がなければ…ない」という{意味|いみ}です。",
+    "why_en": "なくして〜ない means 'without ~, … cannot happen'."
+   },
+   {
+    "q_ja": "{筆者|ひっしゃ}の{考|かんが}えに{最|もっと}も{近|ちか}いものはどれか。",
+    "q_en": "Which is closest to the writer's view?",
+    "options": [
+     "{便利|べんり}な{仕組|しく}みはすべてやめるべきだ",
+     "{待|ま}つ{時間|じかん}は{無駄|むだ}なので、なくすべきだ",
+     "{便利|べんり}さを{保|たも}ちつつ、{時|とき}には{待|ま}つ{時間|じかん}を{持|も}つことも{大切|たいせつ}だ"
+    ],
+    "answer": 2,
+    "why_ja": "「{便利|べんり}さを{手放|てばな}す{必要|ひつよう}はないが、あえて{待|ま}つ{時間|じかん}を{持|も}つことも…{大切|たいせつ}」とあります。",
+    "why_en": "Keep convenience but sometimes deliberately wait."
+   }
+  ]
+ },
+ {
+  "id": "n1_rd_m02",
+  "level": "N1",
+  "title_ja": "{老舗|しにせ}の{挑戦|ちょうせん}",
+  "text_ja": "{創業|そうぎょう}{二百年|にひゃくねん}を{超|こ}える{和菓子|わがし}{店|てん}が、{昨年|さくねん}、{洋菓子|ようがし}の{技術|ぎじゅつ}を{取|と}り{入|い}れた{新商品|しんしょうひん}を{発売|はつばい}した。{発表|はっぴょう}{当初|とうしょ}、{常連客|じょうれんきゃく}からは「{伝統|でんとう}を{軽|かろ}んじている」という{批判|ひはん}も{寄|よ}せられた。しかし、{店主|てんしゅ}は{動|どう}じなかった。「{伝統|でんとう}とは{形|かたち}を{守|まも}ることではなく、その{時代|じだい}の{人|ひと}に{喜|よろこ}ばれる{味|あじ}を{追|お}い{求|もと}める{姿勢|しせい}のことだ」と{言|い}うのである。{実際|じっさい}、この{店|みせ}の{看板|かんばん}{商品|しょうひん}である{羊羹|ようかん}も、{江戸|えど}{時代|じだい}には{新|あたら}しい{菓子|かし}だったという。{新商品|しんしょうひん}は{若|わか}い{世代|せだい}の{間|あいだ}で{評判|ひょうばん}となり、それをきっかけに{昔|むかし}ながらの{商品|しょうひん}を{買|か}い{求|もと}める{客|きゃく}も{増|ふ}えた。{守|まも}ることと{変|か}わることは、{必|かなら}ずしも{対立|たいりつ}するものではないのだ。",
+  "text_en": "Last year, a Japanese confectionery shop founded over two hundred years ago launched a new product that incorporates Western pastry techniques. When it was first announced, some regular customers criticized it as 'making light of tradition'. But the owner was unmoved. 'Tradition isn't about preserving a form; it's the attitude of pursuing flavours that delight the people of each era,' he says. In fact, the shop's signature yōkan was itself a new confection in the Edo period. The new product became popular among younger people, and this in turn brought in more customers looking for the traditional items. Preserving and changing are not necessarily opposed.",
+  "questions": [
+   {
+    "q_ja": "{新商品|しんしょうひん}の{発表|はっぴょう}{当初|とうしょ}、{常連客|じょうれんきゃく}の{一部|いちぶ}はどう{反応|はんのう}したか。",
+    "q_en": "How did some regulars react when the product was announced?",
+    "options": [
+     "{伝統|でんとう}を{軽|かろ}んじていると{批判|ひはん}した",
+     "すぐに{買|か}いに{来|き}た",
+     "{洋菓子|ようがし}の{店|みせ}に{変|か}わるよう{求|もと}めた"
+    ],
+    "answer": 0,
+    "why_ja": "「{伝統|でんとう}を{軽|かろ}んじている」という{批判|ひはん}があったとあります。",
+    "why_en": "They criticized it for making light of tradition."
+   },
+   {
+    "q_ja": "{店主|てんしゅ}の{考|かんが}える「{伝統|でんとう}」とは{何|なに}か。",
+    "q_en": "What does the owner think 'tradition' is?",
+    "options": [
+     "{昔|むかし}の{形|かたち}をそのまま{守|まも}ること",
+     "その{時代|じだい}の{人|ひと}に{喜|よろこ}ばれる{味|あじ}を{追|お}い{求|もと}める{姿勢|しせい}",
+     "{若|わか}い{世代|せだい}だけを{大切|たいせつ}にすること"
+    ],
+    "answer": 1,
+    "why_ja": "{店主|てんしゅ}の{言葉|ことば}に、そのまま{書|か}かれています。",
+    "why_en": "It's stated directly in the owner's words."
+   },
+   {
+    "q_ja": "{羊羹|ようかん}の{例|れい}は、{何|なに}を{示|しめ}すために{挙|あ}げられているか。",
+    "q_en": "Why is yōkan mentioned?",
+    "options": [
+     "{羊羹|ようかん}がいちばん{売|う}れていること",
+     "{羊羹|ようかん}の{作|つく}り{方|かた}が{変|か}わったこと",
+     "{今|いま}の{伝統|でんとう}も、かつては{新|あたら}しいものだったこと"
+    ],
+    "answer": 2,
+    "why_ja": "「{江戸|えど}{時代|じだい}には{新|あたら}しい{菓子|かし}だった」とあり、{伝統|でんとう}も{変化|へんか}から{生|う}まれたことを{示|しめ}しています。",
+    "why_en": "Today's tradition was once new."
+   }
+  ]
+ },
+ {
+  "id": "n1_rd_m03",
+  "level": "N1",
+  "title_ja": "{失敗|しっぱい}の{共有|きょうゆう}",
+  "text_ja": "ある{病院|びょういん}では、{医療|いりょう}{事故|じこ}にはならなかったものの、{危|あや}うく{事故|じこ}になりかけた{出来事|できごと}を、{職員|しょくいん}が{報告|ほうこく}し{合|あ}う{制度|せいど}を{設|もう}けている。{報告|ほうこく}した{人|ひと}が{責任|せきにん}を{問|と}われることはない。{導入|どうにゅう}{当初|とうしょ}は「{自分|じぶん}の{失敗|しっぱい}をさらすのは{恥|は}ずかしい」と{報告|ほうこく}をためらう{職員|しょくいん}が{多|おお}かった。しかし、{院長|いんちょう}{自|みずか}らが{若|わか}いころの{失敗|しっぱい}を{率直|そっちょく}に{語|かた}ったことを{契機|けいき}に、{報告|ほうこく}の{数|かず}は{目|め}に{見|み}えて{増|ふ}えた。{集|あつ}まった{事例|じれい}を{分析|ぶんせき}した{結果|けっか}、{薬|くすり}の{名前|なまえ}が{似|に}ていることが{原因|げんいん}の{一|ひと}つだと{判明|はんめい}し、{保管|ほかん}{方法|ほうほう}が{見直|みなお}された。{失敗|しっぱい}を{隠|かく}す{組織|そしき}は、{同|おな}じ{過|あやま}ちを{繰|く}り{返|かえ}す。{失敗|しっぱい}を{語|かた}れる{雰囲気|ふんいき}こそが、{安全|あんぜん}を{支|ささ}えるのである。",
+  "text_en": "One hospital has set up a system in which staff report incidents that didn't become medical accidents but very nearly did. Those who report are not held responsible. At first, many staff hesitated, saying it was embarrassing to expose their own mistakes. But after the director himself spoke candidly about mistakes he'd made when he was young, the number of reports rose markedly. Analysis of the collected cases revealed that similar drug names were one cause, and storage methods were revised. An organisation that hides failure repeats the same mistakes. It is an atmosphere in which failure can be talked about that underpins safety.",
+  "questions": [
+   {
+    "q_ja": "{報告|ほうこく}が{増|ふ}えたきっかけは{何|なん}か。",
+    "q_en": "What led to the increase in reports?",
+    "options": [
+     "{院長|いんちょう}が{自分|じぶん}の{失敗|しっぱい}を{率直|そっちょく}に{話|はな}したこと",
+     "{報告|ほうこく}した{人|ひと}に{賞金|しょうきん}が{出|で}たこと",
+     "{事故|じこ}が{実際|じっさい}に{起|お}きたこと"
+    ],
+    "answer": 0,
+    "why_ja": "「{院長|いんちょう}{自|みずか}らが…{語|かた}ったことを{契機|けいき}に」とあります。",
+    "why_en": "The director's candid talk was the trigger."
+   },
+   {
+    "q_ja": "{事例|じれい}を{分析|ぶんせき}した{結果|けっか}、{何|なに}が{変|か}わったか。",
+    "q_en": "What changed as a result of the analysis?",
+    "options": [
+     "{職員|しょくいん}の{数|かず}",
+     "{薬|くすり}の{保管|ほかん}{方法|ほうほう}",
+     "{病院|びょういん}の{名前|なまえ}"
+    ],
+    "answer": 1,
+    "why_ja": "「{保管|ほかん}{方法|ほうほう}が{見直|みなお}された」とあります。",
+    "why_en": "Storage methods were revised."
+   },
+   {
+    "q_ja": "この{文章|ぶんしょう}で{筆者|ひっしゃ}が{最|もっと}も{言|い}いたいことは{何|なに}か。",
+    "q_en": "What is the writer's main point?",
+    "options": [
+     "{失敗|しっぱい}した{人|ひと}は{責任|せきにん}をとるべきだ",
+     "{薬|くすり}の{名前|なまえ}は{変|か}えるべきだ",
+     "{失敗|しっぱい}を{話|はな}せる{雰囲気|ふんいき}が{安全|あんぜん}につながる"
+    ],
+    "answer": 2,
+    "why_ja": "{最後|さいご}の{文|ぶん}に{筆者|ひっしゃ}の{主張|しゅちょう}があります。",
+    "why_en": "The final sentence states the main point."
+   }
+  ]
+ },
+ {
+  "id": "n1_rd_m04",
+  "level": "N1",
+  "title_ja": "{地方|ちほう}{移住|いじゅう}の{光|ひかり}と{影|かげ}",
+  "text_ja": "{在宅|ざいたく}{勤務|きんむ}の{普及|ふきゅう}を{背景|はいけい}に、{都市|とし}から{地方|ちほう}へ{移|うつ}り{住|す}む{人|ひと}が{増|ふ}えている。{自然|しぜん}に{囲|かこ}まれた{暮|く}らしや{広|ひろ}い{住|す}まいは、{都会|とかい}では{得|え}がたい{魅力|みりょく}だ。{受|う}け{入|い}れる{自治体|じちたい}も、{住宅|じゅうたく}の{補助|ほじょ}など{手厚|てあつ}い{支援|しえん}を{用意|ようい}している。もっとも、{移住|いじゅう}がすべてうまくいくわけではない。{地域|ちいき}の{行事|ぎょうじ}や{仕来|しきた}りになじめず、{数年|すうねん}で{都会|とかい}へ{戻|もど}る{人|ひと}も{少|すく}なくない。{車|くるま}がなければ{買|か}い{物|もの}もままならない{地域|ちいき}もある。{移住|いじゅう}を{成功|せいこう}させるには、{理想|りそう}だけで{判断|はんだん}せず、{実際|じっさい}に{何度|なんど}か{足|あし}を{運|はこ}び、{住民|じゅうみん}と{言葉|ことば}を{交|か}わしてみることが{欠|か}かせない。",
+  "text_en": "Against the backdrop of the spread of remote work, more people are moving from cities to the countryside. Life surrounded by nature and spacious homes are attractions hard to find in a city. The receiving municipalities are also offering generous support such as housing subsidies. That said, not every move goes well. Quite a few people fail to adapt to local events and customs and return to the city within a few years. In some areas you can't even go shopping without a car. To make a move a success, it is essential not to decide on ideals alone, but to actually visit several times and talk with the residents.",
+  "questions": [
+   {
+    "q_ja": "{地方|ちほう}へ{移|うつ}り{住|す}む{人|ひと}が{増|ふ}えている{背景|はいけい}は{何|なに}か。",
+    "q_en": "What lies behind the increase in moves to the countryside?",
+    "options": [
+     "{在宅|ざいたく}{勤務|きんむ}が{広|ひろ}まったこと",
+     "{都会|とかい}の{家賃|やちん}が{下|さ}がったこと",
+     "{地方|ちほう}の{会社|かいしゃ}が{増|ふ}えたこと"
+    ],
+    "answer": 0,
+    "why_ja": "「{在宅|ざいたく}{勤務|きんむ}の{普及|ふきゅう}を{背景|はいけい}に」とあります。",
+    "why_en": "The spread of remote work."
+   },
+   {
+    "q_ja": "{都会|とかい}へ{戻|もど}る{人|ひと}がいる{理由|りゆう}として{挙|あ}げられているのはどれか。",
+    "q_en": "Which is given as a reason some return to the city?",
+    "options": [
+     "{住宅|じゅうたく}の{補助|ほじょ}がなかった",
+     "{地域|ちいき}の{行事|ぎょうじ}や{仕来|しきた}りになじめなかった",
+     "{自然|しぜん}が{少|すく}なかった"
+    ],
+    "answer": 1,
+    "why_ja": "「{地域|ちいき}の{行事|ぎょうじ}や{仕来|しきた}りになじめず」とあります。",
+    "why_en": "They couldn't adapt to local events and customs."
+   },
+   {
+    "q_ja": "{筆者|ひっしゃ}は{移住|いじゅう}を{成功|せいこう}させるために{何|なに}が{必要|ひつよう}だと{考|かんが}えているか。",
+    "q_en": "What does the writer think is needed for a successful move?",
+    "options": [
+     "できるだけ{早|はや}く{決|き}めること",
+     "{車|くるま}を{二台|にだい}{持|も}つこと",
+     "{実際|じっさい}に{何度|なんど}も{訪|おとず}れ、{住民|じゅうみん}と{話|はな}すこと"
+    ],
+    "answer": 2,
+    "why_ja": "{最後|さいご}の{文|ぶん}で「{欠|か}かせない」と{述|の}べています。",
+    "why_en": "The last sentence says visiting and talking is essential."
+   }
+  ]
+ },
+ {
+  "id": "n1_rd_m05",
+  "level": "N1",
+  "title_ja": "{言葉|ことば}の{揺|ゆ}れ",
+  "text_ja": "「{全然|ぜんぜん}{大丈夫|だいじょうぶ}」のように、{肯定|こうてい}の{表現|ひょうげん}に「{全然|ぜんぜん}」を{使|つか}うのは{誤|あやま}りだ、と{指摘|してき}されることがある。しかし、{明治|めいじ}{時代|じだい}の{小説|しょうせつ}には、{否定|ひてい}を{伴|ともな}わない「{全然|ぜんぜん}」の{用例|ようれい}が{少|すく}なからず{見|み}られるという。つまり、「{全然|ぜんぜん}は{否定|ひてい}と{使|つか}うもの」という{規範|きはん}のほうが、むしろ{後|あと}から{広|ひろ}まった{可能性|かのうせい}があるのだ。{言葉|ことば}は{生|い}き{物|もの}であり、{時代|じだい}とともに{意味|いみ}や{使|つか}い{方|かた}が{移|うつ}り{変|か}わるのは{避|さ}けられない。だからといって、どんな{使|つか}い{方|かた}でも{構|かま}わないというわけではない。{改|あらた}まった{場面|ばめん}では、{多|おお}くの{人|ひと}が{違和感|いわかん}を{覚|おぼ}えない{表現|ひょうげん}を{選|えら}ぶのが{無難|ぶなん}だろう。{大切|たいせつ}なのは、{言葉|ことば}の{揺|ゆ}れを{一方的|いっぽうてき}に{非難|ひなん}するのではなく、{場面|ばめん}に{応|おう}じて{使|つか}い{分|わ}ける{柔軟|じゅうなん}さである。",
+  "text_en": "People sometimes point out that using 全然 in positive expressions, as in 全然大丈夫, is a mistake. Yet novels from the Meiji era are said to contain a fair number of examples of 全然 used without a negative. In other words, the rule that 全然 goes with negatives may actually be the one that spread later. Language is a living thing, and it is inevitable that meanings and usages shift over time. That said, it doesn't mean any usage at all is acceptable. In formal settings, it's probably safest to choose expressions that few people find odd. What matters is not condemning variation in language one-sidedly, but the flexibility to use expressions appropriately for the situation.",
+  "questions": [
+   {
+    "q_ja": "{明治|めいじ}{時代|じだい}の{小説|しょうせつ}について、{本文|ほんぶん}では{何|なに}と{言|い}っているか。",
+    "q_en": "What does the text say about Meiji-era novels?",
+    "options": [
+     "{否定|ひてい}を{伴|ともな}わない「{全然|ぜんぜん}」がかなり{使|つか}われていた",
+     "「{全然|ぜんぜん}」は{一度|いちど}も{使|つか}われていなかった",
+     "「{全然|ぜんぜん}」は{必|かなら}ず{否定|ひてい}と{使|つか}われていた"
+    ],
+    "answer": 0,
+    "why_ja": "「{否定|ひてい}を{伴|ともな}わない「{全然|ぜんぜん}」の{用例|ようれい}が{少|すく}なからず{見|み}られる」とあります。",
+    "why_en": "Positive uses of 全然 appeared quite often."
+   },
+   {
+    "q_ja": "{筆者|ひっしゃ}は{改|あらた}まった{場面|ばめん}ではどうするのがよいと{考|かんが}えているか。",
+    "q_en": "What does the writer recommend in formal settings?",
+    "options": [
+     "{新|あたら}しい{使|つか}い{方|かた}を{積極的|せっきょくてき}に{使|つか}う",
+     "{多|おお}くの{人|ひと}が{違和感|いわかん}を{覚|おぼ}えない{表現|ひょうげん}を{選|えら}ぶ",
+     "{明治|めいじ}{時代|じだい}の{言葉|ことば}{遣|づか}いをまねる"
+    ],
+    "answer": 1,
+    "why_ja": "「{改|あらた}まった{場面|ばめん}では…{選|えら}ぶのが{無難|ぶなん}だろう」とあります。",
+    "why_en": "Choose expressions few people find odd."
+   },
+   {
+    "q_ja": "{筆者|ひっしゃ}の{立場|たちば}に{最|もっと}も{近|ちか}いものはどれか。",
+    "q_en": "Which best matches the writer's stance?",
+    "options": [
+     "{言葉|ことば}の{変化|へんか}はすべて{誤|あやま}りだ",
+     "どんな{使|つか}い{方|かた}をしてもよい",
+     "{変化|へんか}を{認|みと}めつつ、{場面|ばめん}によって{使|つか}い{分|わ}けるべきだ"
+    ],
+    "answer": 2,
+    "why_ja": "{最後|さいご}の{文|ぶん}で「{場面|ばめん}に{応|おう}じて{使|つか}い{分|わ}ける{柔軟|じゅうなん}さ」が{大切|たいせつ}だと{述|の}べています。",
+    "why_en": "Accept change but adapt to the situation."
+   }
+  ]
+ },
+ {
+  "id": "n1_rd_m06",
+  "level": "N1",
+  "title_ja": "{修理|しゅうり}する{文化|ぶんか}",
+  "text_ja": "{壊|こわ}れた{物|もの}は{捨|す}てて{新|あたら}しく{買|か}う。そんな{習慣|しゅうかん}が{当|あ}たり{前|まえ}になって{久|ひさ}しい。{修理|しゅうり}を{頼|たの}むと、{買|か}い{替|か}えるより{高|たか}くつくことさえある。こうした{中|なか}、{各地|かくち}で「{修理|しゅうり}カフェ」と{呼|よ}ばれる{集|あつ}まりが{開|ひら}かれるようになった。{参加者|さんかしゃ}は{壊|こわ}れた{家電|かでん}や{服|ふく}を{持|も}ち{寄|よ}り、{技術|ぎじゅつ}を{持|も}つボランティアと{一緒|いっしょ}に{直|なお}していく。{主催者|しゅさいしゃ}によれば、{目的|もくてき}は{単|たん}にごみを{減|へ}らすことにとどまらない。{物|もの}の{仕組|しく}みを{知|し}り、{自分|じぶん}の{手|て}で{直|なお}す{経験|けいけん}を{通|つう}じて、{物|もの}への{愛着|あいちゃく}を{取|と}り{戻|もど}してほしいのだという。{大量|たいりょう}{生産|せいさん}・{大量|たいりょう}{消費|しょうひ}の{時代|じだい}にあって、{一|ひと}つの{物|もの}と{長|なが}く{付|つ}き{合|あ}う{暮|く}らし{方|かた}が、{改|あらた}めて{見直|みなお}されつつある。",
+  "text_en": "Throw away what's broken and buy something new: that habit has long been taken for granted. Asking for a repair can even cost more than replacing an item. Against this backdrop, gatherings called 'repair cafés' have started to be held in various places. Participants bring broken appliances and clothes and fix them together with volunteers who have the skills. According to the organisers, the aim is not merely to reduce waste. They hope that by learning how things work and repairing them with their own hands, people will regain an attachment to their belongings. In an era of mass production and mass consumption, a way of life in which we keep one thing for a long time is being reconsidered.",
+  "questions": [
+   {
+    "q_ja": "「{修理|しゅうり}カフェ」では{何|なに}をするか。",
+    "q_en": "What happens at a repair café?",
+    "options": [
+     "{参加者|さんかしゃ}がボランティアと{一緒|いっしょ}に{壊|こわ}れた{物|もの}を{直|なお}す",
+     "{新|あたら}しい{家電|かでん}を{安|やす}く{売|う}る",
+     "{壊|こわ}れた{物|もの}を{回収|かいしゅう}して{捨|す}てる"
+    ],
+    "answer": 0,
+    "why_ja": "「{技術|ぎじゅつ}を{持|も}つボランティアと{一緒|いっしょ}に{直|なお}していく」とあります。",
+    "why_en": "Participants repair items with skilled volunteers."
+   },
+   {
+    "q_ja": "{主催者|しゅさいしゃ}が{最|もっと}も{望|のぞ}んでいることは{何|なに}か。",
+    "q_en": "What do the organisers most hope for?",
+    "options": [
+     "{修理|しゅうり}の{料金|りょうきん}を{上|あ}げること",
+     "{物|もの}への{愛着|あいちゃく}を{取|と}り{戻|もど}してもらうこと",
+     "{家電|かでん}メーカーを{批判|ひはん}すること"
+    ],
+    "answer": 1,
+    "why_ja": "「{物|もの}への{愛着|あいちゃく}を{取|と}り{戻|もど}してほしい」とあります。",
+    "why_en": "For people to regain attachment to their things."
+   },
+   {
+    "q_ja": "「{高|たか}くつく」の{意味|いみ}に{最|もっと}も{近|ちか}いのはどれか。",
+    "q_en": "Which is closest in meaning to 高くつく?",
+    "options": [
+     "{品質|ひんしつ}が{高|たか}くなる",
+     "{評価|ひょうか}が{高|たか}くなる",
+     "{結果的|けっかてき}に{費用|ひよう}が{多|おお}くかかる"
+    ],
+    "answer": 2,
+    "why_ja": "「{高|たか}くつく」は、{結局|けっきょく}お{金|かね}が{多|おお}くかかる、という{意味|いみ}です。",
+    "why_en": "高くつく = end up costing more."
+   }
+  ]
+ }
+]

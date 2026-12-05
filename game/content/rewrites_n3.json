@@ -1,0 +1,352 @@
+[
+ {
+  "id": "n3_rw_001",
+  "level": "N3",
+  "from": "{明日|あした}は{雨|あめ}が{降|ふ}るそうです。",
+  "from_register": "polite",
+  "to_register": "casual",
+  "answer": "{明日|あした}は{雨|あめ}が{降|ふ}るらしいよ。",
+  "distractors": [
+   "{明日|あした}は{雨|あめ}が{降|ふ}るそうだです。",
+   "{明日|あした}は{雨|あめ}が{降|ふ}りらしいよ。"
+  ],
+  "en": "I hear it's going to rain tomorrow.",
+  "note": "In casual speech, hearsay そうです often becomes らしい(よ) after the plain form."
+ },
+ {
+  "id": "n3_rw_002",
+  "level": "N3",
+  "from": "{少|すこ}し{休|やす}んだらどうですか。",
+  "from_register": "polite",
+  "to_register": "casual",
+  "answer": "{少|すこ}し{休|やす}んだらどう？",
+  "distractors": [
+   "{少|すこ}し{休|やす}みたらどう？",
+   "{少|すこ}し{休|やす}むたらどう？"
+  ],
+  "en": "Why don't you rest a little?",
+  "note": "Drop ですか from 〜たらどうですか and keep the た-form + ら."
+ },
+ {
+  "id": "n3_rw_003",
+  "level": "N3",
+  "from": "そんなこと、{言|い}うべきじゃないよ。",
+  "from_register": "casual",
+  "to_register": "polite",
+  "answer": "そんなことは{言|い}うべきではありません。",
+  "distractors": [
+   "そんなことは{言|い}いべきではありません。",
+   "そんなことは{言|い}うべきくないです。"
+  ],
+  "en": "You shouldn't say things like that.",
+  "note": "べきじゃない becomes べきではありません; べき always follows the dictionary form."
+ },
+ {
+  "id": "n3_rw_004",
+  "level": "N3",
+  "from": "{宿題|しゅくだい}、{手伝|てつだ}ってくれない？",
+  "from_register": "casual",
+  "to_register": "polite",
+  "answer": "{宿題|しゅくだい}を{手伝|てつだ}っていただけませんか。",
+  "distractors": [
+   "{宿題|しゅくだい}を{手伝|てつだ}ってさしあげませんか。",
+   "{宿題|しゅくだい}を{手伝|てつだ}っていただきませんか。"
+  ],
+  "en": "Could you help me with my homework?",
+  "note": "〜ていただけませんか is the polite request; さしあげる would mean you help them."
+ },
+ {
+  "id": "n3_rw_005",
+  "level": "N3",
+  "from": "{少|すこ}し{考|かんが}えさせてください。",
+  "from_register": "polite",
+  "to_register": "casual",
+  "answer": "{少|すこ}し{考|かんが}えさせて。",
+  "distractors": [
+   "{少|すこ}し{考|かんが}えられて。",
+   "{少|すこ}し{考|かんが}えさせるて。"
+  ],
+  "en": "Let me think about it a bit.",
+  "note": "Casually, just the causative て-form: 考えさせて."
+ },
+ {
+  "id": "n3_rw_006",
+  "level": "N3",
+  "from": "{部長|ぶちょう}は{何時|なんじ}に{来|き}ますか。",
+  "from_register": "polite",
+  "to_register": "honorific",
+  "answer": "{部長|ぶちょう}は{何時|なんじ}にいらっしゃいますか。",
+  "distractors": [
+   "{部長|ぶちょう}は{何時|なんじ}に{参|まい}りますか。",
+   "{部長|ぶちょう}は{何時|なんじ}にお{来|き}になりますか。"
+  ],
+  "en": "What time will the manager come?",
+  "note": "いらっしゃる is the honorific of 来る; 参る is humble, for yourself."
+ },
+ {
+  "id": "n3_rw_007",
+  "level": "N3",
+  "from": "{先生|せんせい}はこの{本|ほん}を{読|よ}みましたか。",
+  "from_register": "polite",
+  "to_register": "honorific",
+  "answer": "{先生|せんせい}はこの{本|ほん}をお{読|よ}みになりましたか。",
+  "distractors": [
+   "{先生|せんせい}はこの{本|ほん}をお{読|よ}みしましたか。",
+   "{先生|せんせい}はこの{本|ほん}をお{読|よ}みになられりましたか。"
+  ],
+  "en": "Did you read this book, Professor?",
+  "note": "お + stem + になる raises the other person; お + stem + する is humble."
+ },
+ {
+  "id": "n3_rw_008",
+  "level": "N3",
+  "from": "{社長|しゃちょう}はもう{資料|しりょう}を{見|み}ましたか。",
+  "from_register": "polite",
+  "to_register": "honorific",
+  "answer": "{社長|しゃちょう}はもう{資料|しりょう}をご{覧|らん}になりましたか。",
+  "distractors": [
+   "{社長|しゃちょう}はもう{資料|しりょう}を{拝見|はいけん}しましたか。",
+   "{社長|しゃちょう}はもう{資料|しりょう}をお{見|み}しましたか。"
+  ],
+  "en": "Has the president already looked at the documents?",
+  "note": "ご覧になる is the honorific of 見る; 拝見する is humble."
+ },
+ {
+  "id": "n3_rw_009",
+  "level": "N3",
+  "from": "{山田|やまだ}さんは{何|なん}と{言|い}いましたか。",
+  "from_register": "polite",
+  "to_register": "honorific",
+  "answer": "{山田|やまだ}さんは{何|なん}とおっしゃいましたか。",
+  "distractors": [
+   "{山田|やまだ}さんは{何|なん}と{申|もう}しましたか。",
+   "{山田|やまだ}さんは{何|なん}とおっしゃりましたか。"
+  ],
+  "en": "What did Mr. Yamada say?",
+  "note": "おっしゃる → おっしゃいました (special ます-form); 申す is humble."
+ },
+ {
+  "id": "n3_rw_010",
+  "level": "N3",
+  "from": "ここに{名前|なまえ}を{書|か}いてください。",
+  "from_register": "polite",
+  "to_register": "honorific",
+  "answer": "こちらにお{名前|なまえ}をお{書|か}きください。",
+  "distractors": [
+   "こちらにお{名前|なまえ}をお{書|か}きしてください。",
+   "こちらにお{名前|なまえ}をお{書|か}いてください。"
+  ],
+  "en": "Please write your name here.",
+  "note": "Honorific request: お + stem + ください (not お〜してください)."
+ },
+ {
+  "id": "n3_rw_011",
+  "level": "N3",
+  "from": "どうぞ、{座|すわ}ってください。",
+  "from_register": "polite",
+  "to_register": "honorific",
+  "answer": "どうぞ、お{座|すわ}りください。",
+  "distractors": [
+   "どうぞ、お{座|すわ}ってください。",
+   "どうぞ、お{座|すわ}りいたしてください。"
+  ],
+  "en": "Please have a seat.",
+  "note": "座る → お座りください."
+ },
+ {
+  "id": "n3_rw_012",
+  "level": "N3",
+  "from": "お{客様|きゃくさま}は{何|なに}を{食|た}べますか。",
+  "from_register": "polite",
+  "to_register": "honorific",
+  "answer": "お{客様|きゃくさま}は{何|なに}を{召|め}し{上|あ}がりますか。",
+  "distractors": [
+   "お{客様|きゃくさま}は{何|なに}をいただきますか。",
+   "お{客様|きゃくさま}は{何|なに}をお{食|た}べしますか。"
+  ],
+  "en": "What would the customer like to eat?",
+  "note": "召し上がる is the honorific of 食べる; いただく is humble."
+ },
+ {
+  "id": "n3_rw_013",
+  "level": "N3",
+  "from": "{先生|せんせい}は{今|いま}、{何|なに}をしていますか。",
+  "from_register": "polite",
+  "to_register": "honorific",
+  "answer": "{先生|せんせい}は{今|いま}、{何|なに}をなさっていますか。",
+  "distractors": [
+   "{先生|せんせい}は{今|いま}、{何|なに}をいたしていますか。",
+   "{先生|せんせい}は{今|いま}、{何|なに}をなさりていますか。"
+  ],
+  "en": "What is the teacher doing now?",
+  "note": "なさる is the honorific of する; its て-form is なさって. いたす is humble."
+ },
+ {
+  "id": "n3_rw_014",
+  "level": "N3",
+  "from": "{雨|あめ}が{降|ふ}っても、{試合|しあい}はあります。",
+  "from_register": "polite",
+  "to_register": "casual",
+  "answer": "{雨|あめ}が{降|ふ}っても、{試合|しあい}はあるよ。",
+  "distractors": [
+   "{雨|あめ}が{降|ふ}っても、{試合|しあい}はあるだ。",
+   "{雨|あめ}が{降|ふ}るても、{試合|しあい}はあるよ。"
+  ],
+  "en": "Even if it rains, the match is on.",
+  "note": "あります → ある; never attach だ to a verb."
+ },
+ {
+  "id": "n3_rw_015",
+  "level": "N3",
+  "from": "{彼|かれ}が{来|く}るはずがないよ。",
+  "from_register": "casual",
+  "to_register": "polite",
+  "answer": "{彼|かれ}が{来|く}るはずがありません。",
+  "distractors": [
+   "{彼|かれ}が{来|き}ますはずがありません。",
+   "{彼|かれ}が{来|く}るはずがないません。"
+  ],
+  "en": "There's no way he's coming.",
+  "note": "はずがない → はずがありません; the verb before はず stays plain."
+ },
+ {
+  "id": "n3_rw_016",
+  "level": "N3",
+  "from": "{財布|さいふ}を{忘|わす}れちゃった。",
+  "from_register": "casual",
+  "to_register": "polite",
+  "answer": "{財布|さいふ}を{忘|わす}れてしまいました。",
+  "distractors": [
+   "{財布|さいふ}を{忘|わす}れてしまったです。",
+   "{財布|さいふ}を{忘|わす}れてしまったでした。"
+  ],
+  "en": "I forgot my wallet.",
+  "note": "ちゃった is casual for てしまった; politely, てしまいました."
+ },
+ {
+  "id": "n3_rw_017",
+  "level": "N3",
+  "from": "{今日|きょう}は{寒|さむ}くてしょうがないね。",
+  "from_register": "casual",
+  "to_register": "polite",
+  "answer": "{今日|きょう}は{寒|さむ}くてしかたがないですね。",
+  "distractors": [
+   "{今日|きょう}は{寒|さむ}いでしかたがないですね。",
+   "{今日|きょう}は{寒|さむ}くてしかたがないだですね。"
+  ],
+  "en": "It's terribly cold today, isn't it?",
+  "note": "しょうがない is conversational; しかたがないです is more polite. Keep the て-form 寒くて."
+ },
+ {
+  "id": "n3_rw_018",
+  "level": "N3",
+  "from": "{駅|えき}までどうやって{行|い}けばいいですか。",
+  "from_register": "polite",
+  "to_register": "casual",
+  "answer": "{駅|えき}までどうやって{行|い}けばいい？",
+  "distractors": [
+   "{駅|えき}までどうやって{行|い}けばいいだ？",
+   "{駅|えき}までどうやって{行|い}くばいい？"
+  ],
+  "en": "How should I get to the station?",
+  "note": "Drop ですか; keep the ば-form 行けば."
+ },
+ {
+  "id": "n3_rw_019",
+  "level": "N3",
+  "from": "{田中|たなか}さんはどこに{住|す}んでいますか。",
+  "from_register": "polite",
+  "to_register": "honorific",
+  "answer": "{田中|たなか}さんはどちらにお{住|す}まいですか。",
+  "distractors": [
+   "{田中|たなか}さんはどちらにお{住|す}みしていますか。",
+   "{田中|たなか}さんはどちらに{住|す}んでおりますか。"
+  ],
+  "en": "Where do you live, Mr. Tanaka?",
+  "note": "お住まいですか is the respectful set phrase; おる is humble, so 住んでおります is for yourself."
+ },
+ {
+  "id": "n3_rw_020",
+  "level": "N3",
+  "from": "{明日|あした}、{会社|かいしゃ}にいますか。",
+  "from_register": "polite",
+  "to_register": "honorific",
+  "answer": "{明日|あした}、{会社|かいしゃ}にいらっしゃいますか。",
+  "distractors": [
+   "{明日|あした}、{会社|かいしゃ}におりますか。",
+   "{明日|あした}、{会社|かいしゃ}にいらっしゃりますか。"
+  ],
+  "en": "Will you be at the office tomorrow?",
+  "note": "いらっしゃる → いらっしゃいます (special ます-form)."
+ },
+ {
+  "id": "n3_rw_021",
+  "level": "N3",
+  "from": "この{本|ほん}、{借|か}りてもいい？",
+  "from_register": "casual",
+  "to_register": "polite",
+  "answer": "この{本|ほん}を{借|か}りてもいいですか。",
+  "distractors": [
+   "この{本|ほん}をお{借|か}りになってもいいですか。",
+   "この{本|ほん}を{借|か}りてもいいますか。"
+  ],
+  "en": "May I borrow this book?",
+  "note": "〜てもいい？ becomes 〜てもいいですか. Never use honorific お〜になる for your own action."
+ },
+ {
+  "id": "n3_rw_022",
+  "level": "N3",
+  "from": "{電話|でんわ}してくれって{言|い}われた。",
+  "from_register": "casual",
+  "to_register": "polite",
+  "answer": "{電話|でんわ}するように{言|い}われました。",
+  "distractors": [
+   "{電話|でんわ}するために{言|い}われました。",
+   "{電話|でんわ}したように{言|い}われました。"
+  ],
+  "en": "I was told to call.",
+  "note": "Report an instruction politely with dictionary form + ように言われました."
+ },
+ {
+  "id": "n3_rw_023",
+  "level": "N3",
+  "from": "{一緒|いっしょ}に{行|い}きませんか。",
+  "from_register": "polite",
+  "to_register": "casual",
+  "answer": "{一緒|いっしょ}に{行|い}かない？",
+  "distractors": [
+   "{一緒|いっしょ}に{行|い}きない？",
+   "{一緒|いっしょ}に{行|い}かなかった？"
+  ],
+  "en": "Won't you come with me?",
+  "note": "〜ませんか → plain negative 〜ない？ (行く → 行かない)."
+ },
+ {
+  "id": "n3_rw_024",
+  "level": "N3",
+  "from": "{先生|せんせい}、この{言葉|ことば}を{知|し}っていますか。",
+  "from_register": "polite",
+  "to_register": "honorific",
+  "answer": "{先生|せんせい}、この{言葉|ことば}をご{存|ぞん}じですか。",
+  "distractors": [
+   "{先生|せんせい}、この{言葉|ことば}を{存|ぞん}じておりますか。",
+   "{先生|せんせい}、この{言葉|ことば}をお{知|し}りしていますか。"
+  ],
+  "en": "Professor, do you know this word?",
+  "note": "ご存じですか is the honorific of 知っていますか; 存じております is humble."
+ },
+ {
+  "id": "n3_rw_025",
+  "level": "N3",
+  "from": "{会議|かいぎ}の{資料|しりょう}、もう{送|おく}った？",
+  "from_register": "casual",
+  "to_register": "polite",
+  "answer": "{会議|かいぎ}の{資料|しりょう}はもう{送|おく}りましたか。",
+  "distractors": [
+   "{会議|かいぎ}の{資料|しりょう}はもう{送|おく}ったですか。",
+   "{会議|かいぎ}の{資料|しりょう}はもう{送|おく}りでしたか。"
+  ],
+  "en": "Have you sent the meeting materials yet?",
+  "note": "Past question politely: 〜ましたか, not plain past + ですか."
+ }
+]

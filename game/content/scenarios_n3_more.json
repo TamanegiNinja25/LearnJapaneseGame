@@ -1,0 +1,190 @@
+[
+ {
+  "id": "n3_sc_m_soutai", "level": "N3", "register": "business",
+  "title_ja": "{上司|じょうし}に{早退|そうたい}をお{願|ねが}いする", "title_en": "Asking your boss to leave early",
+  "location": "{会社|かいしゃ}",
+  "turns": [
+   {"speaker": "{課長|かちょう}", "line_ja": "どうしたの？{顔色|かおいろ}が{悪|わる}いね。", "line_en": "What's wrong? You look pale.",
+    "options": [
+     {"ja": "すみません、{朝|あさ}から{熱|ねつ}があって、{頭|あたま}が{痛|いた}くてしかたがないんです。", "en": "I'm sorry — I've had a fever since this morning and my head hurts terribly.", "verdict": "correct", "register": "polite",
+      "feedback_ja": "「〜てしかたがない」で{症状|しょうじょう}がとてもつらいことが{伝|つた}わり、「んです」で{事情|じじょう}を{説明|せつめい}しています。", "feedback_en": "てしかたがない conveys how bad it is, and んです explains the situation."},
+     {"ja": "{熱|ねつ}。{頭|あたま}も{痛|いた}い。", "en": "Fever. Headache too.", "verdict": "unnatural", "register": "casual",
+      "feedback_ja": "{意味|いみ}は{分|わ}かりますが、{上司|じょうし}に{言|い}うには{短|みじか}すぎて{失礼|しつれい}です。", "feedback_en": "Understandable, but far too curt for your boss."},
+     {"ja": "すみません、{朝|あさ}から{熱|ねつ}があって、{頭|あたま}が{痛|いた}いしかたがないんです。", "en": "I'm sorry, since this morning I have a fever and head hurts no-choice.", "verdict": "wrong", "register": "polite",
+      "feedback_ja": "「しかたがない」の{前|まえ}はて{形|けい}です。「{痛|いた}くてしかたがない」と{言|い}います。", "feedback_en": "しかたがない needs the て-form: 痛くてしかたがない."}
+    ],
+    "typed": ["朝から熱があって、頭が痛くてしかたがないんです", "熱があって頭が痛いんです", "朝から熱があるんです", "あさからねつがあって、あたまがいたくてしかたがないんです"]},
+   {"speaker": "{課長|かちょう}", "line_ja": "それは{大変|たいへん}だ。{無理|むり}しないほうがいいよ。", "line_en": "That's rough. You shouldn't push yourself.",
+    "options": [
+     {"ja": "ありがとうございます。{申|もう}し{訳|わけ}ないのですが、{今日|きょう}は{早退|そうたい}させていただけませんか。", "en": "Thank you. I'm very sorry, but could you let me leave early today?", "verdict": "correct", "register": "business",
+      "feedback_ja": "「〜させていただけませんか」は、{上司|じょうし}に{許可|きょか}をもらうときの{丁寧|ていねい}な{言|い}い{方|かた}です。", "feedback_en": "させていただけませんか is the polite way to ask your boss for permission."},
+     {"ja": "じゃあ、{帰|かえ}ります。", "en": "Well then, I'm going home.", "verdict": "unnatural", "register": "polite",
+      "feedback_ja": "{文法|ぶんぽう}は{正|ただ}しいですが、{許可|きょか}を{求|もと}めずに{決|き}めてしまっていて、{職場|しょくば}では{失礼|しつれい}に{聞|き}こえます。", "feedback_en": "Grammatical, but you announce it instead of asking permission — rude at work."},
+     {"ja": "ありがとうございます。{申|もう}し{訳|わけ}ないのですが、{今日|きょう}は{早退|そうたい}されていただけませんか。", "en": "Thank you. I'm sorry, but could you be left-early by me today?", "verdict": "wrong", "register": "business",
+      "feedback_ja": "「{早退|そうたい}される」は{受身|うけみ}です。{自分|じぶん}がする{許可|きょか}は{使役|しえき}の「{早退|そうたい}させて」です。", "feedback_en": "される is passive; asking permission uses the causative させて."}
+    ],
+    "typed": ["今日は早退させていただけませんか", "早退させていただけませんか", "早退させてください", "きょうはそうたいさせていただけませんか"]},
+   {"speaker": "{課長|かちょう}", "line_ja": "もちろん。{明日|あした}の{会議|かいぎ}の{資料|しりょう}はどうする？", "line_en": "Of course. What about the materials for tomorrow's meeting?",
+    "options": [
+     {"ja": "ほとんどできていますので、{残|のこ}りは{田中|たなか}さんにお{願|ねが}いするように{伝|つた}えておきます。", "en": "They're almost done, so I'll pass on a request for Tanaka to handle the rest.", "verdict": "correct", "register": "business",
+      "feedback_ja": "{仕事|しごと}の{状況|じょうきょう}と、{誰|だれ}に{何|なに}を{頼|たの}むかをはっきり{伝|つた}えています。", "feedback_en": "You explain the status and who will take over — reassuring for your boss."},
+     {"ja": "さあ、どうしましょうね。", "en": "Hmm, what shall we do, I wonder.", "verdict": "unnatural", "register": "polite",
+      "feedback_ja": "{自分|じぶん}の{仕事|しごと}なのに、{他人事|ひとごと}のように{聞|き}こえます。{何|なに}か{案|あん}を{出|だ}しましょう。", "feedback_en": "Sounds as if it's not your problem. Offer a plan."},
+     {"ja": "ほとんどできていますので、{残|のこ}りは{田中|たなか}さんにお{願|ねが}いするそうです。", "en": "They're almost done, so I hear the rest will be asked of Tanaka.", "verdict": "wrong", "register": "business",
+      "feedback_ja": "「〜そうです」は{聞|き}いた{話|はなし}を{伝|つた}える{言|い}い{方|かた}です。{自分|じぶん}がすることには{使|つか}えません。", "feedback_en": "そうです reports hearsay; it can't describe your own plan."}
+    ],
+    "typed": ["残りは田中さんにお願いするように伝えておきます", "残りは田中さんにお願いしておきます", "田中さんにお願いします", "のこりはたなかさんにおねがいしておきます"]},
+   {"speaker": "{課長|かちょう}", "line_ja": "{分|わ}かった。お{大事|だいじ}に。", "line_en": "Got it. Take care of yourself.",
+    "options": [
+     {"ja": "ありがとうございます。ご{迷惑|めいわく}をおかけしてすみません。お{先|さき}に{失礼|しつれい}します。", "en": "Thank you. Sorry for the trouble. I'll be leaving before you.", "verdict": "correct", "register": "business",
+      "feedback_ja": "お{礼|れい}とお{詫|わ}び、そして{先|さき}に{帰|かえ}るときのあいさつ「お{先|さき}に{失礼|しつれい}します」まで{言|い}えています。", "feedback_en": "Thanks, an apology, and the standard お先に失礼します when leaving first."},
+     {"ja": "じゃ、お{疲|つか}れ。", "en": "Later, good work.", "verdict": "unnatural", "register": "casual",
+      "feedback_ja": "「お{疲|つか}れ」は{同僚|どうりょう}や{目下|めした}の{人|ひと}に{使|つか}うくだけた{言|い}い{方|かた}です。{上司|じょうし}には{合|あ}いません。", "feedback_en": "お疲れ alone is casual, for peers or juniors — not your boss."},
+     {"ja": "ありがとうございます。ご{迷惑|めいわく}をかかってすみません。お{先|さき}に{失礼|しつれい}します。", "en": "Thank you. Sorry for trouble hanging. I'll be leaving before you.", "verdict": "wrong", "register": "business",
+      "feedback_ja": "「{迷惑|めいわく}をかける」の「かける」は{他動詞|たどうし}です。「かかって」とは{言|い}いません。", "feedback_en": "It's 迷惑をかける (transitive), not かかる."}
+    ],
+    "typed": ["ご迷惑をおかけしてすみません。お先に失礼します", "お先に失礼します", "ありがとうございます。お先に失礼します", "おさきにしつれいします"]}
+  ]
+ },
+ {
+  "id": "n3_sc_m_toshokan", "level": "N3", "register": "polite",
+  "title_ja": "{図書館|としょかん}で{本|ほん}を{予約|よやく}する", "title_en": "Reserving a book at the library",
+  "location": "{図書館|としょかん}",
+  "turns": [
+   {"speaker": "{図書館員|としょかんいん}", "line_ja": "こんにちは。{何|なに}かお{探|さが}しですか。", "line_en": "Hello. Are you looking for something?",
+    "options": [
+     {"ja": "はい、{友達|ともだち}によると、この{作家|さっか}の{新|あたら}しい{本|ほん}がとても{面白|おもしろ}いそうで、{読|よ}んでみたいんです。", "en": "Yes — according to a friend, this author's new book is really interesting, and I'd like to read it.", "verdict": "correct", "register": "polite",
+      "feedback_ja": "「〜によると〜そうで」で、{聞|き}いた{情報|じょうほう}を{自然|しぜん}に{伝|つた}えています。", "feedback_en": "によると〜そうで naturally passes on what you heard."},
+     {"ja": "{本|ほん}。{新|あたら}しいやつ。", "en": "Book. The new one.", "verdict": "unnatural", "register": "casual",
+      "feedback_ja": "{短|みじか}すぎて、{何|なん}の{本|ほん}か{分|わ}かりませんし、{丁寧|ていねい}さも{足|た}りません。", "feedback_en": "Too short — it's unclear which book, and it isn't polite."},
+     {"ja": "はい、{友達|ともだち}によると、この{作家|さっか}の{新|あたら}しい{本|ほん}がとても{面白|おもしろ}そうだそうで、{読|よ}みたいんです。", "en": "Yes, according to my friend, this author's new book looks-interesting-they-say, and I want to read it.", "verdict": "wrong", "register": "polite",
+      "feedback_ja": "{伝聞|でんぶん}の「そうだ」は{普通形|ふつうけい}につきます。「{面白|おもしろ}いそうで」と{言|い}います。", "feedback_en": "Hearsay そうだ follows the plain form: 面白いそうで."}
+    ],
+    "typed": ["友達によると、この作家の新しい本がとても面白いそうで、読んでみたいんです", "この作家の新しい本を読んでみたいんです", "この作家の新しい本はありますか", "このさっかのあたらしいほんをよんでみたいんです"]},
+   {"speaker": "{図書館員|としょかんいん}", "line_ja": "その{本|ほん}は{今|いま}、{全部|ぜんぶ}{貸|か}し{出|だ}し{中|ちゅう}なんです。", "line_en": "All copies of that book are currently checked out.",
+    "options": [
+     {"ja": "そうですか。では、{予約|よやく}させてもらえますか。", "en": "I see. Then could I reserve it?", "verdict": "correct", "register": "polite",
+      "feedback_ja": "「〜させてもらえますか」で、{自分|じぶん}がしたいことの{許可|きょか}を{丁寧|ていねい}に{求|もと}めています。", "feedback_en": "させてもらえますか politely asks to be allowed to reserve."},
+     {"ja": "えー、じゃあいいや。", "en": "Ugh, never mind then.", "verdict": "unnatural", "register": "casual",
+      "feedback_ja": "{友達|ともだち}{同士|どうし}のくだけた{言|い}い{方|かた}で、{係|かかり}の{人|ひと}に{言|い}うと{失礼|しつれい}に{聞|き}こえます。", "feedback_en": "Casual and dismissive — rude toward staff."},
+     {"ja": "そうですか。では、{予約|よやく}されてもらえますか。", "en": "I see. Then could you be-reserved for me?", "verdict": "wrong", "register": "polite",
+      "feedback_ja": "「{予約|よやく}される」は{受身|うけみ}です。{許可|きょか}を{求|もと}めるときは「{予約|よやく}させて」です。", "feedback_en": "される is passive; for permission use させて."}
+    ],
+    "typed": ["では、予約させてもらえますか", "予約させてもらえますか", "予約できますか", "よやくさせてもらえますか"]},
+   {"speaker": "{図書館員|としょかんいん}", "line_ja": "はい。{今|いま}、{五人|ごにん}{待|ま}っているので、{一か月|いっかげつ}ぐらいかかるかもしれません。", "line_en": "Sure. Five people are waiting, so it might take about a month.",
+    "options": [
+     {"ja": "{大丈夫|だいじょうぶ}です。{時間|じかん}がかかってもいいので、お{願|ねが}いします。", "en": "That's fine. I don't mind if it takes time, so please go ahead.", "verdict": "correct", "register": "polite",
+      "feedback_ja": "{待|ま}つことを{受|う}け{入|い}れて、はっきりお{願|ねが}いしています。", "feedback_en": "You accept the wait and clearly ask them to proceed."},
+     {"ja": "{一か月|いっかげつ}？{遅|おそ}すぎますよ。", "en": "A month? That's way too slow.", "verdict": "unnatural", "register": "polite",
+      "feedback_ja": "{丁寧|ていねい}な{形|かたち}ですが、{係|かかり}の{人|ひと}を{責|せ}めているように{聞|き}こえます。", "feedback_en": "Polite in form, but sounds like you're blaming the librarian."},
+     {"ja": "{大丈夫|だいじょうぶ}です。{時間|じかん}がかかるしかないので、お{願|ねが}いします。", "en": "It's fine. Since there's no choice but for it to take time, please.", "verdict": "wrong", "register": "polite",
+      "feedback_ja": "「しかない」は「ほかに{方法|ほうほう}がない」という{意味|いみ}で、ここでは{不自然|ふしぜん}です。「かかってもいい」と{言|い}います。", "feedback_en": "しかない (\"no choice but\") doesn't fit; say かかってもいい."}
+    ],
+    "typed": ["時間がかかってもいいので、お願いします", "大丈夫です。お願いします", "それでもいいです", "じかんがかかってもいいので、おねがいします"]},
+   {"speaker": "{図書館員|としょかんいん}", "line_ja": "{本|ほん}が{戻|もど}ったら、メールでお{知|し}らせしますね。", "line_en": "When the book comes back, we'll let you know by email.",
+    "options": [
+     {"ja": "ありがとうございます。{楽|たの}しみに{待|ま}っています。", "en": "Thank you. I'll look forward to it.", "verdict": "correct", "register": "polite",
+      "feedback_ja": "お{礼|れい}と、{楽|たの}しみにしている{気持|きも}ちを{自然|しぜん}に{伝|つた}えています。", "feedback_en": "Natural thanks and anticipation."},
+     {"ja": "はい、{承知|しょうち}いたしました。", "en": "Yes, I humbly understand.", "verdict": "unnatural", "register": "business",
+      "feedback_ja": "{店員|てんいん}などが{客|きゃく}に{言|い}う{言|い}い{方|かた}で、{利用者|りようしゃ}が{言|い}うと{丁寧|ていねい}すぎて{不自然|ふしぜん}です。", "feedback_en": "This is what staff say to customers; too stiff from a library user."},
+     {"ja": "ありがとうございます。{楽|たの}しみに{待|ま}たせています。", "en": "Thank you. I'm making it wait with pleasure.", "verdict": "wrong", "register": "polite",
+      "feedback_ja": "「{待|ま}たせる」は{使役|しえき}で、{相手|あいて}を{待|ま}たせるという{意味|いみ}になります。「{待|ま}っています」です。", "feedback_en": "待たせる is causative (make someone wait). Say 待っています."}
+    ],
+    "typed": ["ありがとうございます。楽しみに待っています", "楽しみに待っています", "ありがとうございます", "たのしみにまっています"]}
+  ]
+ },
+ {
+  "id": "n3_sc_m_yoyaku", "level": "N3", "register": "polite",
+  "title_ja": "レストランに{電話|でんわ}で{予約|よやく}する", "title_en": "Booking a restaurant by phone",
+  "location": "レストラン",
+  "turns": [
+   {"speaker": "{店員|てんいん}", "line_ja": "お{電話|でんわ}ありがとうございます。レストラン「みなと」です。", "line_en": "Thank you for calling. This is Restaurant Minato.",
+    "options": [
+     {"ja": "あの、{今週|こんしゅう}の{土曜日|どようび}の{夜|よる}、{四人|よにん}で{予約|よやく}したいんですが。", "en": "Um, I'd like to make a reservation for four on Saturday night this week.", "verdict": "correct", "register": "polite",
+      "feedback_ja": "{日時|にちじ}と{人数|にんずう}を{最初|さいしょ}に{伝|つた}えていて、{分|わ}かりやすいです。「〜んですが」でやわらかく{頼|たの}んでいます。", "feedback_en": "Date, time and party size up front; んですが softens the request."},
+     {"ja": "{予約|よやく}、できる？", "en": "Can I book?", "verdict": "unnatural", "register": "casual",
+      "feedback_ja": "{店|みせ}の{人|ひと}に{対|たい}して、くだけすぎています。", "feedback_en": "Too casual for a restaurant."},
+     {"ja": "あの、{今週|こんしゅう}の{土曜日|どようび}の{夜|よる}、{四人|よにん}を{予約|よやく}されたいんですが。", "en": "Um, I want four people to be reserved on Saturday night.", "verdict": "wrong", "register": "polite",
+      "feedback_ja": "「{予約|よやく}されたい」は{受身|うけみ}で、{意味|いみ}が{通|とお}りません。「{四人|よにん}で{予約|よやく}したい」と{言|い}います。", "feedback_en": "予約されたい is passive and makes no sense; say 四人で予約したい."}
+    ],
+    "typed": ["今週の土曜日の夜、四人で予約したいんですが", "土曜日の夜、四人で予約したいんですが", "土曜日に4人で予約をお願いします", "どようびのよる、よにんでよやくしたいんですが"]},
+   {"speaker": "{店員|てんいん}", "line_ja": "{土曜日|どようび}ですね。{何時|なんじ}ごろがよろしいでしょうか。", "line_en": "Saturday, then. Around what time would suit you?",
+    "options": [
+     {"ja": "{七時|しちじ}にお{願|ねが}いできますか。もし{難|むずか}しければ、{七時半|しちじはん}でも{大丈夫|だいじょうぶ}です。", "en": "Could I have seven o'clock? If that's difficult, seven-thirty is fine too.", "verdict": "correct", "register": "polite",
+      "feedback_ja": "{希望|きぼう}の{時間|じかん}と、{別|べつ}の{時間|じかん}も{伝|つた}えていて、{親切|しんせつ}です。", "feedback_en": "You give a preferred time and a fallback — considerate."},
+     {"ja": "{何時|なんじ}でもいいです。", "en": "Any time is fine.", "verdict": "unnatural", "register": "polite",
+      "feedback_ja": "{文法|ぶんぽう}は{正|ただ}しいですが、{予約|よやく}では{時間|じかん}を{決|き}めないと{店|みせ}が{困|こま}ります。", "feedback_en": "Grammatical, but the restaurant needs an actual time."},
+     {"ja": "{七時|しちじ}にお{願|ねが}いできますか。もし{難|むずか}しければ、{七時半|しちじはん}だけで{大丈夫|だいじょうぶ}です。", "en": "Could I have seven? If difficult, just-by seven-thirty is fine.", "verdict": "wrong", "register": "polite",
+      "feedback_ja": "「だけで」は「それだけで{十分|じゅうぶん}」という{意味|いみ}で、ここでは{合|あ}いません。「{七時半|しちじはん}でも」と{言|い}います。", "feedback_en": "だけで (\"just by\") doesn't fit; use 七時半でも."}
+    ],
+    "typed": ["七時にお願いできますか", "7時にお願いします", "七時でお願いします", "しちじにおねがいできますか"]},
+   {"speaker": "{店員|てんいん}", "line_ja": "かしこまりました。{何|なに}か{食|た}べられないものはございますか。", "line_en": "Certainly. Is there anything you can't eat?",
+    "options": [
+     {"ja": "{一人|ひとり}、えびのアレルギーがあるので、えびを{使|つか}わずに{作|つく}っていただけると{助|たす}かります。", "en": "One of us is allergic to shrimp, so it would help if you could prepare the food without shrimp.", "verdict": "correct", "register": "polite",
+      "feedback_ja": "「〜ずに」で「えびを{使|つか}わないで」とかたく{丁寧|ていねい}に{伝|つた}え、「〜ていただけると{助|たす}かります」でやわらかくお{願|ねが}いしています。", "feedback_en": "ずに plus ていただけると助かります makes a clear, polite request."},
+     {"ja": "えび、だめ。", "en": "No shrimp.", "verdict": "unnatural", "register": "casual",
+      "feedback_ja": "{大切|たいせつ}な{情報|じょうほう}ですが、{言|い}い{方|かた}が{短|みじか}すぎて{乱暴|らんぼう}に{聞|き}こえます。", "feedback_en": "Important info, but it sounds blunt and rude."},
+     {"ja": "{一人|ひとり}、えびのアレルギーがあるので、えびを{使|つか}いずに{作|つく}っていただけると{助|たす}かります。", "en": "One person has a shrimp allergy, so if you could make it without use-ing shrimp, it'd help.", "verdict": "wrong", "register": "polite",
+      "feedback_ja": "「ずに」はない{形|けい}から{作|つく}ります。「{使|つか}わない」→「{使|つか}わずに」です。", "feedback_en": "ずに comes from the ない-form: 使わない → 使わずに."}
+    ],
+    "typed": ["えびを使わずに作っていただけると助かります", "えびのアレルギーがあります", "一人、えびのアレルギーがあるので、えびを使わないでください", "えびをつかわずにつくっていただけるとたすかります"]},
+   {"speaker": "{店員|てんいん}", "line_ja": "{承知|しょうち}いたしました。お{名前|なまえ}とお{電話|でんわ}{番号|ばんごう}をお{願|ねが}いします。", "line_en": "Understood. May I have your name and phone number?",
+    "options": [
+     {"ja": "{山本|やまもと}です。{番号|ばんごう}は090-1234-5678です。", "en": "It's Yamamoto. My number is 090-1234-5678.", "verdict": "correct", "register": "polite",
+      "feedback_ja": "{名前|なまえ}と{番号|ばんごう}を、{区切|くぎ}って{分|わ}かりやすく{伝|つた}えています。", "feedback_en": "Name and number given clearly, in groups."},
+     {"ja": "{山本|やまもと}{様|さま}です。", "en": "It's Honored Mr. Yamamoto.", "verdict": "unnatural", "register": "polite",
+      "feedback_ja": "「{様|さま}」は{相手|あいて}を{高|たか}める{言葉|ことば}なので、{自分|じぶん}の{名前|なまえ}にはつけません。", "feedback_en": "様 honors others; never attach it to your own name."},
+     {"ja": "{山本|やまもと}です。{番号|ばんごう}は090-1234-5678だそうです。", "en": "It's Yamamoto. I hear my number is 090-1234-5678.", "verdict": "wrong", "register": "polite",
+      "feedback_ja": "{自分|じぶん}の{番号|ばんごう}を「だそうです」と{伝聞|でんぶん}で{言|い}うのはおかしいです。", "feedback_en": "Reporting your own number as hearsay (だそうです) makes no sense."}
+    ],
+    "typed": ["山本です", "山本です。番号は090-1234-5678です", "やまもとです"]}
+  ]
+ },
+ {
+  "id": "n3_sc_m_soudan", "level": "N3", "register": "polite",
+  "title_ja": "{先生|せんせい}に{進路|しんろ}の{相談|そうだん}をする", "title_en": "Asking a teacher for advice about your future",
+  "location": "{学校|がっこう}",
+  "turns": [
+   {"speaker": "{先生|せんせい}", "line_ja": "どうしたの？{何|なに}か{相談|そうだん}？", "line_en": "What's up? Something you want to talk about?",
+    "options": [
+     {"ja": "はい。{実|じつ}は、{大学|だいがく}に{進|すす}むか{就職|しゅうしょく}するか、{迷|まよ}っているんです。", "en": "Yes. Actually, I can't decide whether to go to university or get a job.", "verdict": "correct", "register": "polite",
+      "feedback_ja": "「{実|じつ}は」で{話|はなし}を{始|はじ}め、「〜んです」で{悩|なや}みを{説明|せつめい}しています。", "feedback_en": "実は opens the topic, and んです explains your worry."},
+     {"ja": "うん、ちょっとね。", "en": "Yeah, kinda.", "verdict": "unnatural", "register": "casual",
+      "feedback_ja": "{先生|せんせい}にはくだけすぎていて、{内容|ないよう}も{伝|つた}わりません。", "feedback_en": "Too casual for a teacher, and says nothing."},
+     {"ja": "はい。{実|じつ}は、{大学|だいがく}に{進|すす}むか{就職|しゅうしょく}するか、{迷|まよ}うべきなんです。", "en": "Yes. Actually, I ought to be undecided about university or a job.", "verdict": "wrong", "register": "polite",
+      "feedback_ja": "「べき」は「そうするのが{当然|とうぜん}だ」という{意味|いみ}で、ここでは{意味|いみ}が{通|とお}りません。", "feedback_en": "べき (\"ought to\") makes no sense here."}
+    ],
+    "typed": ["大学に進むか就職するか、迷っているんです", "大学か就職か迷っているんです", "進路のことで相談があります", "だいがくにすすむかしゅうしょくするか、まよっているんです"]},
+   {"speaker": "{先生|せんせい}", "line_ja": "そうか。{自分|じぶん}では、どうしたいと{思|おも}っているの？", "line_en": "I see. What do you yourself want to do?",
+    "options": [
+     {"ja": "{勉強|べんきょう}は{好|す}きなんですが、{家族|かぞく}のことを{考|かんが}えると、{早|はや}く{働|はたら}くべきかなとも{思|おも}うんです。", "en": "I like studying, but when I think about my family, I also wonder if I should start working soon.", "verdict": "correct", "register": "polite",
+      "feedback_ja": "「〜べきかな」で、{迷|まよ}っている{気持|きも}ちを{正直|しょうじき}に{伝|つた}えています。", "feedback_en": "べきかな honestly conveys your uncertainty."},
+     {"ja": "{分|わ}かりません。{先生|せんせい}が{決|き}めてください。", "en": "I don't know. Please decide for me.", "verdict": "unnatural", "register": "polite",
+      "feedback_ja": "{丁寧|ていねい}ですが、{自分|じぶん}の{考|かんが}えを{言|い}わずに{全部|ぜんぶ}{任|まか}せるのは、{相談|そうだん}として{不自然|ふしぜん}です。", "feedback_en": "Polite, but handing the whole decision over isn't how you ask for advice."},
+     {"ja": "{勉強|べんきょう}は{好|す}きなんですが、{家族|かぞく}のことを{考|かんが}えると、{早|はや}く{働|はたら}いたべきかなとも{思|おも}うんです。", "en": "I like studying, but thinking of family, I wonder if I should worked early.", "verdict": "wrong", "register": "polite",
+      "feedback_ja": "「べき」の{前|まえ}は{辞書形|じしょけい}です。「{働|はたら}くべき」と{言|い}います。", "feedback_en": "べき follows the dictionary form: 働くべき."}
+    ],
+    "typed": ["勉強は好きなんですが、早く働くべきかなとも思うんです", "早く働くべきかなと思うんです", "勉強を続けたいです", "はやくはたらくべきかなとおもうんです"]},
+   {"speaker": "{先生|せんせい}", "line_ja": "{奨学金|しょうがくきん}を{使|つか}う{方法|ほうほう}もあるよ。ご{両親|りょうしん}とは{話|はな}した？", "line_en": "There's also the option of using a scholarship. Have you talked with your parents?",
+    "options": [
+     {"ja": "まだです。{一度|いちど}、{家族|かぞく}でゆっくり{話|はな}し{合|あ}ってみます。", "en": "Not yet. I'll try having a proper talk with my family.", "verdict": "correct", "register": "polite",
+      "feedback_ja": "{先生|せんせい}のアドバイスを{受|う}けて、{次|つぎ}にすることをはっきり{言|い}っています。", "feedback_en": "You take the advice and state your next step."},
+     {"ja": "まあ、そのうちね。", "en": "Eh, sometime.", "verdict": "unnatural", "register": "casual",
+      "feedback_ja": "くだけすぎていて、{先生|せんせい}のアドバイスを{真剣|しんけん}に{聞|き}いていないように{聞|き}こえます。", "feedback_en": "Too casual — sounds like you're brushing off the advice."},
+     {"ja": "まだです。{一度|いちど}、{家族|かぞく}でゆっくり{話|はな}し{合|あ}ったとたんです。", "en": "Not yet. It's the moment I had a talk with my family.", "verdict": "wrong", "register": "polite",
+      "feedback_ja": "「たとたん」は「〜したすぐ{後|あと}に{何|なに}かが{起|お}きた」という{意味|いみ}で、ここでは{使|つか}えません。", "feedback_en": "たとたん (\"the moment ~\") doesn't fit here."}
+    ],
+    "typed": ["一度、家族でゆっくり話し合ってみます", "家族と話し合ってみます", "まだです。両親と話してみます", "かぞくではなしあってみます"]},
+   {"speaker": "{先生|せんせい}", "line_ja": "それがいいね。また{何|なに}かあったら、いつでも{来|き}なさい。", "line_en": "That's a good idea. If anything else comes up, come anytime.",
+    "options": [
+     {"ja": "ありがとうございます。{先生|せんせい}に{相談|そうだん}して、{気持|きも}ちが{楽|らく}になりました。", "en": "Thank you. Talking with you has made me feel better.", "verdict": "correct", "register": "polite",
+      "feedback_ja": "お{礼|れい}と、{相談|そうだん}してよかったという{気持|きも}ちが{伝|つた}わります。", "feedback_en": "Thanks plus how the talk helped — a warm close."},
+     {"ja": "はい、{承知|しょうち}いたしました。", "en": "Yes, I humbly acknowledge.", "verdict": "unnatural", "register": "business",
+      "feedback_ja": "{仕事|しごと}の{場面|ばめん}の{言|い}い{方|かた}で、{先生|せんせい}との{相談|そうだん}の{最後|さいご}には{硬|かた}すぎます。", "feedback_en": "Business phrasing — too stiff for a chat with your teacher."},
+     {"ja": "ありがとうございます。{先生|せんせい}に{相談|そうだん}されて、{気持|きも}ちが{楽|らく}になりました。", "en": "Thank you. Being consulted by you made me feel better.", "verdict": "wrong", "register": "polite",
+      "feedback_ja": "「{相談|そうだん}される」は{受身|うけみ}で、{先生|せんせい}が{相談|そうだん}したことになってしまいます。「{相談|そうだん}して」です。", "feedback_en": "相談される is passive (the teacher consulted you). Say 相談して."}
+    ],
+    "typed": ["先生に相談して、気持ちが楽になりました", "ありがとうございます。気持ちが楽になりました", "ありがとうございました", "せんせいにそうだんして、きもちがらくになりました"]}
+  ]
+ }
+]

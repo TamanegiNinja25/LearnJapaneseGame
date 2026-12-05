@@ -1,0 +1,583 @@
+[
+ {
+  "id": "n2_sb_m01",
+  "level": "N2",
+  "tier": 2,
+  "prompt_en": "As we climbed higher, it got colder.",
+  "ja_hint": "{変化|へんか}が{一緒|いっしょ}に{起|お}こる{文|ぶん}",
+  "tiles": [
+   "{高|たか}く{登|のぼ}る",
+   "につれて",
+   "{寒|さむ}くなった"
+  ],
+  "distractors": [
+   "について",
+   "{高|たか}く{登|のぼ}った"
+  ],
+  "accepted": [
+   [
+    "{高|たか}く{登|のぼ}る",
+    "につれて",
+    "{寒|さむ}くなった"
+   ]
+  ],
+  "grammar": [
+   "n2_ni_tsurete"
+  ]
+ },
+ {
+  "id": "n2_sb_m02",
+  "level": "N2",
+  "tier": 3,
+  "prompt_en": "Along with the office move, our phone number will change.",
+  "ja_hint": "「{伴|ともな}って」を{使|つか}う{文|ぶん}",
+  "tiles": [
+   "{事務所|じむしょ}",
+   "の",
+   "{移転|いてん}",
+   "に{伴|ともな}って",
+   "{電話|でんわ}{番号|ばんごう}が",
+   "{変|か}わります"
+  ],
+  "distractors": [
+   "を",
+   "に{反|はん}して",
+   "{変|か}えります"
+  ],
+  "accepted": [
+   [
+    "{事務所|じむしょ}",
+    "の",
+    "{移転|いてん}",
+    "に{伴|ともな}って",
+    "{電話|でんわ}{番号|ばんごう}が",
+    "{変|か}わります"
+   ]
+  ],
+  "grammar": [
+   "n2_ni_tomonatte"
+  ]
+ },
+ {
+  "id": "n2_sb_m03",
+  "level": "N2",
+  "tier": 1,
+  "prompt_en": "It's best to be careful.",
+  "ja_hint": "「いちばんよい」と{言|い}う{文|ぶん}",
+  "tiles": [
+   "{気|き}をつける",
+   "に{越|こ}したことはない"
+  ],
+  "distractors": [
+   "{気|き}をつけて"
+  ],
+  "accepted": [
+   [
+    "{気|き}をつける",
+    "に{越|こ}したことはない"
+   ]
+  ],
+  "grammar": [
+   "n2_ni_koshita_koto_wa_nai"
+  ]
+ },
+ {
+  "id": "n2_sb_m04",
+  "level": "N2",
+  "tier": 3,
+  "prompt_en": "Many guests, starting with the mayor, came to the party.",
+  "ja_hint": "{代表的|だいひょうてき}な{例|れい}を{挙|あ}げる{文|ぶん}",
+  "tiles": [
+   "{市長|しちょう}",
+   "を",
+   "はじめ",
+   "{多|おお}くの{客|きゃく}が",
+   "パーティーに",
+   "{来|き}た"
+  ],
+  "distractors": [
+   "が",
+   "もとに",
+   "{来|く}る{客|きゃく}"
+  ],
+  "accepted": [
+   [
+    "{市長|しちょう}",
+    "を",
+    "はじめ",
+    "{多|おお}くの{客|きゃく}が",
+    "パーティーに",
+    "{来|き}た"
+   ]
+  ],
+  "grammar": [
+   "n2_wo_hajime"
+  ]
+ },
+ {
+  "id": "n2_sb_m05",
+  "level": "N2",
+  "tier": 2,
+  "prompt_en": "This film is based on a true story.",
+  "ja_hint": "{材料|ざいりょう}を{表|あらわ}す{文|ぶん}",
+  "tiles": [
+   "この{映画|えいが}は",
+   "{実話|じつわ}",
+   "を",
+   "もとに",
+   "{作|つく}られた"
+  ],
+  "distractors": [
+   "に",
+   "{中心|ちゅうしん}に"
+  ],
+  "accepted": [
+   [
+    "この{映画|えいが}は",
+    "{実話|じつわ}",
+    "を",
+    "もとに",
+    "{作|つく}られた"
+   ]
+  ],
+  "grammar": [
+   "n2_wo_moto_ni"
+  ]
+ },
+ {
+  "id": "n2_sb_m06",
+  "level": "N2",
+  "tier": 3,
+  "prompt_en": "Contrary to expectations, the exam was easy.",
+  "ja_hint": "{予想|よそう}と{反対|はんたい}の{結果|けっか}",
+  "tiles": [
+   "{予想|よそう}",
+   "に",
+   "{反|はん}して",
+   "{試験|しけん}は",
+   "{簡単|かんたん}だった"
+  ],
+  "distractors": [
+   "を",
+   "{沿|そ}って",
+   "{難|むずか}しかった"
+  ],
+  "accepted": [
+   [
+    "{予想|よそう}",
+    "に",
+    "{反|はん}して",
+    "{試験|しけん}は",
+    "{簡単|かんたん}だった"
+   ]
+  ],
+  "grammar": [
+   "n2_ni_hanshite"
+  ]
+ },
+ {
+  "id": "n2_sb_m07",
+  "level": "N2",
+  "tier": 2,
+  "prompt_en": "Do you have any questions about this matter?",
+  "ja_hint": "「について」の{硬|かた}い{言|い}い{方|かた}",
+  "tiles": [
+   "この{件|けん}",
+   "に{関|かん}して",
+   "{質問|しつもん}は",
+   "ありますか"
+  ],
+  "distractors": [
+   "に{関|かん}する",
+   "を"
+  ],
+  "accepted": [
+   [
+    "この{件|けん}",
+    "に{関|かん}して",
+    "{質問|しつもん}は",
+    "ありますか"
+   ]
+  ],
+  "grammar": [
+   "n2_ni_kanshite"
+  ]
+ },
+ {
+  "id": "n2_sb_m08",
+  "level": "N2",
+  "tier": 2,
+  "prompt_en": "The ceremony will be held in the main hall.",
+  "ja_hint": "{場所|ばしょ}を{表|あらわ}す{硬|かた}い{言|い}い{方|かた}",
+  "tiles": [
+   "{式|しき}は",
+   "{大|だい}ホール",
+   "において",
+   "{行|おこな}われます"
+  ],
+  "distractors": [
+   "における",
+   "を"
+  ],
+  "accepted": [
+   [
+    "{式|しき}は",
+    "{大|だい}ホール",
+    "において",
+    "{行|おこな}われます"
+   ]
+  ],
+  "grammar": [
+   "n2_ni_oite"
+  ]
+ },
+ {
+  "id": "n2_sb_m09",
+  "level": "N2",
+  "tier": 3,
+  "prompt_en": "It will rain from tonight through tomorrow morning.",
+  "ja_hint": "だいたいの{時間|じかん}の{範囲|はんい}",
+  "tiles": [
+   "{今夜|こんや}",
+   "から",
+   "{明日|あした}の{朝|あさ}",
+   "にかけて",
+   "{雨|あめ}が",
+   "{降|ふ}るでしょう"
+  ],
+  "distractors": [
+   "まで",
+   "に{関|かん}して",
+   "{降|ふ}ったでしょう"
+  ],
+  "accepted": [
+   [
+    "{今夜|こんや}",
+    "から",
+    "{明日|あした}の{朝|あさ}",
+    "にかけて",
+    "{雨|あめ}が",
+    "{降|ふ}るでしょう"
+   ]
+  ],
+  "grammar": [
+   "n2_kara_ni_kakete"
+  ]
+ },
+ {
+  "id": "n2_sb_m10",
+  "level": "N2",
+  "tier": 1,
+  "prompt_en": "Now that I've promised, I'll keep my word.",
+  "ja_hint": "「〜したのだから{当然|とうぜん}」",
+  "tiles": [
+   "{約束|やくそく}した",
+   "{以上|いじょう}",
+   "{守|まも}ります"
+  ],
+  "distractors": [
+   "{約束|やくそく}する{以上|いじょう}に"
+  ],
+  "accepted": [
+   [
+    "{約束|やくそく}した",
+    "{以上|いじょう}",
+    "{守|まも}ります"
+   ]
+  ],
+  "grammar": [
+   "n2_ijou_wa"
+  ]
+ },
+ {
+  "id": "n2_sb_m11",
+  "level": "N2",
+  "tier": 3,
+  "prompt_en": "As you'd expect from a pro, his cooking is delicious.",
+  "ja_hint": "{感心|かんしん}する{気持|きも}ち",
+  "tiles": [
+   "さすが",
+   "プロ",
+   "だけあって",
+   "{彼|かれ}の{料理|りょうり}は",
+   "おいしい"
+  ],
+  "distractors": [
+   "くせに",
+   "だけで",
+   "まずい"
+  ],
+  "accepted": [
+   [
+    "さすが",
+    "プロ",
+    "だけあって",
+    "{彼|かれ}の{料理|りょうり}は",
+    "おいしい"
+   ]
+  ],
+  "grammar": [
+   "n2_dake_atte"
+  ]
+ },
+ {
+  "id": "n2_sb_m12",
+  "level": "N2",
+  "tier": 1,
+  "prompt_en": "Because I'd looked forward to it, I was all the more disappointed.",
+  "ja_hint": "「なおさら」の{気持|きも}ち",
+  "tiles": [
+   "{楽|たの}しみにしていた",
+   "だけに",
+   "がっかりした"
+  ],
+  "distractors": [
+   "だけで"
+  ],
+  "accepted": [
+   [
+    "{楽|たの}しみにしていた",
+    "だけに",
+    "がっかりした"
+   ]
+  ],
+  "grammar": [
+   "n2_dake_ni"
+  ]
+ },
+ {
+  "id": "n2_sb_m13",
+  "level": "N2",
+  "tier": 1,
+  "prompt_en": "I'll never go to that shop again.",
+  "ja_hint": "{強|つよ}い{否定|ひてい}",
+  "tiles": [
+   "あの{店|みせ}には",
+   "{二度|にど}と",
+   "{行|い}くものか"
+  ],
+  "distractors": [
+   "{行|い}くことか"
+  ],
+  "accepted": [
+   [
+    "あの{店|みせ}には",
+    "{二度|にど}と",
+    "{行|い}くものか"
+   ]
+  ],
+  "grammar": [
+   "n2_mono_ka"
+  ]
+ },
+ {
+  "id": "n2_sb_m14",
+  "level": "N2",
+  "tier": 3,
+  "prompt_en": "As a child, I used to play in this park.",
+  "ja_hint": "{昔|むかし}を{懐|なつ}かしむ{文|ぶん}",
+  "tiles": [
+   "{子|こ}どものころ",
+   "よく",
+   "この{公園|こうえん}",
+   "で",
+   "{遊|あそ}んだものだ"
+  ],
+  "distractors": [
+   "を",
+   "{遊|あそ}ぶものか",
+   "に"
+  ],
+  "accepted": [
+   [
+    "{子|こ}どものころ",
+    "よく",
+    "この{公園|こうえん}",
+    "で",
+    "{遊|あそ}んだものだ"
+   ],
+   [
+    "よく",
+    "{子|こ}どものころ",
+    "この{公園|こうえん}",
+    "で",
+    "{遊|あそ}んだものだ"
+   ]
+  ],
+  "grammar": [
+   "n2_mono_da"
+  ]
+ },
+ {
+  "id": "n2_sb_m15",
+  "level": "N2",
+  "tier": 1,
+  "prompt_en": "My alarm didn't go off, so I was late.",
+  "ja_hint": "{言|い}い{訳|わけ}をする{文|ぶん}",
+  "tiles": [
+   "{目覚|めざ}ましが{鳴|な}らなかった",
+   "ものだから",
+   "{遅刻|ちこく}しました"
+  ],
+  "distractors": [
+   "ものか"
+  ],
+  "accepted": [
+   [
+    "{目覚|めざ}ましが{鳴|な}らなかった",
+    "ものだから",
+    "{遅刻|ちこく}しました"
+   ]
+  ],
+  "grammar": [
+   "n2_mono_dakara"
+  ]
+ },
+ {
+  "id": "n2_sb_m16",
+  "level": "N2",
+  "tier": 2,
+  "prompt_en": "That is nothing more than a rumor.",
+  "ja_hint": "「ただ〜だけだ」",
+  "tiles": [
+   "それは",
+   "ただの",
+   "うわさ",
+   "にすぎない"
+  ],
+  "distractors": [
+   "に{違|ちが}いない",
+   "が"
+  ],
+  "accepted": [
+   [
+    "それは",
+    "ただの",
+    "うわさ",
+    "にすぎない"
+   ]
+  ],
+  "grammar": [
+   "n2_ni_suginai"
+  ]
+ },
+ {
+  "id": "n2_sb_m17",
+  "level": "N2",
+  "tier": 3,
+  "prompt_en": "I went out leaving the window open.",
+  "ja_hint": "そのままにしておく{文|ぶん}",
+  "tiles": [
+   "{窓|まど}",
+   "を",
+   "{開|あ}けっぱなし",
+   "で",
+   "{出|で}かけてしまった"
+  ],
+  "distractors": [
+   "が",
+   "{開|あ}けるっぱなし",
+   "{開|あ}けかけ"
+  ],
+  "accepted": [
+   [
+    "{窓|まど}",
+    "を",
+    "{開|あ}けっぱなし",
+    "で",
+    "{出|で}かけてしまった"
+   ]
+  ],
+  "grammar": [
+   "n2_ppanashi"
+  ]
+ },
+ {
+  "id": "n2_sb_m18",
+  "level": "N2",
+  "tier": 2,
+  "prompt_en": "It's hard to believe he lied.",
+  "ja_hint": "{気持|きも}ちの{上|うえ}でできない",
+  "tiles": [
+   "{彼|かれ}が",
+   "うそをついたとは",
+   "{信|しん}じがたい"
+  ],
+  "distractors": [
+   "{信|しん}じるがたい",
+   "を"
+  ],
+  "accepted": [
+   [
+    "{彼|かれ}が",
+    "うそをついたとは",
+    "{信|しん}じがたい"
+   ]
+  ],
+  "grammar": [
+   "n2_gatai"
+  ]
+ },
+ {
+  "id": "n2_sb_m19",
+  "level": "N2",
+  "tier": 3,
+  "prompt_en": "Even if we hurry now, we won't make the last train.",
+  "ja_hint": "「しても{無駄|むだ}だ」",
+  "tiles": [
+   "{今|いま}から",
+   "{急|いそ}いだ",
+   "ところで",
+   "{終電|しゅうでん}には",
+   "{間|ま}に{合|あ}わない"
+  ],
+  "distractors": [
+   "{急|いそ}ぐ",
+   "からには",
+   "{間|ま}に{合|あ}う"
+  ],
+  "accepted": [
+   [
+    "{今|いま}から",
+    "{急|いそ}いだ",
+    "ところで",
+    "{終電|しゅうでん}には",
+    "{間|ま}に{合|あ}わない"
+   ]
+  ],
+  "grammar": [
+   "n2_ta_tokoro_de"
+  ]
+ },
+ {
+  "id": "n2_sb_m20",
+  "level": "N2",
+  "tier": 3,
+  "prompt_en": "When I saw the sunset, I couldn't help taking a photo.",
+  "ja_hint": "「どうしても〜してしまう」",
+  "tiles": [
+   "{夕日|ゆうひ}を",
+   "{見|み}て",
+   "{写真|しゃしん}を",
+   "{撮|と}らずには",
+   "いられなかった"
+  ],
+  "distractors": [
+   "{撮|と}りずには",
+   "いけなかった",
+   "が"
+  ],
+  "accepted": [
+   [
+    "{夕日|ゆうひ}を",
+    "{見|み}て",
+    "{写真|しゃしん}を",
+    "{撮|と}らずには",
+    "いられなかった"
+   ]
+  ],
+  "grammar": [
+   "n2_zuni_wa_irarenai"
+  ]
+ }
+]

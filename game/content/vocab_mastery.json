@@ -138,7 +138,7 @@
   "category": "adverb",
   "category_ja": "副詞",
   "definition_ja": "{強|つよ}く{言|い}い{切|き}らずに{言葉|ことば}をやわらげたり、{完全|かんぜん}ではないが{受|う}け{入|い}れたりするときに{使|つか}う。{親|した}しい{人|ひと}との{会話|かいわ}に{多|おお}い。",
-  "english": "just (e.g. \"just wait here\"); come now; now, now",
+  "english": "well; I guess; oh my",
   "examples": [
    {
     "ja": "まあ、{仕方|しかた}ないですね。{次|つぎ}がんばりましょう。",
@@ -159,7 +159,7 @@
   "category": "adverb",
   "category_ja": "副詞",
   "definition_ja": "「やはり」の{話|はな}し{言葉|ことば}。{思|おも}っていたとおりだったときや、{一度|いちど}{迷|まよ}ってから{考|かんが}えを{戻|もど}すときに{使|つか}う。{改|あらた}まった{場|ば}では「やはり」を{使|つか}う。",
-  "english": "as expected; sure enough; just as one thought",
+  "english": "as expected; after all",
   "examples": [
    {
     "ja": "やっぱり、コーヒーじゃなくて{紅茶|こうちゃ}にします。",
@@ -180,7 +180,7 @@
   "category": "adverb",
   "category_ja": "副詞",
   "definition_ja": "{細|こま}かいことは{後|あと}にして、まず{今|いま}できることをするときに{使|つか}う。{仕事|しごと}でも{日常|にちじょう}でもよく{聞|き}く。",
-  "english": "first of all; at once; right away",
+  "english": "for now; for the time being; first",
   "examples": [
    {
     "ja": "とりあえず、{資料|しりょう}だけ{先|さき}に{送|おく}っておきます。",
@@ -222,7 +222,7 @@
   "category": "adverb",
   "category_ja": "副詞",
   "definition_ja": "{相手|あいて}の{実力|じつりょく}や{評判|ひょうばん}どおりの{結果|けっか}に{感心|かんしん}したときに{使|つか}う。{目上|めうえ}に「さすがですね」と{言|い}うこともできるが、{相手|あいて}を{評価|ひょうか}する{言|い}い{方|かた}なので{場面|ばめん}を{選|えら}ぶ。",
-  "english": "as one would expect; just as you'd expect (from); just like (someone)",
+  "english": "as expected (of); impressive",
   "examples": [
    {
     "ja": "さすが{部長|ぶちょう}、{説明|せつめい}がとてもわかりやすいです。",
@@ -241,7 +241,7 @@
   "category": "adverb",
   "category_ja": "副詞",
   "definition_ja": "【カジュアル】はっきり{言|い}えない{感|かん}じを{表|あらわ}したり、{言葉|ことば}を{探|さが}しているときに{入|い}れたりする{話|はな}し{言葉|ことば}。{友達|ともだち}{同士|どうし}で{使|つか}い、{使|つか}いすぎると{幼|おさな}く{聞|き}こえる。",
-  "english": "pumpkin (Cucurbita sp.); squash",
+  "english": "kind of; somehow; something like",
   "examples": [
    {
     "ja": "{今日|きょう}、なんか{元気|げんき}ないね。どうしたの？",
@@ -260,7 +260,7 @@
   "category": "adverb",
   "category_ja": "副詞",
   "definition_ja": "{完全|かんぜん}ではないが{最低限|さいていげん}はしてある、または{念|ねん}のためにする、という{気持|きも}ち。「{一応|いちおう}{終|お}わりました」のように、{控|ひか}えめに{報告|ほうこく}するときにも{使|つか}う。",
-  "english": "more or less; though not quite satisfactorily; after a fashion",
+  "english": "just in case; more or less; for now",
   "examples": [
    {
     "ja": "{一応|いちおう}、{傘|かさ}を{持|も}って{行|い}きます。",
@@ -341,7 +341,7 @@
   "category": "expression",
   "category_ja": "表現",
   "definition_ja": "{相手|あいて}の{話|はなし}で{初|はじ}めて{知|し}ったことを、{共感|きょうかん}しながら{受|う}け{止|と}める{丁寧|ていねい}なあいづち。{目上|めうえ}にも{使|つか}える。カジュアルでは「そうなんだ」。",
-  "english": "\"I'm being transferred to Osaka next month.\" \"Oh, really? We'll miss you.\"",
+  "english": "I see; is that so?",
   "examples": [
    {
     "ja": "「{来月|らいげつ}から{大阪|おおさか}に{転勤|てんきん}なんです。」「そうなんですね。さびしくなります。」",
@@ -353,7 +353,7 @@
    "へえ"
   ],
   "kanji": [],
-  "source": "original editorial content"
+  "source": "JMdict (EDRDG, CC BY-SA 4.0) + original editorial content"
  },
  {
   "id": "w_940c2c16b7",
@@ -384,7 +384,7 @@
   "category": "interjection",
   "category_ja": "感動詞",
   "definition_ja": "【カジュアル】「{信|しん}じられない」という{驚|おどろ}きを{表|あらわ}すあいづち。{本当|ほんとう}に{相手|あいて}を{疑|うたが}っているわけではない。{友達|ともだち}{同士|どうし}で{使|つか}い、{目上|めうえ}には「{本当|ほんとう}ですか」と{言|い}う。",
-  "english": "otter (Lutra lutra); Japanese river otter (Lutra lutra whiteleyi)",
+  "english": "no way!; a lie",
   "examples": [
    {
     "ja": "うそ！もう{売|う}り{切|き}れたの？",
@@ -405,7 +405,7 @@
   "category": "interjection",
   "category_ja": "感動詞",
   "definition_ja": "【とてもカジュアル】「{本当|ほんとう}に？」「{本当|ほんとう}に」という{意味|いみ}の{若者|わかもの}{言葉|ことば}。{親|した}しい{友達|ともだち}だけに{使|つか}い、{仕事|しごと}や{目上|めうえ}の{人|ひと}には{絶対|ぜったい}に{使|つか}わない。",
-  "english": "For real? You won the lottery?",
+  "english": "for real?; seriously",
   "examples": [
    {
     "ja": "まじで？{宝|たから}くじ{当|あ}たったの？",
@@ -416,7 +416,7 @@
    "うそ"
   ],
   "kanji": [],
-  "source": "original editorial content"
+  "source": "JMdict (EDRDG, CC BY-SA 4.0) + original editorial content"
  },
  {
   "id": "w_05e470a547",
@@ -426,7 +426,7 @@
   "category": "expression",
   "category_ja": "表現",
   "definition_ja": "{相手|あいて}の{意見|いけん}に{強|つよ}く{共感|きょうかん}するときの{丁寧|ていねい}なあいづち。{同僚|どうりょう}や{目上|めうえ}にも{使|つか}える。カジュアルでは「だよね」。",
-  "english": "\"This meeting is way too long, isn't it?\" \"Tell me about it.\"",
+  "english": "right?; I know, right",
   "examples": [
    {
     "ja": "「この{会議|かいぎ}、{長|なが}すぎますよね。」「ですよね。」",
@@ -435,7 +435,7 @@
   ],
   "related": [],
   "kanji": [],
-  "source": "original editorial content"
+  "source": "JMdict (EDRDG, CC BY-SA 4.0) + original editorial content"
  },
  {
   "id": "w_521e4aef45",
@@ -487,7 +487,7 @@
   "category": "interjection",
   "category_ja": "感動詞",
   "definition_ja": "{予想|よそう}していなかったことを{聞|き}いて{驚|おどろ}いたり、{聞|き}き{返|かえ}したりするときの{短|みじか}い{声|こえ}。{目上|めうえ}には「えっ、そうなんですか」と{言葉|ことば}を{続|つづ}ける。",
-  "english": "huh?; what's up?",
+  "english": "huh?; what?",
   "examples": [
    {
     "ja": "えっ、{今日|きょう}が{締|し}め{切|き}りでしたっけ？",
@@ -508,7 +508,7 @@
   "category": "expression",
   "category_ja": "表現",
   "definition_ja": "{相手|あいて}にうれしいことがあったときに、{一緒|いっしょ}に{喜|よろこ}ぶ{丁寧|ていねい}なあいづち。カジュアルでは「よかったね」。",
-  "english": "You passed the exam? That's wonderful news!",
+  "english": "that's great; I'm glad for you",
   "examples": [
    {
     "ja": "{試験|しけん}に{合格|ごうかく}したんですか。よかったですね！",
@@ -519,7 +519,7 @@
    "大変ですね"
   ],
   "kanji": [],
-  "source": "original editorial content"
+  "source": "JMdict (EDRDG, CC BY-SA 4.0) + original editorial content"
  },
  {
   "id": "w_9b1485fd09",
@@ -529,7 +529,7 @@
   "category": "expression",
   "category_ja": "表現",
   "definition_ja": "{相手|あいて}の{苦労|くろう}や{困|こま}った{話|はなし}を{聞|き}いて、{同情|どうじょう}を{示|しめ}すあいづち。{目上|めうえ}にも{使|つか}える。カジュアルでは「{大変|たいへん}だね」。",
-  "english": "You're catching the last train every night? That must be rough.",
+  "english": "that must be hard",
   "examples": [
    {
     "ja": "{毎日|まいにち}{終電|しゅうでん}ですか。それは{大変|たいへん}ですね。",
@@ -543,7 +543,7 @@
    "変",
    "大"
   ],
-  "source": "original editorial content"
+  "source": "JMdict (EDRDG, CC BY-SA 4.0) + original editorial content"
  },
  {
   "id": "w_0595ec6d45",
@@ -553,7 +553,7 @@
   "category": "adj-i",
   "category_ja": "い形容詞",
   "definition_ja": "【とてもカジュアル】もとは「{危|あぶ}ない」「まずい」という{意味|いみ}だが、{若者|わかもの}は「すごい」「{最高|さいこう}」の{意味|いみ}でも{使|つか}う。{文脈|ぶんみゃく}で{意味|いみ}が{逆|ぎゃく}になる。{仕事|しごと}や{目上|めうえ}の{人|ひと}には{使|つか}わない。",
-  "english": "dangerous; risky",
+  "english": "dangerous; awful; amazing (slang)",
   "examples": [
    {
     "ja": "このラーメン、やばい！めっちゃおいしい。",
@@ -574,7 +574,7 @@
   "category": "verb-u",
   "category_ja": "動詞（五段）",
   "definition_ja": "{周|まわ}りの{人|ひと}が{何|なに}を{必要|ひつよう}としているかに{気|き}づいて、{言|い}われる{前|まえ}に{動|うご}ける。{人|ひと}をほめるときによく{使|つか}う。",
-  "english": "to be sensible; to be smart; to be tasteful",
+  "english": "to be attentive; to be thoughtful",
   "examples": [
    {
     "ja": "{新人|しんじん}の{佐藤|さとう}さんは、とても{気|き}が{利|き}きますね。",
@@ -598,7 +598,7 @@
   "category": "verb-u",
   "category_ja": "動詞（五段）",
   "definition_ja": "{強|つよ}い{怒|いか}りを{感|かん}じる。「{怒|おこ}る」より{心|こころ}の{中|なか}の{気持|きも}ちに{近|ちか}く、{大人|おとな}の{会話|かいわ}でよく{使|つか}う。",
-  "english": "to get angry; to take offense; to take offence",
+  "english": "to get angry; to be annoyed",
   "examples": [
    {
     "ja": "{約束|やくそく}を{守|まも}らない{人|ひと}には{腹|はら}が{立|た}ちます。",
@@ -622,7 +622,7 @@
   "category": "adj-i",
   "category_ja": "い形容詞",
   "definition_ja": "{知|し}り{合|あ}いが{多|おお}く、いろいろな{分野|ぶんや}に{人|ひと}のつながりがある。ほめ{言葉|ことば}として{使|つか}う。",
-  "english": "well connected; well known; having a large, diverse circle of acquaintances",
+  "english": "well-connected; knowing many people",
   "examples": [
    {
     "ja": "{山田|やまだ}さんは{顔|かお}が{広|ひろ}いので、{相談|そうだん}してみるといいですよ。",
@@ -666,7 +666,7 @@
   "category": "adj-i",
   "category_ja": "い形容詞",
   "definition_ja": "{秘密|ひみつ}をすぐ{他|ほか}の{人|ひと}に{話|はな}してしまう。{人|ひと}を{悪|わる}く{言|い}う{表現|ひょうげん}なので、{本人|ほんにん}の{前|まえ}では{使|つか}わない。",
-  "english": "having a loose tongue; being talkative; speaking without thinking",
+  "english": "loose-lipped; can't keep a secret",
   "examples": [
    {
     "ja": "{彼|かれ}は{口|くち}が{軽|かる}いから、この{話|はなし}はしないほうがいいよ。",
@@ -688,7 +688,7 @@
   "category": "expression",
   "category_ja": "表現",
   "definition_ja": "「〜に{目|め}がない」の{形|かたち}で、{何|なに}かが{大好|だいす}きで{我慢|がまん}できないほどだという{意味|いみ}。{食|た}べ{物|もの}などについて{楽|たの}しく{話|はな}すときに{使|つか}う。",
-  "english": "being extremely fond of; having a weakness for; being a sucker for",
+  "english": "having a weakness for; loving",
   "examples": [
    {
     "ja": "{父|ちち}は{甘|あま}いものに{目|め}がないんです。",
@@ -709,7 +709,7 @@
   "category": "verb-irregular",
   "category_ja": "動詞（不規則）",
   "definition_ja": "{小|ちい}さなことが{心|こころ}から{離|はな}れず、{心配|しんぱい}する。「{気|き}にしないでください」は、{謝|あやま}られたときの{優|やさ}しい{返事|へんじ}としてよく{使|つか}う。",
-  "english": "to mind (negative nuance); to care about; to worry",
+  "english": "to mind; to worry about",
   "examples": [
    {
     "ja": "{大丈夫|だいじょうぶ}ですよ。そんなに{気|き}にすることはありません。",
@@ -754,7 +754,7 @@
   "category": "adj-i",
   "category_ja": "い形容詞",
   "definition_ja": "{自分|じぶん}の{弱点|じゃくてん}を{言|い}われて、{聞|き}くのがつらい。{相手|あいて}の{指摘|してき}が{正|ただ}しいと{認|みと}めるときに{使|つか}う。",
-  "english": "being painfully true (e.g. reprimand); making one's ears burn; striking home (e.g. remark)",
+  "english": "painfully true; hits home",
   "examples": [
    {
     "ja": "{先輩|せんぱい}の{注意|ちゅうい}は{耳|みみ}が{痛|いた}いけど、{本当|ほんとう}にそのとおりです。",
@@ -776,7 +776,7 @@
   "category": "verb-ru",
   "category_ja": "動詞（一段）",
   "definition_ja": "{大変|たいへん}な{苦労|くろう}や{手間|てま}がかかる。{実際|じっさい}に{骨|ほね}が{折|お}れるという{意味|いみ}ではなく、{大人|おとな}が{苦労|くろう}を{振|ふ}り{返|かえ}るときに{使|つか}う。",
-  "english": "to be hard (to do); to be difficult; to require much effort",
+  "english": "to be hard work; to take much effort",
   "examples": [
    {
     "ja": "この{資料|しりょう}をまとめるのは{骨|ほね}が{折|お}れました。",
@@ -798,7 +798,7 @@
   "category": "verb-u",
   "category_ja": "動詞（五段）",
   "definition_ja": "{周|まわ}りの{人|ひと}の{邪魔|じゃま}をして、{全体|ぜんたい}の{進|すす}み{方|かた}を{遅|おく}らせる。{自分|じぶん}について{謙遜|けんそん}して{使|つか}うことも{多|おお}い。",
-  "english": "to hold back (someone) from achieving success; to stand in the way of; to sabotage",
+  "english": "to hold back; to drag down",
   "examples": [
    {
     "ja": "チームの{足|あし}を{引|ひ}っ{張|ぱ}らないように、がんばります。",
@@ -821,7 +821,7 @@
   "category": "verb-u",
   "category_ja": "動詞（五段）",
   "definition_ja": "{相手|あいて}が{気持|きも}ちよくいられるように、いろいろと{心|こころ}を{配|くば}る。「お{気遣|きづか}いなく」は{丁寧|ていねい}な{断|ことわ}りの{言葉|ことば}。",
-  "english": "to worry (about); to fuss (over); to be careful (about)",
+  "english": "to be considerate; to fuss over; to worry",
   "examples": [
    {
     "ja": "そんなに{気|き}を{遣|つか}わなくていいですよ。",
@@ -846,7 +846,7 @@
   "category": "expression",
   "category_ja": "表現",
   "definition_ja": "とても{忙|いそが}しくて、{誰|だれ}でもいいから{手伝|てつだ}ってほしい。{年末|ねんまつ}など{忙|いそが}しい{時期|じき}に、{冗談|じょうだん}まじりに{使|つか}う。",
-  "english": "extremely busy; short-handed; wanting even the help of a cat",
+  "english": "extremely busy; short-handed",
   "examples": [
    {
     "ja": "{年末|ねんまつ}は{猫|ねこ}の{手|て}も{借|か}りたいほど{忙|いそが}しいです。",
@@ -869,7 +869,7 @@
   "category": "adj-i",
   "category_ja": "い形容詞",
   "definition_ja": "{技術|ぎじゅつ}が{高|たか}い。{料理人|りょうりにん}や{職人|しょくにん}、{医者|いしゃ}などをほめるときに{使|つか}う。",
-  "english": "skilled; skillful; skilful",
+  "english": "skilled; skillful",
   "examples": [
    {
     "ja": "あの{店|みせ}の{大将|たいしょう}は{本当|ほんとう}に{腕|うで}がいい。",
@@ -890,7 +890,7 @@
   "category": "adj-i",
   "category_ja": "い形容詞",
   "definition_ja": "{自分|じぶん}や{家族|かぞく}のことを{誇|ほこ}らしく{思|おも}う。{子|こ}どもや{部下|ぶか}の{成功|せいこう}などについて{使|つか}う。",
-  "english": "proud; having a prominent nose",
+  "english": "proud",
   "examples": [
    {
     "ja": "{息子|むすこ}が{賞|しょう}をもらって、{私|わたし}も{鼻|はな}が{高|たか}いです。",
@@ -956,7 +956,7 @@
   "category": "expression",
   "category_ja": "表現",
   "definition_ja": "{今|いま}している{作業|さぎょう}を{止|と}められず、{他|ほか}のことができない。{電話|でんわ}や{誘|さそ}いを{断|ことわ}るときの{丁寧|ていねい}な{理由|りゆう}として{使|つか}う。",
-  "english": "unable to leave the work at hand; right in the middle of something; tied up",
+  "english": "tied up; busy at the moment",
   "examples": [
    {
     "ja": "すみません、{今|いま}ちょっと{手|て}が{離|はな}せないので、{後|あと}でかけ{直|なお}します。",
@@ -978,7 +978,7 @@
   "category": "verb-u",
   "category_ja": "動詞（五段）",
   "definition_ja": "{考|かんが}え{方|かた}や{好|この}みが{似|に}ていて、{一緒|いっしょ}にいて{楽|らく}だ。{友達|ともだち}や{同僚|どうりょう}との{関係|かんけい}について{使|つか}う。",
-  "english": "to get along (with someone); to be like-minded; to be congenial",
+  "english": "to get along; to hit it off",
   "examples": [
    {
     "ja": "{彼女|かのじょ}とは{初|はじ}めて{会|あ}ったときから{気|き}が{合|あ}いました。",
@@ -1000,7 +1000,7 @@
   "category": "expression",
   "category_ja": "表現",
   "definition_ja": "{本来|ほんらい}は「{問題|もんだい}ない」という{意味|いみ}だが、{店|みせ}などで{何|なに}かを{勧|すす}められたときに「いりません」とやわらかく{断|ことわ}る{意味|いみ}でもよく{使|つか}う。どちらの{意味|いみ}かは{場面|ばめん}と{言|い}い{方|かた}で{判断|はんだん}する。",
-  "english": "\"Would you like a bag?\" \"Oh, no thanks, I'm fine.\"",
+  "english": "I'm fine; no, thank you",
   "examples": [
    {
     "ja": "「{袋|ふくろ}はご{利用|りよう}ですか。」「あ、{大丈夫|だいじょうぶ}です。」",
@@ -1016,7 +1016,7 @@
    "大",
    "夫"
   ],
-  "source": "original editorial content"
+  "source": "JMdict (EDRDG, CC BY-SA 4.0) + original editorial content"
  },
  {
   "id": "w_18fb1c06da",
@@ -1026,7 +1026,7 @@
   "category": "expression",
   "category_ja": "表現",
   "definition_ja": "「もう{十分|じゅうぶん}です、いりません」と{丁寧|ていねい}に{断|ことわ}る{言葉|ことば}。{冷|つめ}たく{聞|き}こえることもあるので、「ありがとうございます」を{添|そ}えるとよい。「それで{結構|けっこう}です」なら「それでいいです」という{承知|しょうち}の{意味|いみ}になる。",
-  "english": "I'm fine without more tea, thank you.",
+  "english": "no, thank you; that's fine",
   "examples": [
    {
     "ja": "お{茶|ちゃ}のおかわりは{結構|けっこう}です。ありがとうございます。",
@@ -1041,7 +1041,7 @@
    "構",
    "結"
   ],
-  "source": "original editorial content"
+  "source": "JMdict (EDRDG, CC BY-SA 4.0) + original editorial content"
  },
  {
   "id": "w_6075ba2242",
@@ -1051,7 +1051,7 @@
   "category": "expression",
   "category_ja": "表現",
   "definition_ja": "「よい」という{意味|いみ}にも、「いりません」という{断|ことわ}りの{意味|いみ}にもなる。「もういいです」は{怒|いか}りやあきらめに{聞|き}こえることがあるので{注意|ちゅうい}する。{意味|いみ}は{文脈|ぶんみゃく}と{言|い}い{方|かた}で{決|き}まる。",
-  "english": "\"Shall I heat it up for you?\" \"No, that's okay.\"",
+  "english": "no thanks; it's fine; it's good",
   "examples": [
    {
     "ja": "「{温|あたた}めますか。」「いえ、いいです。」",
@@ -1063,7 +1063,7 @@
    "結構です"
   ],
   "kanji": [],
-  "source": "original editorial content"
+  "source": "JMdict (EDRDG, CC BY-SA 4.0) + original editorial content"
  },
  {
   "id": "w_7b2cd3f388",
@@ -1073,7 +1073,7 @@
   "category": "expression",
   "category_ja": "表現",
   "definition_ja": "{初対面|しょたいめん}のあいさつ、{頼|たの}みごと、メールの{最後|さいご}などで、「これから{良|よ}い{関係|かんけい}でいたい」「どうかお{願|ねが}いします」という{気持|きも}ちを{込|こ}める。{英語|えいご}に{一言|ひとこと}では{訳|やく}せない。",
-  "english": "please remember me; please help me; please treat me well",
+  "english": "nice to meet you; please; thanks",
   "examples": [
    {
     "ja": "{資料|しりょう}を{送|おく}りましたので、ご{確認|かくにん}をよろしくお{願|ねが}いします。",
@@ -1096,7 +1096,7 @@
   "category": "expression",
   "category_ja": "表現",
   "definition_ja": "【カジュアル】「よろしくお{願|ねが}いします」の{短|みじか}い{形|かたち}。{友達|ともだち}や{後輩|こうはい}に{頼|たの}むときや、{気軽|きがる}な{自己紹介|じこしょうかい}で{使|つか}う。{目上|めうえ}の{人|ひと}には{使|つか}わない。",
-  "english": "well; properly; suitably",
+  "english": "nice to meet you; please; regards",
   "examples": [
    {
     "ja": "じゃあ、{明日|あした}の{準備|じゅんび}よろしくね。",
@@ -1117,7 +1117,7 @@
   "category": "expression",
   "category_ja": "表現",
   "definition_ja": "{職場|しょくば}で{会|あ}ったときのあいさつや、{仕事|しごと}をしている{人|ひと}へのねぎらいに{使|つか}う。{社内|しゃない}の{人|ひと}なら{上司|じょうし}にも{使|つか}える。{帰|かえ}る{人|ひと}には「お{疲|つか}れさまでした」と{言|い}う。",
-  "english": "Hi, hope your day's going well — I left the meeting materials on your desk.",
+  "english": "thanks for your hard work; hello (at work)",
   "examples": [
    {
     "ja": "お{疲|つか}れさまです。{会議|かいぎ}の{資料|しりょう}、{机|つくえ}に{置|お}いておきました。",
@@ -1130,7 +1130,7 @@
   "kanji": [
    "疲"
   ],
-  "source": "original editorial content"
+  "source": "JMdict (EDRDG, CC BY-SA 4.0) + original editorial content"
  },
  {
   "id": "w_ca529f010a",
@@ -1140,7 +1140,7 @@
   "category": "expression",
   "category_ja": "表現",
   "definition_ja": "{職場|しょくば}などで、まだ{残|のこ}っている{人|ひと}より{先|さき}に{帰|かえ}るときのあいさつ。{言|い}われた{人|ひと}は「お{疲|つか}れさまでした」と{返|かえ}す。",
-  "english": "pardon me for leaving (first)",
+  "english": "excuse me for leaving first",
   "examples": [
    {
     "ja": "{今日|きょう}はこれで、お{先|さき}に{失礼|しつれい}します。",
@@ -1166,7 +1166,7 @@
   "category": "expression",
   "category_ja": "表現",
   "definition_ja": "「すみません」「ありがとうございます」をより{改|あらた}まって{言|い}う{言葉|ことば}。お{客|きゃく}さまや{取引先|とりひきさき}に、{何|なに}かを{頼|たの}むときや、{親切|しんせつ}にお{礼|れい}を{言|い}うときに{使|つか}う。",
-  "english": "I feel honored; you have my sincere gratitude; it's very kind of you",
+  "english": "thank you; excuse me (very polite)",
   "examples": [
    {
     "ja": "{恐|おそ}れ{入|い}りますが、こちらにお{名前|なまえ}をご{記入|きにゅう}いただけますか。",
@@ -1190,7 +1190,7 @@
   "category": "expression",
   "category_ja": "表現",
   "definition_ja": "ほめられたりお{礼|れい}を{言|い}われたりしたときに、「そんなことはありません」と{謙遜|けんそん}して{返|かえ}す{言葉|ことば}。{目上|めうえ}には「とんでもないです」「とんでもございません」。「ひどい、ありえない」という{意味|いみ}もある。",
-  "english": "unthinkable; unexpected; absurd",
+  "english": "not at all; absurd; outrageous",
   "examples": [
    {
     "ja": "「{本当|ほんとう}に{助|たす}かりました。」「いえ、とんでもないです。」",
@@ -1209,7 +1209,7 @@
   "category": "expression",
   "category_ja": "表現",
   "definition_ja": "ビジネスのメールや{電話|でんわ}の{最初|さいしょ}に{言|い}う{決|き}まり{文句|もんく}。{実際|じっさい}に{世話|せわ}をしてもらったかどうかに{関係|かんけい}なく、{社外|しゃがい}の{相手|あいて}に{使|つか}う。",
-  "english": "thank you very much for everything; it has always been a pleasure to work with you",
+  "english": "thank you for your continued support",
   "examples": [
    {
     "ja": "いつもお{世話|せわ}になっております。{青葉|あおば}{商事|しょうじ}の{鈴木|すずき}です。",
@@ -1233,7 +1233,7 @@
   "category": "expression",
   "category_ja": "表現",
   "definition_ja": "{文字|もじ}どおりは「{考|かんが}えます」だが、{商談|しょうだん}や{誘|さそ}いでは、はっきり{言|い}わずに{断|ことわ}るときに{使|つか}われることが{多|おお}い。{相手|あいて}の{表情|ひょうじょう}や{言|い}い{方|かた}と{合|あ}わせて{判断|はんだん}する。",
-  "english": "I'll... give this offer some thought. (Often a polite no.)",
+  "english": "I'll think about it (often a polite no)",
   "examples": [
    {
     "ja": "{今回|こんかい}のお{話|はなし}は、ちょっと{考|かんが}えておきます。",
@@ -1246,7 +1246,7 @@
   "kanji": [
    "考"
   ],
-  "source": "original editorial content"
+  "source": "JMdict (EDRDG, CC BY-SA 4.0) + original editorial content"
  },
  {
   "id": "w_f5eff022d4",
@@ -1256,7 +1256,7 @@
   "category": "expression",
   "category_ja": "表現",
   "definition_ja": "{訪問先|ほうもんさき}でお{茶|ちゃ}などを{出|だ}されそうなときに、「{気|き}を{遣|つか}わないでください」と{丁寧|ていねい}に{言|い}う{言葉|ことば}。",
-  "english": "please don't fuss over me; don't go to any trouble; don't bother",
+  "english": "please don't go to any trouble",
   "examples": [
    {
     "ja": "どうぞお{構|かま}いなく。すぐに{失礼|しつれい}しますので。",
@@ -1279,7 +1279,7 @@
   "category": "expression",
   "category_ja": "表現",
   "definition_ja": "{長|なが}い{間|あいだ}{連絡|れんらく}しなかった{目上|めうえ}の{人|ひと}や{取引先|とりひきさき}に{言|い}う、{改|あらた}まったあいさつ。{友達|ともだち}には「{久|ひさ}しぶり」と{言|い}う。",
-  "english": "Professor, it's been far too long. How have you been?",
+  "english": "it's been a long time (polite)",
   "examples": [
    {
     "ja": "{先生|せんせい}、ご{無沙汰|ぶさた}しております。お{元気|げんき}でしたか。",
@@ -1294,7 +1294,7 @@
    "沙",
    "無"
   ],
-  "source": "original editorial content"
+  "source": "JMdict (EDRDG, CC BY-SA 4.0) + original editorial content"
  },
  {
   "id": "w_d68a04a151",
@@ -1304,7 +1304,7 @@
   "category": "expression",
   "category_ja": "表現",
   "definition_ja": "【カジュアル】{長|なが}く{会|あ}っていなかった{友達|ともだち}に{会|あ}ったときのあいさつ。{丁寧|ていねい}に{言|い}うときは「お{久|ひさ}しぶりです」。",
-  "english": "a long time (since the last time); first in a long time; it's been a long time",
+  "english": "long time no see",
   "examples": [
    {
     "ja": "{久|ひさ}しぶり！{元気|げんき}だった？",
@@ -1349,7 +1349,7 @@
   "category": "expression",
   "category_ja": "表現",
   "definition_ja": "「すみません」よりずっと{丁寧|ていねい}で{重|おも}い{謝罪|しゃざい}の{言葉|ことば}。お{客|きゃく}さまや{取引先|とりひきさき}に{謝|あやま}るときに{使|つか}う。",
-  "english": "I'm sorry; (it's) inexcusable; thank you very much (for help, etc.)",
+  "english": "I'm terribly sorry",
   "examples": [
    {
     "ja": "{大変|たいへん}{申|もう}し{訳|わけ}ございません。すぐにお{取|と}り{替|か}えいたします。",
@@ -1395,7 +1395,7 @@
   "category": "verb-u",
   "category_ja": "動詞（五段）",
   "definition_ja": "「{言|い}う」の{謙譲語|けんじょうご}。{自分|じぶん}や{自分|じぶん}の{側|がわ}の{人|ひと}が{言|い}うことを、{相手|あいて}に{対|たい}してへりくだって{表|あらわ}す。{自己紹介|じこしょうかい}の「〜と{申|もう}します」が{代表的|だいひょうてき}。",
-  "english": "to say; to be called; to do",
+  "english": "to say (humble); to be called (humble)",
   "examples": [
    {
     "ja": "はじめまして、{森|もり}と{申|もう}します。",
@@ -1420,7 +1420,7 @@
   "category": "verb-ru",
   "category_ja": "動詞（一段）",
   "definition_ja": "「{言|い}う」の{謙譲語|けんじょうご}で、「{申|もう}す」より{相手|あいて}をさらに{立|た}てる。お{礼|れい}やお{詫|わ}びを、とても{改|あらた}まって{伝|つた}えるときに{使|つか}う。",
-  "english": "to say; to tell; to state",
+  "english": "to say (humble)",
   "examples": [
    {
     "ja": "{心|こころ}よりお{礼|れい}{申|もう}し{上|あ}げます。",
@@ -1465,7 +1465,7 @@
   "category": "verb-u",
   "category_ja": "動詞（五段）",
   "definition_ja": "「{行|い}く」「{来|く}る」の{謙譲語|けんじょうご}。{自分|じぶん}が{行|い}く・{来|く}ることを、{相手|あいて}に{改|あらた}まって{伝|つた}えるときに{使|つか}う。{駅|えき}の「{電車|でんしゃ}が{参|まい}ります」のように、{丁寧|ていねい}に{言|い}うだけの{使|つか}い{方|かた}もある。",
-  "english": "to go; to come; to lose",
+  "english": "to go; to come (humble)",
   "examples": [
    {
     "ja": "{明日|あした}{十時|じゅうじ}に{御社|おんしゃ}へ{参|まい}ります。",
@@ -1603,7 +1603,7 @@
   "category": "expression",
   "category_ja": "表現",
   "definition_ja": "「{知|し}っている」の{尊敬語|そんけいご}。「ご{存|ぞん}じですか」の{形|かたち}で、{目上|めうえ}の{人|ひと}に{知|し}っているかどうかを{丁寧|ていねい}に{聞|き}く。",
-  "english": "knowing; being aware (of); (an) acquaintance",
+  "english": "knowing (honorific)",
   "examples": [
    {
     "ja": "この{近|ちか}くに{郵便局|ゆうびんきょく}があるか、ご{存|ぞん}じですか。",
@@ -1626,7 +1626,7 @@
   "category": "adverb",
   "category_ja": "副詞",
   "definition_ja": "{外国語|がいこくご}などをすらすらと{上手|じょうず}に{話|はな}す{様子|ようす}。よくしゃべりすぎる{様子|ようす}や、{紙|かみ}などが{薄|うす}い{様子|ようす}も{表|あらわ}す。",
-  "english": "fluently (speaking a foreign language); incessantly (speaking); glibly",
+  "english": "fluently; glibly; flimsy",
   "examples": [
    {
     "ja": "{彼女|かのじょ}は{英語|えいご}も{中国語|ちゅうごくご}もぺらぺらです。",
@@ -1645,7 +1645,7 @@
   "category": "adverb",
   "category_ja": "副詞",
   "definition_ja": "{思|おも}いどおりにならず、{落|お}ち{着|つ}かない{怒|いか}りを{感|かん}じる{様子|ようす}。「いらいらする」の{形|かたち}でよく{使|つか}う。",
-  "english": "to get irritated; to get annoyed; to be on the edge",
+  "english": "irritated; frustrated",
   "examples": [
    {
     "ja": "{電車|でんしゃ}が{全然|ぜんぜん}{動|うご}かなくて、いらいらしました。",
@@ -1666,7 +1666,7 @@
   "category": "adverb",
   "category_ja": "副詞",
   "definition_ja": "{楽|たの}しいことを{期待|きたい}して、{胸|むね}がはずむ{様子|ようす}。",
-  "english": "to be excited; to be nervous; to be thrilled",
+  "english": "excited; thrilled",
   "examples": [
    {
     "ja": "{明日|あした}から{旅行|りょこう}なので、わくわくしています。",
@@ -1706,7 +1706,7 @@
   "category": "adverb",
   "category_ja": "副詞",
   "definition_ja": "{緊張|きんちょう}や{不安|ふあん}、{恋|こい}などで{心臓|しんぞう}が{速|はや}く{打|う}つ{様子|ようす}。",
-  "english": "thump-thump; bang-bang; pit-a-pat",
+  "english": "heart pounding; nervous",
   "examples": [
    {
     "ja": "{面接|めんせつ}の{前|まえ}は、いつもどきどきします。",
@@ -1727,7 +1727,7 @@
   "category": "adverb",
   "category_ja": "副詞",
   "definition_ja": "{忙|いそが}しくて{落|お}ち{着|つ}かない{様子|ようす}。{仕事|しごと}で「{今週|こんしゅう}はばたばたしていて」と、{忙|いそが}しさをやわらかく{伝|つた}えるときによく{使|つか}う。",
-  "english": "flapping; rattling; fluttering",
+  "english": "hectic; busy; flapping",
   "examples": [
    {
     "ja": "{年度末|ねんどまつ}でばたばたしていて、お{返事|へんじ}が{遅|おそ}くなりました。",
@@ -1746,7 +1746,7 @@
   "category": "adverb",
   "category_ja": "副詞",
   "definition_ja": "【カジュアル】{少|すこ}しずつ、ゆっくりと{物事|ものごと}を{始|はじ}めたり{進|すす}めたりする{様子|ようす}。「{調子|ちょうし}はどう？」に「ぼちぼちです」と{答|こた}えると「まあまあ」の{意味|いみ}になる。",
-  "english": "leisurely; slowly; gradually",
+  "english": "little by little; soon; so-so",
   "examples": [
    {
     "ja": "そろそろ{時間|じかん}だし、ぼちぼち{帰|かえ}ろうか。",
@@ -1767,7 +1767,7 @@
   "category": "adverb",
   "category_ja": "副詞",
   "definition_ja": "{急|いそ}がず、{気持|きも}ちも{体|からだ}もゆったりしている{様子|ようす}。",
-  "english": "at leisure; in a relaxed manner; in a carefree manner",
+  "english": "relaxed; leisurely; carefree",
   "examples": [
    {
     "ja": "{休|やす}みの{日|ひ}は、{家|いえ}でのんびり{過|す}ごしたいです。",
@@ -1807,7 +1807,7 @@
   "category": "adverb",
   "category_ja": "副詞",
   "definition_ja": "{余計|よけい}なものがなくなって、{気持|きも}ちや{見|み}た{目|め}がさわやかになる{様子|ようす}。",
-  "english": "refreshingly; with a feeling of relief; pleasantly",
+  "english": "refreshed; neat; clear",
   "examples": [
    {
     "ja": "{部屋|へや}を{片付|かたづ}けたら、{気分|きぶん}もすっきりしました。",
@@ -1828,7 +1828,7 @@
   "category": "adverb",
   "category_ja": "副詞",
   "definition_ja": "{気持|きも}ちがはっきりせず、すっきりしない{様子|ようす}。{言|い}いたいことが{言|い}えなかったときなどに{使|つか}う。",
-  "english": "hazy; misty; foggy",
+  "english": "uneasy; unsettled; hazy",
   "examples": [
    {
     "ja": "{理由|りゆう}を{聞|き}けなかったので、ずっともやもやしています。",
@@ -1849,7 +1849,7 @@
   "category": "adverb",
   "category_ja": "副詞",
   "definition_ja": "{思|おも}いがけず、{偶然|ぐうぜん}{人|ひと}に{会|あ}う{様子|ようす}。「ばったり{会|あ}う」の{形|かたち}でよく{使|つか}う。",
-  "english": "with a clash; with a thud; with a bang",
+  "english": "unexpectedly (meet); with a thud",
   "examples": [
    {
     "ja": "{駅|えき}で{昔|むかし}の{同級生|どうきゅうせい}にばったり{会|あ}いました。",

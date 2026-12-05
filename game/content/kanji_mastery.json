@@ -506,7 +506,9 @@
   "strokes": 15,
   "freq": 1989,
   "level": "MASTERY",
-  "words": []
+  "words": [
+   "w_d99e4e6095"
+  ]
  },
  {
   "kanji": "汎",
@@ -548,7 +550,9 @@
   "strokes": 11,
   "freq": 2015,
   "level": "MASTERY",
-  "words": []
+  "words": [
+   "w_8c71c2b118"
+  ]
  },
  {
   "kanji": "謎",
@@ -587,7 +591,9 @@
   "strokes": 4,
   "freq": 2025,
   "level": "MASTERY",
-  "words": []
+  "words": [
+   "w_f1f764c243"
+  ]
  },
  {
   "kanji": "鍵",
@@ -701,7 +707,9 @@
   "strokes": 11,
   "freq": 2097,
   "level": "MASTERY",
-  "words": []
+  "words": [
+   "w_7911769b71"
+  ]
  },
  {
   "kanji": "膳",
@@ -908,7 +916,9 @@
   "strokes": 15,
   "freq": 2170,
   "level": "MASTERY",
-  "words": []
+  "words": [
+   "w_343c9a98a6"
+  ]
  },
  {
   "kanji": "堆",
@@ -1092,7 +1102,9 @@
   "strokes": 14,
   "freq": 2277,
   "level": "MASTERY",
-  "words": []
+  "words": [
+   "w_001c79fb42"
+  ]
  },
  {
   "kanji": "脊",
@@ -1169,7 +1181,10 @@
   "strokes": 15,
   "freq": 2320,
   "level": "MASTERY",
-  "words": []
+  "words": [
+   "w_3eef7de2ab",
+   "w_533852f674"
+  ]
  },
  {
   "kanji": "恣",
@@ -1204,7 +1219,9 @@
   "strokes": 16,
   "freq": 2331,
   "level": "MASTERY",
-  "words": []
+  "words": [
+   "w_d092695526"
+  ]
  },
  {
   "kanji": "戴",
@@ -1292,7 +1309,9 @@
   "strokes": 15,
   "freq": 2372,
   "level": "MASTERY",
-  "words": []
+  "words": [
+   "w_b980bcff73"
+  ]
  },
  {
   "kanji": "蹴",
@@ -1309,7 +1328,9 @@
   "strokes": 19,
   "freq": 2377,
   "level": "MASTERY",
-  "words": []
+  "words": [
+   "w_240ae88af7"
+  ]
  },
  {
   "kanji": "訃",
@@ -1349,7 +1370,9 @@
   "strokes": 13,
   "freq": 2388,
   "level": "MASTERY",
-  "words": []
+  "words": [
+   "w_5b9080cea0"
+  ]
  },
  {
   "kanji": "畏",
@@ -1389,7 +1412,8 @@
   "freq": 2390,
   "level": "MASTERY",
   "words": [
-   "w_8d88c1b120"
+   "w_8d88c1b120",
+   "w_2ebbbdef18"
   ]
  },
  {
@@ -1532,7 +1556,9 @@
   "strokes": 15,
   "freq": 2467,
   "level": "MASTERY",
-  "words": []
+  "words": [
+   "w_f4bb7c2e83"
+  ]
  },
  {
   "kanji": "乞",
@@ -1572,7 +1598,9 @@
   "strokes": 13,
   "freq": 2480,
   "level": "MASTERY",
-  "words": []
+  "words": [
+   "w_3f10d01771"
+  ]
  },
  {
   "kanji": "蔑",
@@ -1594,7 +1622,9 @@
   "strokes": 14,
   "freq": 2483,
   "level": "MASTERY",
-  "words": []
+  "words": [
+   "w_ab88311a2c"
+  ]
  },
  {
   "kanji": "侶",
@@ -1807,7 +1837,9 @@
   "strokes": 15,
   "freq": null,
   "level": "MASTERY",
-  "words": []
+  "words": [
+   "w_66486480c2"
+  ]
  },
  {
   "kanji": "塞",
@@ -1874,7 +1906,9 @@
   "strokes": 8,
   "freq": null,
   "level": "MASTERY",
-  "words": []
+  "words": [
+   "w_832576b064"
+  ]
  },
  {
   "kanji": "宛",
@@ -1895,7 +1929,9 @@
   "strokes": 8,
   "freq": null,
   "level": "MASTERY",
-  "words": []
+  "words": [
+   "w_60ff8ae4fb"
+  ]
  },
  {
   "kanji": "崖",
@@ -1982,7 +2018,9 @@
   "strokes": 13,
   "freq": null,
   "level": "MASTERY",
-  "words": []
+  "words": [
+   "w_ab120ae6d0"
+  ]
  },
  {
   "kanji": "慄",
@@ -2342,7 +2380,9 @@
   "strokes": 13,
   "freq": null,
   "level": "MASTERY",
-  "words": []
+  "words": [
+   "w_2fa8d68ef2"
+  ]
  },
  {
   "kanji": "潰",
@@ -2365,7 +2405,8 @@
   "freq": null,
   "level": "MASTERY",
   "words": [
-   "w_38c5b424c2"
+   "w_38c5b424c2",
+   "w_7257059d76"
   ]
  },
  {
@@ -2545,7 +2586,8 @@
   "freq": null,
   "level": "MASTERY",
   "words": [
-   "w_cb74172d6f"
+   "w_cb74172d6f",
+   "w_906afe39d0"
   ]
  },
  {
@@ -2563,7 +2605,9 @@
   "strokes": 7,
   "freq": null,
   "level": "MASTERY",
-  "words": []
+  "words": [
+   "w_2bc6ac4d7b"
+  ]
  },
  {
   "kanji": "腺",
@@ -2985,7 +3029,8 @@
   "freq": null,
   "level": "MASTERY",
   "words": [
-   "w_2d27383bf3"
+   "w_2d27383bf3",
+   "w_510085e7d1"
   ]
  },
  {
@@ -3023,7 +3068,9 @@
   "strokes": 18,
   "freq": null,
   "level": "MASTERY",
-  "words": []
+  "words": [
+   "w_b7244d26f9"
+  ]
  },
  {
   "kanji": "骸",

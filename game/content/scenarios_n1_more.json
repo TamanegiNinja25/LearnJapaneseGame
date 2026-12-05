@@ -1,0 +1,474 @@
+[
+ {
+  "id": "n1_sc_m_negotiation",
+  "level": "N1",
+  "register": "business",
+  "title_ja": "{納期|のうき}の{交渉|こうしょう}",
+  "title_en": "Negotiating a delivery deadline with a client",
+  "location": "{会社|かいしゃ}",
+  "turns": [
+   {
+    "speaker": "{取引先|とりひきさき}の{部長|ぶちょう}",
+    "line_ja": "{例|れい}の{件|けん}ですが、{納期|のうき}を{一週間|いっしゅうかん}{早|はや}めていただくことはできませんか。",
+    "line_en": "About that matter: could you possibly bring the delivery date forward by a week?",
+    "options": [
+     {
+      "ja": "{大変|たいへん}{恐縮|きょうしゅく}ですが、{現在|げんざい}の{体制|たいせい}では{一週間|いっしゅうかん}の{前倒|まえだお}しは{難|むずか}しい{状況|じょうきょう}でございます。",
+      "en": "I'm very sorry, but with our current setup, moving it forward a week would be difficult.",
+      "verdict": "correct",
+      "register": "business",
+      "feedback_ja": "「{大変|たいへん}{恐縮|きょうしゅく}ですが」と{前置|まえお}きし、{断|ことわ}る{理由|りゆう}を{丁寧|ていねい}に{伝|つた}えています。",
+      "feedback_en": "You soften the refusal with 大変恐縮ですが and give the reason politely."
+     },
+     {
+      "ja": "{無理|むり}です。{一週間|いっしゅうかん}も{早|はや}めるなんて{考|かんが}えられません。",
+      "en": "That's impossible. Moving it up a whole week is unthinkable.",
+      "verdict": "unnatural",
+      "register": "polite",
+      "feedback_ja": "{文法|ぶんぽう}は{正|ただ}しいですが、{取引先|とりひきさき}に{対|たい}してあまりにも{直接的|ちょくせつてき}で、{関係|かんけい}を{損|そこ}ないます。",
+      "feedback_en": "Grammatical, but far too blunt for a client; it could damage the relationship."
+     },
+     {
+      "ja": "{大変|たいへん}{恐縮|きょうしゅく}ですが、{一週間|いっしゅうかん}の{前倒|まえだお}しは{難|むずか}しいとおっしゃいます。",
+      "en": "I'm very sorry, but (we) honorably say that moving it forward a week is difficult.",
+      "verdict": "wrong",
+      "register": "business",
+      "feedback_ja": "「おっしゃる」は{相手|あいて}の{動作|どうさ}に{使|つか}う{尊敬語|そんけいご}です。{自分|じぶん}{側|がわ}の{判断|はんだん}には{使|つか}えません。",
+      "feedback_en": "おっしゃる is respectful language for the other party; it can't describe your own side's judgement."
+     }
+    ],
+    "typed": [
+     "大変恐縮ですが、一週間の前倒しは難しい状況でございます",
+     "たいへんきょうしゅくですが、いっしゅうかんのまえだおしはむずかしいじょうきょうでございます",
+     "申し訳ございませんが、一週間早めるのは難しいです"
+    ]
+   },
+   {
+    "speaker": "{取引先|とりひきさき}の{部長|ぶちょう}",
+    "line_ja": "そうですか。では、{一部|いちぶ}だけでも{先|さき}に{納品|のうひん}していただけないでしょうか。",
+    "line_en": "I see. Then could you at least deliver part of the order ahead of time?",
+    "options": [
+     {
+      "ja": "{一部|いちぶ}だけでしたら、{対応|たいおう}できるかもしれないです。",
+      "en": "If it's just part, we might be able to deal with it.",
+      "verdict": "unnatural",
+      "register": "polite",
+      "feedback_ja": "{内容|ないよう}は{悪|わる}くありませんが、「かもしれないです」はくだけていて、{交渉|こうしょう}の{場|ば}では{頼|たよ}りなく{聞|き}こえます。",
+      "feedback_en": "The content is fine, but かもしれないです sounds casual and unreliable in a negotiation."
+     },
+     {
+      "ja": "{一部|いちぶ}でしたら{対応|たいおう}{可能|かのう}かと{存|ぞん}じます。{社内|しゃない}で{確認|かくにん}のうえ、{本日中|ほんじつちゅう}にご{連絡|れんらく}いたします。",
+      "en": "If it's only part, I believe we can manage it. I'll confirm internally and get back to you today.",
+      "verdict": "correct",
+      "register": "business",
+      "feedback_ja": "「〜かと{存|ぞん}じます」で{控|ひか}えめに{答|こた}え、{次|つぎ}の{行動|こうどう}と{期限|きげん}を{示|しめ}しています。",
+      "feedback_en": "かと存じます answers modestly, and you state the next step and a deadline."
+     },
+     {
+      "ja": "{一部|いちぶ}でしたら{対応|たいおう}{可能|かのう}かと{存|ぞん}じます。{社内|しゃない}で{確認|かくにん}のうえ、{本日中|ほんじつちゅう}にご{連絡|れんらく}なさいます。",
+      "en": "If it's only part, I believe we can manage it. (I) will honorably contact you today after checking.",
+      "verdict": "wrong",
+      "register": "business",
+      "feedback_ja": "「なさいます」は{尊敬語|そんけいご}です。{自分|じぶん}が{連絡|れんらく}するときは「ご{連絡|れんらく}いたします」と{謙譲語|けんじょうご}を{使|つか}います。",
+      "feedback_en": "なさいます is respectful; for your own action use the humble ご連絡いたします."
+     }
+    ],
+    "typed": [
+     "一部でしたら対応可能かと存じます",
+     "いちぶでしたらたいおうかのうかとぞんじます",
+     "社内で確認のうえ、本日中にご連絡いたします"
+    ]
+   },
+   {
+    "speaker": "{取引先|とりひきさき}の{部長|ぶちょう}",
+    "line_ja": "{助|たす}かります。では、ご{連絡|れんらく}をお{待|ま}ちしています。",
+    "line_en": "That's a great help. I'll wait to hear from you, then.",
+    "options": [
+     {
+      "ja": "かしこまりました。ご{無理|むり}を{申|もう}し{上|あ}げて{恐縮|きょうしゅく}ですが、よろしくお{願|ねが}いいたします。",
+      "en": "Certainly. I'm sorry to have asked something unreasonable of you, but thank you.",
+      "verdict": "wrong",
+      "register": "business",
+      "feedback_ja": "{無理|むり}を{言|い}ったのは{相手|あいて}です。{自分|じぶん}が「ご{無理|むり}を{申|もう}し{上|あ}げて」と{言|い}うのは{立場|たちば}が{逆|ぎゃく}です。",
+      "feedback_en": "It was the client who made the difficult request; saying you imposed on them reverses the roles."
+     },
+     {
+      "ja": "かしこまりました。{今後|こんご}ともどうぞよろしくお{願|ねが}いいたします。",
+      "en": "Certainly. We look forward to continuing to work with you.",
+      "verdict": "correct",
+      "register": "business",
+      "feedback_ja": "{了解|りょうかい}を「かしこまりました」で{伝|つた}え、{今後|こんご}の{関係|かんけい}につなげる{締|し}めくくりです。",
+      "feedback_en": "かしこまりました acknowledges, and the closing looks ahead to the ongoing relationship."
+     },
+     {
+      "ja": "オッケーです。じゃ、また{連絡|れんらく}しますね。",
+      "en": "Okay. I'll be in touch again, then.",
+      "verdict": "unnatural",
+      "register": "casual",
+      "feedback_ja": "{意味|いみ}は{通|つう}じますが、{取引先|とりひきさき}の{部長|ぶちょう}に{対|たい}してくだけすぎています。",
+      "feedback_en": "Understandable, but much too casual for a client's department head."
+     }
+    ],
+    "typed": [
+     "かしこまりました。今後ともどうぞよろしくお願いいたします",
+     "かしこまりました",
+     "今後ともよろしくお願いいたします"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "n1_sc_m_visit",
+  "level": "N1",
+  "register": "respectful",
+  "title_ja": "{恩師|おんし}のお{宅|たく}を{訪|たず}ねる",
+  "title_en": "Visiting your former teacher at home",
+  "location": "{自宅|じたく}",
+  "turns": [
+   {
+    "speaker": "{恩師|おんし}",
+    "line_ja": "やあ、よく{来|き}てくれたね。さあ、{上|あ}がって。",
+    "line_en": "Ah, how good of you to come. Come on in.",
+    "options": [
+     {
+      "ja": "ご{無沙汰|ぶさた}しております。お{言葉|ことば}に{甘|あま}えて、お{邪魔|じゃま}いたします。",
+      "en": "It's been far too long. Thank you, I'll come in.",
+      "verdict": "correct",
+      "register": "respectful",
+      "feedback_ja": "{久|ひさ}しぶりの{挨拶|あいさつ}と、{家|いえ}に{入|はい}るときの{決|き}まった{言葉|ことば}を、{謙譲語|けんじょうご}で{言|い}えています。",
+      "feedback_en": "A proper greeting after a long absence and the set phrase for entering, both in humble language."
+     },
+     {
+      "ja": "{久|ひさ}しぶり！じゃあ、{入|はい}るね。",
+      "en": "Long time no see! I'll come in, then.",
+      "verdict": "unnatural",
+      "register": "casual",
+      "feedback_ja": "{親|した}しくても、{恩師|おんし}に{対|たい}してはくだけすぎています。",
+      "feedback_en": "Even if you're close, this is too casual for a former teacher."
+     },
+     {
+      "ja": "ご{無沙汰|ぶさた}しております。お{言葉|ことば}に{甘|あま}えて、お{邪魔|じゃま}なさいます。",
+      "en": "It's been far too long. (I) will honorably intrude.",
+      "verdict": "wrong",
+      "register": "respectful",
+      "feedback_ja": "「なさる」は{尊敬語|そんけいご}です。{自分|じぶん}の{動作|どうさ}には「いたします」を{使|つか}います。",
+      "feedback_en": "なさる is respectful; use いたします for your own action."
+     }
+    ],
+    "typed": [
+     "ご無沙汰しております。お邪魔いたします",
+     "ごぶさたしております。おじゃまいたします",
+     "お言葉に甘えて、お邪魔いたします"
+    ]
+   },
+   {
+    "speaker": "{恩師|おんし}",
+    "line_ja": "わざわざお{土産|みやげ}まで{持|も}ってきてくれたのかい。",
+    "line_en": "You even brought a gift? You shouldn't have.",
+    "options": [
+     {
+      "ja": "つまらないものですが、どうぞ{召|め}し{上|あ}がってください。",
+      "en": "It's only something small, but please enjoy it.",
+      "verdict": "correct",
+      "register": "respectful",
+      "feedback_ja": "{贈|おく}り{物|もの}を{渡|わた}すときの{謙遜|けんそん}の{表現|ひょうげん}と、{尊敬語|そんけいご}「{召|め}し{上|あ}がる」が{正|ただ}しく{使|つか}えています。",
+      "feedback_en": "A modest phrase for handing over a gift, plus the correct respectful 召し上がる."
+     },
+     {
+      "ja": "つまらないものですが、どうぞいただいてください。",
+      "en": "It's only something small, but please humbly receive it.",
+      "verdict": "wrong",
+      "register": "respectful",
+      "feedback_ja": "「いただく」は{謙譲語|けんじょうご}なので、{先生|せんせい}の{動作|どうさ}には{使|つか}えません。「{召|め}し{上|あ}がってください」が{正|ただ}しいです。",
+      "feedback_en": "いただく is humble and can't describe the teacher's action; say 召し上がってください."
+     },
+     {
+      "ja": "{駅前|えきまえ}で{一番|いちばん}{高|たか}いお{菓子|かし}を{買|か}ってきました。",
+      "en": "I bought the most expensive sweets in front of the station.",
+      "verdict": "unnatural",
+      "register": "polite",
+      "feedback_ja": "{文法|ぶんぽう}は{正|ただ}しいですが、{値段|ねだん}を{強調|きょうちょう}するのは{贈|おく}り{物|もの}のマナーとして{不自然|ふしぜん}です。",
+      "feedback_en": "Grammatical, but stressing the price is poor gift etiquette."
+     }
+    ],
+    "typed": [
+     "つまらないものですが、どうぞ召し上がってください",
+     "つまらないものですが、どうぞめしあがってください",
+     "ほんの気持ちですが、どうぞ"
+    ]
+   },
+   {
+    "speaker": "{恩師|おんし}",
+    "line_ja": "{最近|さいきん}、{仕事|しごと}のほうはどうだい。",
+    "line_en": "So how's work going these days?",
+    "options": [
+     {
+      "ja": "おかげさまで、{何|なん}とかやっております。{先生|せんせい}に{教|おし}えていただいたことが、{今|いま}も{役|やく}に{立|た}っております。",
+      "en": "Thanks to you, I'm managing. What you taught me still helps me today.",
+      "verdict": "correct",
+      "register": "respectful",
+      "feedback_ja": "「おかげさまで」「{教|おし}えていただいた」で、{感謝|かんしゃ}の{気持|きも}ちを{上手|じょうず}に{伝|つた}えています。",
+      "feedback_en": "おかげさまで and 教えていただいた convey your gratitude well."
+     },
+     {
+      "ja": "おかげさまで、{何|なん}とかやっております。{先生|せんせい}に{教|おし}えてさしあげたことが、{今|いま}も{役|やく}に{立|た}っております。",
+      "en": "Thanks to you, I'm managing. What I kindly taught you still helps me today.",
+      "verdict": "wrong",
+      "register": "respectful",
+      "feedback_ja": "「{教|おし}えてさしあげた」だと、{自分|じぶん}が{先生|せんせい}に{教|おし}えたことになります。{教|おし}えてもらったのは{自分|じぶん}です。",
+      "feedback_en": "教えてさしあげた means you taught the teacher; it was the other way round."
+     },
+     {
+      "ja": "まあ、ぼちぼちっすね。",
+      "en": "Eh, so-so, you know.",
+      "verdict": "unnatural",
+      "register": "casual",
+      "feedback_ja": "「〜っす」はくだけた{若者|わかもの}{言葉|ことば}で、{恩師|おんし}との{会話|かいわ}にはふさわしくありません。",
+      "feedback_en": "〜っす is slangy and unsuitable when talking to your former teacher."
+     }
+    ],
+    "typed": [
+     "おかげさまで、何とかやっております",
+     "おかげさまで、なんとかやっております",
+     "先生に教えていただいたことが、今も役に立っております"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "n1_sc_m_archive",
+  "level": "N1",
+  "register": "polite",
+  "title_ja": "{貴重書|きちょうしょ}の{閲覧|えつらん}を{申|もう}し{込|こ}む",
+  "title_en": "Requesting access to rare materials",
+  "location": "{図書館|としょかん}",
+  "turns": [
+   {
+    "speaker": "{司書|ししょ}",
+    "line_ja": "こんにちは。{何|なに}かお{探|さが}しですか。",
+    "line_en": "Hello. Are you looking for something?",
+    "options": [
+     {
+      "ja": "{江戸|えど}{時代|じだい}の{古地図|こちず}を{拝見|はいけん}したいのですが、{閲覧|えつらん}はできますでしょうか。",
+      "en": "I'd like to see some Edo-period maps; would it be possible to view them?",
+      "verdict": "correct",
+      "register": "polite",
+      "feedback_ja": "「{拝見|はいけん}したい」と{謙譲語|けんじょうご}で{希望|きぼう}を{伝|つた}え、「できますでしょうか」と{丁寧|ていねい}に{尋|たず}ねています。",
+      "feedback_en": "You state your wish humbly with 拝見したい and ask politely with できますでしょうか."
+     },
+     {
+      "ja": "{江戸|えど}{時代|じだい}の{古地図|こちず}を{拝見|はいけん}になりたいのですが。",
+      "en": "I'd like to (respectfully) look at Edo-period maps.",
+      "verdict": "wrong",
+      "register": "polite",
+      "feedback_ja": "「{拝見|はいけん}」は{謙譲語|けんじょうご}なので、「お〜になる」の{尊敬|そんけい}の{形|かたち}にはできません。",
+      "feedback_en": "拝見 is humble; it can't be put into the respectful お〜になる pattern."
+     },
+     {
+      "ja": "{古|ふる}い{地図|ちず}、{見|み}せて。",
+      "en": "Show me the old maps.",
+      "verdict": "unnatural",
+      "register": "casual",
+      "feedback_ja": "{初対面|しょたいめん}の{職員|しょくいん}への{依頼|いらい}としては{命令的|めいれいてき}で{失礼|しつれい}です。",
+      "feedback_en": "Too commanding and rude as a request to staff you've just met."
+     }
+    ],
+    "typed": [
+     "江戸時代の古地図を拝見したいのですが",
+     "えどじだいのこちずをはいけんしたいのですが",
+     "古地図の閲覧はできますでしょうか"
+    ]
+   },
+   {
+    "speaker": "{司書|ししょ}",
+    "line_ja": "{貴重書|きちょうしょ}ですので、{事前|じぜん}の{申請|しんせい}が{必要|ひつよう}になります。",
+    "line_en": "They're rare items, so you need to apply in advance.",
+    "options": [
+     {
+      "ja": "{承知|しょうち}いたしました。{申請|しんせい}にはどのような{書類|しょるい}が{必要|ひつよう}でしょうか。",
+      "en": "Understood. What documents are required for the application?",
+      "verdict": "correct",
+      "register": "polite",
+      "feedback_ja": "{了解|りょうかい}を{示|しめ}し、{次|つぎ}に{必要|ひつよう}なことを{具体的|ぐたいてき}に{尋|たず}ねています。",
+      "feedback_en": "You acknowledge, then ask specifically about the next step."
+     },
+     {
+      "ja": "えー、{面倒|めんどう}くさいですね。",
+      "en": "Ugh, what a hassle.",
+      "verdict": "unnatural",
+      "register": "polite",
+      "feedback_ja": "{気持|きも}ちはわかりますが、{規則|きそく}を{説明|せつめい}した{相手|あいて}に{不満|ふまん}をぶつけるのは{大人|おとな}げない{対応|たいおう}です。",
+      "feedback_en": "Understandable, but complaining to someone explaining the rules is childish."
+     },
+     {
+      "ja": "{承知|しょうち}いたしました。{申請|しんせい}にはどのような{書類|しょるい}がご{必要|ひつよう}でございますか。",
+      "en": "Understood. What documents does (the application) honorably need?",
+      "verdict": "wrong",
+      "register": "polite",
+      "feedback_ja": "「ご{必要|ひつよう}」は{相手|あいて}が{必要|ひつよう}とする{場合|ばあい}の{尊敬|そんけい}です。{自分|じぶん}が{出|だ}す{書類|しょるい}について{聞|き}くので「{必要|ひつよう}でしょうか」が{正|ただ}しいです。",
+      "feedback_en": "ご必要 honors the listener's needs; here you're asking what you must submit, so 必要でしょうか."
+     }
+    ],
+    "typed": [
+     "承知いたしました。申請にはどのような書類が必要でしょうか",
+     "しょうちいたしました",
+     "申請にはどんな書類が必要ですか"
+    ]
+   },
+   {
+    "speaker": "{司書|ししょ}",
+    "line_ja": "こちらの{用紙|ようし}に{記入|きにゅう}して、{身分証|みぶんしょう}と{一緒|いっしょ}にご{提出|ていしゅつ}ください。",
+    "line_en": "Fill in this form and submit it with your ID.",
+    "options": [
+     {
+      "ja": "わかりました。じゃ、{書|か}いとく。",
+      "en": "Got it. I'll fill it out, then.",
+      "verdict": "unnatural",
+      "register": "casual",
+      "feedback_ja": "{前|まえ}の{発言|はつげん}までの{丁寧|ていねい}さと{合|あ}わず、{急|きゅう}にくだけた{話|はな}し{方|かた}になっています。",
+      "feedback_en": "It suddenly drops into casual speech, out of keeping with the politeness so far."
+     },
+     {
+      "ja": "かしこまりました。{記入|きにゅう}いたしましたら、{身分証|みぶんしょう}と{一緒|いっしょ}にお{持|も}ちします。",
+      "en": "Certainly. Once I've filled it in, I'll bring it with my ID.",
+      "verdict": "correct",
+      "register": "polite",
+      "feedback_ja": "「いたします」「お{持|も}ちします」と{謙譲語|けんじょうご}で{自分|じぶん}の{動作|どうさ}を{述|の}べています。",
+      "feedback_en": "You describe your own actions humbly with いたします and お持ちします."
+     },
+     {
+      "ja": "かしこまりました。{記入|きにゅう}いたしましたら、{身分証|みぶんしょう}と{一緒|いっしょ}にお{持|も}ちになります。",
+      "en": "Certainly. Once filled in, (I) will honorably bring it with my ID.",
+      "verdict": "wrong",
+      "register": "polite",
+      "feedback_ja": "「お{持|も}ちになる」は{尊敬語|そんけいご}で、{自分|じぶん}の{動作|どうさ}には{使|つか}えません。",
+      "feedback_en": "お持ちになる is respectful and can't be used for your own action."
+     }
+    ],
+    "typed": [
+     "かしこまりました。記入いたしましたら、身分証と一緒にお持ちします",
+     "かしこまりました",
+     "記入して身分証と一緒に提出します"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "n1_sc_m_complaint",
+  "level": "N1",
+  "register": "business",
+  "title_ja": "お{客様|きゃくさま}の{苦情|くじょう}に{対応|たいおう}する",
+  "title_en": "Handling a customer complaint as the manager",
+  "location": "レストラン",
+  "turns": [
+   {
+    "speaker": "お{客様|きゃくさま}",
+    "line_ja": "{予約|よやく}していたのに、{三十分|さんじっぷん}も{待|ま}たされたんですよ。",
+    "line_en": "I had a reservation, and I was kept waiting thirty minutes!",
+    "options": [
+     {
+      "ja": "お{待|ま}たせしてしまい、{誠|まこと}に{申|もう}し{訳|わけ}ございませんでした。",
+      "en": "We are truly sorry to have kept you waiting.",
+      "verdict": "correct",
+      "register": "business",
+      "feedback_ja": "まず{相手|あいて}の{不満|ふまん}を{受|う}け{止|と}め、「{誠|まこと}に{申|もう}し{訳|わけ}ございません」と{深|ふか}く{謝|あやま}っています。",
+      "feedback_en": "You first accept the complaint and apologise deeply with 誠に申し訳ございません."
+     },
+     {
+      "ja": "{今日|きょう}は{混|こ}んでいたので、{仕方|しかた}がなかったんです。",
+      "en": "It was busy today, so it couldn't be helped.",
+      "verdict": "unnatural",
+      "register": "polite",
+      "feedback_ja": "{事情|じじょう}の{説明|せつめい}より{先|さき}に{謝罪|しゃざい}が{必要|ひつよう}です。{言|い}い{訳|わけ}に{聞|き}こえて、{相手|あいて}をさらに{怒|おこ}らせます。",
+      "feedback_en": "An apology must come before explanations; this sounds like an excuse and will anger the customer more."
+     },
+     {
+      "ja": "お{待|ま}ちになってしまい、{誠|まこと}に{申|もう}し{訳|わけ}ございませんでした。",
+      "en": "We are truly sorry that you honorably ended up waiting.",
+      "verdict": "wrong",
+      "register": "business",
+      "feedback_ja": "「お{待|ま}ちになる」だと、お{客様|きゃくさま}が{自分|じぶん}から{待|ま}ったことになります。{待|ま}たせたのは{店|みせ}なので「お{待|ま}たせして」が{正|ただ}しいです。",
+      "feedback_en": "お待ちになる makes it the customer's own doing; the restaurant made them wait, so お待たせして."
+     }
+    ],
+    "typed": [
+     "お待たせしてしまい、誠に申し訳ございませんでした",
+     "おまたせしてしまい、まことにもうしわけございませんでした",
+     "大変お待たせいたしました"
+    ]
+   },
+   {
+    "speaker": "お{客様|きゃくさま}",
+    "line_ja": "{連絡|れんらく}もなかったし、どうなっているんですか。",
+    "line_en": "And nobody told me anything. What's going on?",
+    "options": [
+     {
+      "ja": "{予約|よやく}の{管理|かんり}に{不備|ふび}がございました。{今後|こんご}はこのようなことのないよう{徹底|てってい}いたします。",
+      "en": "There was a flaw in how we managed reservations. We will make sure this never happens again.",
+      "verdict": "correct",
+      "register": "business",
+      "feedback_ja": "{原因|げんいん}を{認|みと}め、{再発|さいはつ}{防止|ぼうし}を{約束|やくそく}する{誠実|せいじつ}な{答|こた}えです。",
+      "feedback_en": "You admit the cause and promise it won't recur: a sincere response."
+     },
+     {
+      "ja": "{予約|よやく}の{管理|かんり}に{不備|ふび}がございました。{今後|こんご}はこのようなことのないよう{徹底|てってい}なさってください。",
+      "en": "There was a flaw in our reservations. Please (you) make sure this doesn't happen again.",
+      "verdict": "wrong",
+      "register": "business",
+      "feedback_ja": "「なさってください」はお{客様|きゃくさま}に{依頼|いらい}する{形|かたち}です。{改善|かいぜん}するのは{店|みせ}{側|がわ}です。",
+      "feedback_en": "なさってください asks the customer to act; it's the restaurant that must improve."
+     },
+     {
+      "ja": "{担当|たんとう}のアルバイトが{新人|しんじん}だったもので…。",
+      "en": "Well, the part-timer in charge was new...",
+      "verdict": "unnatural",
+      "register": "polite",
+      "feedback_ja": "{部下|ぶか}のせいにする{言|い}い{方|かた}は、{責任者|せきにんしゃ}として{不適切|ふてきせつ}です。",
+      "feedback_en": "Blaming a subordinate is inappropriate for the person in charge."
+     }
+    ],
+    "typed": [
+     "予約の管理に不備がございました",
+     "今後はこのようなことのないよう徹底いたします",
+     "こんごはこのようなことのないようてっていいたします"
+    ]
+   },
+   {
+    "speaker": "お{客様|きゃくさま}",
+    "line_ja": "まあ、わかりました。{料理|りょうり}は{早|はや}く{出|だ}してくださいね。",
+    "line_en": "Well, all right. Just get the food out quickly.",
+    "options": [
+     {
+      "ja": "かしこまりました。ただいますぐにお{持|も}ちいたします。",
+      "en": "Certainly. We'll bring it right away.",
+      "verdict": "correct",
+      "register": "business",
+      "feedback_ja": "「ただいますぐに」で{迅速|じんそく}な{対応|たいおう}を{約束|やくそく}し、{謙譲語|けんじょうご}で{答|こた}えています。",
+      "feedback_en": "ただいますぐに promises prompt action, answered in humble language."
+     },
+     {
+      "ja": "はいはい、すぐ{持|も}ってきます。",
+      "en": "Yeah, yeah, I'll bring it right away.",
+      "verdict": "unnatural",
+      "register": "casual",
+      "feedback_ja": "「はいはい」は{面倒|めんどう}がっているように{聞|き}こえ、{苦情|くじょう}{対応|たいおう}では{逆効果|ぎゃくこうか}です。",
+      "feedback_en": "はいはい sounds dismissive and backfires when handling a complaint."
+     },
+     {
+      "ja": "かしこまりました。ただいますぐにお{持|も}ちくださいませ。",
+      "en": "Certainly. Please bring it right away yourself.",
+      "verdict": "wrong",
+      "register": "business",
+      "feedback_ja": "「お{持|も}ちください」はお{客様|きゃくさま}に{持|も}ってもらう{依頼|いらい}になってしまいます。",
+      "feedback_en": "お持ちください asks the customer to bring it."
+     }
+    ],
+    "typed": [
+     "かしこまりました。ただいますぐにお持ちいたします",
+     "かしこまりました",
+     "ただいますぐにおもちいたします"
+    ]
+   }
+  ]
+ }
+]

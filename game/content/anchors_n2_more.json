@@ -1,0 +1,420 @@
+[
+ {
+  "id": "n2_an_m01",
+  "level": "N2",
+  "ja": "{町|まち}の{人口|じんこう}が{減|へ}るにつれて、{閉|し}まる{店|みせ}も{増|ふ}えてきた。",
+  "en": "As the town's population has fallen, more shops have been closing too.",
+  "variants": [
+   {
+    "type": "meaning",
+    "section": "grammar",
+    "prompt_ja": "「につれて」の{意味|いみ}に{近|ちか}いのは？",
+    "prompt_en": "What is につれて closest to?",
+    "options": [
+     "〜のに",
+     "〜と{一緒|いっしょ}にだんだん",
+     "〜{前|まえ}に",
+     "〜にもかかわらず"
+    ],
+    "answer": 1,
+    "why_ja": "「につれて」は、{一方|いっぽう}の{変化|へんか}に{合|あ}わせてもう{一方|いっぽう}も{変|か}わることを{表|あらわ}します。",
+    "why_en": "につれて: one change follows another."
+   },
+   {
+    "type": "rewrite",
+    "section": "grammar",
+    "prompt_ja": "{同|おな}じ{意味|いみ}の{文|ぶん}はどれ？",
+    "prompt_en": "Which sentence means the same?",
+    "options": [
+     "{人口|じんこう}が{減|へ}ったのに、{店|みせ}は{増|ふ}えた。",
+     "{店|みせ}が{閉|し}まったので、{人口|じんこう}が{増|ふ}えた。",
+     "{人口|じんこう}の{減少|げんしょう}に{伴|ともな}って、{閉店|へいてん}する{店|みせ}も{増|ふ}えた。"
+    ],
+    "answer": 2,
+    "why_ja": "「につれて」と「に{伴|ともな}って」は、どちらも{変化|へんか}が{一緒|いっしょ}に{起|お}こることを{表|あらわ}します。",
+    "why_en": "に伴って also links two changes."
+   },
+   {
+    "type": "same_pattern",
+    "section": "grammar",
+    "prompt_ja": "「につれて」の{使|つか}い{方|かた}が{正|ただ}しい{文|ぶん}は？",
+    "prompt_en": "Which uses につれて correctly?",
+    "options": [
+     "{年|とし}をとるにつれて、{涙|なみだ}もろくなった。",
+     "{昨日|きのう}{駅|えき}に{着|つ}いたにつれて、{雨|あめ}が{降|ふ}った。",
+     "{先生|せんせい}につれて{質問|しつもん}した。"
+    ],
+    "answer": 0,
+    "why_ja": "「につれて」の{前|まえ}には{続|つづ}いていく{変化|へんか}が{来|き}ます。",
+    "why_en": "It needs an ongoing change."
+   },
+   {
+    "type": "meaning",
+    "section": "vocab",
+    "prompt_ja": "「{閉|し}まる{店|みせ}」の{意味|いみ}に{近|ちか}いのは？",
+    "prompt_en": "What does 閉まる店 mean here?",
+    "options": [
+     "{商売|しょうばい}をやめる{店|みせ}",
+     "{夜|よる}だけ{開|あ}く{店|みせ}",
+     "{新|あたら}しくできる{店|みせ}"
+    ],
+    "answer": 0,
+    "why_ja": "ここでは、{店|みせ}が{営業|えいぎょう}をやめることを{表|あらわ}しています。",
+    "why_en": "Shops going out of business."
+   },
+   {
+    "type": "respond",
+    "section": "conversation",
+    "prompt_ja": "{近所|きんじょ}の{人|ひと}がこう{言|い}いました。{自然|しぜん}な{返事|へんじ}は？",
+    "prompt_en": "A neighbour says this. Natural reply?",
+    "options": [
+     "{本当|ほんとう}ですね。{昔|むかし}はもっとにぎやかでしたよね。",
+     "よかったですね。お{店|みせ}が{増|ふ}えて。",
+     "{人口|じんこう}が{増|ふ}えているからですね。"
+    ],
+    "answer": 0,
+    "why_ja": "{町|まち}がさびしくなったことに{共感|きょうかん}する{返事|へんじ}が{自然|しぜん}です。",
+    "why_en": "Agreeing that the town has grown quieter."
+   }
+  ]
+ },
+ {
+  "id": "n2_an_m02",
+  "level": "N2",
+  "ja": "{一度|いちど}{引|ひ}き{受|う}けた{以上|いじょう}、{最後|さいご}まで{責任|せきにん}を{持|も}ってやり{抜|ぬ}くつもりだ。",
+  "en": "Now that I've taken it on, I intend to see it through to the end and take responsibility.",
+  "variants": [
+   {
+    "type": "meaning",
+    "section": "grammar",
+    "prompt_ja": "「{以上|いじょう}」の{意味|いみ}に{近|ちか}いのは？",
+    "prompt_en": "What is 以上 closest to here?",
+    "options": [
+     "〜より{多|おお}く",
+     "〜したのだから{当然|とうぜん}",
+     "〜したけれど",
+     "〜する{前|まえ}に"
+    ],
+    "answer": 1,
+    "why_ja": "ここの「{以上|いじょう}」は「〜したのだから{当然|とうぜん}」という{意味|いみ}です。",
+    "why_en": "以上 = since, naturally."
+   },
+   {
+    "type": "conjugation_why",
+    "section": "grammar",
+    "prompt_ja": "「やり{抜|ぬ}く」の「{抜|ぬ}く」はどんな{意味|いみ}を{加|くわ}えていますか。",
+    "prompt_en": "What does 抜く add to やる?",
+    "options": [
+     "{途中|とちゅう}でやめる",
+     "{最後|さいご}までやりとげる",
+     "{少|すこ}しだけする"
+    ],
+    "answer": 1,
+    "why_ja": "「Vます{形|けい}＋{抜|ぬ}く」は{最後|さいご}までやりとげることを{表|あらわ}します。",
+    "why_en": "抜く = to the very end."
+   },
+   {
+    "type": "rewrite",
+    "section": "grammar",
+    "prompt_ja": "{同|おな}じ{意味|いみ}の{文|ぶん}はどれ？",
+    "prompt_en": "Which sentence means the same?",
+    "options": [
+     "{引|ひ}き{受|う}けたからには、{最後|さいご}まで{責任|せきにん}を{持|も}ってやるつもりだ。",
+     "{引|ひ}き{受|う}けたが、{途中|とちゅう}でやめるつもりだ。",
+     "{引|ひ}き{受|う}けるかどうか、まだ{決|き}めていない。"
+    ],
+    "answer": 0,
+    "why_ja": "「{以上|いじょう}」と「からには」はほぼ{同|おな}じ{意味|いみ}です。",
+    "why_en": "以上 ≈ からには."
+   },
+   {
+    "type": "meaning",
+    "section": "vocab",
+    "prompt_ja": "「{引|ひ}き{受|う}ける」の{意味|いみ}に{近|ちか}いのは？",
+    "prompt_en": "What does 引き受ける mean?",
+    "options": [
+     "{頼|たの}まれたことを{自分|じぶん}の{仕事|しごと}として{受|う}け{入|い}れる",
+     "{物|もの}を{後|うし}ろに{引|ひ}く",
+     "{人|ひと}に{仕事|しごと}を{頼|たの}む"
+    ],
+    "answer": 0,
+    "why_ja": "{頼|たの}まれた{仕事|しごと}や{役目|やくめ}を{受|う}け{入|い}れることです。",
+    "why_en": "To take on a task."
+   },
+   {
+    "type": "respond",
+    "section": "conversation",
+    "prompt_ja": "{同僚|どうりょう}がこう{言|い}いました。{自然|しぜん}な{返事|へんじ}は？",
+    "prompt_en": "A colleague says this. Natural reply?",
+    "options": [
+     "{頼|たの}もしいですね。{何|なに}かあったら{手伝|てつだ}いますよ。",
+     "じゃあ、{明日|あした}やめましょう。",
+     "{責任|せきにん}を{持|も}たなくていいですよ。"
+    ],
+    "answer": 0,
+    "why_ja": "{相手|あいて}の{決意|けつい}をほめ、{協力|きょうりょく}を{申|もう}し{出|で}る{返事|へんじ}が{自然|しぜん}です。",
+    "why_en": "Praise their resolve and offer help."
+   }
+  ]
+ },
+ {
+  "id": "n2_an_m03",
+  "level": "N2",
+  "ja": "{期待|きたい}していただけに、{試験|しけん}に{落|お}ちたと{知|し}ったときは{本当|ほんとう}にショックだった。",
+  "en": "Because I'd had such high hopes, I was really shocked when I learned I'd failed the exam.",
+  "variants": [
+   {
+    "type": "meaning",
+    "section": "grammar",
+    "prompt_ja": "「だけに」の{意味|いみ}に{近|ちか}いのは？",
+    "prompt_en": "What is だけに closest to?",
+    "options": [
+     "〜だけでなく",
+     "〜だから、なおさら",
+     "〜だけしか",
+     "〜なのに"
+    ],
+    "answer": 1,
+    "why_ja": "「だけに」は「〜だから、なおさら」という{意味|いみ}です。",
+    "why_en": "だけに = all the more because."
+   },
+   {
+    "type": "subject_object",
+    "section": "reading",
+    "prompt_ja": "{期待|きたい}していたのは{誰|だれ}ですか。",
+    "prompt_en": "Who had the high hopes?",
+    "options": [
+     "{話|はな}している{本人|ほんにん}",
+     "{試験|しけん}の{先生|せんせい}",
+     "{友達|ともだち}"
+    ],
+    "answer": 0,
+    "why_ja": "{主語|しゅご}は{省略|しょうりゃく}されていますが、ショックを{受|う}けた{本人|ほんにん}が{期待|きたい}していました。",
+    "why_en": "The omitted subject is the speaker."
+   },
+   {
+    "type": "same_pattern",
+    "section": "grammar",
+    "prompt_ja": "「だけに」の{使|つか}い{方|かた}が{正|ただ}しい{文|ぶん}は？",
+    "prompt_en": "Which uses だけに correctly?",
+    "options": [
+     "{有名|ゆうめい}な{店|みせ}だけに、{値段|ねだん}も{高|たか}い。",
+     "パンだけに{食|た}べた。",
+     "{明日|あした}だけに{雨|あめ}が{降|ふ}るだろうか。"
+    ],
+    "answer": 0,
+    "why_ja": "「AだけにB」は、Aの{事情|じじょう}からBが{当然|とうぜん}だ、という{意味|いみ}です。",
+    "why_en": "Because it's famous, naturally pricey."
+   },
+   {
+    "type": "respond",
+    "section": "conversation",
+    "prompt_ja": "{友達|ともだち}がこう{言|い}いました。{自然|しぜん}な{返事|へんじ}は？",
+    "prompt_en": "A friend says this. Natural reply?",
+    "options": [
+     "それはつらかったね。でも、また{次|つぎ}があるよ。",
+     "おめでとう！よかったね。",
+     "{期待|きたい}しなかったからだよ。"
+    ],
+    "answer": 0,
+    "why_ja": "{落|お}ちて{落|お}ち{込|こ}んでいる{友達|ともだち}を{励|はげ}ます{返事|へんじ}が{自然|しぜん}です。",
+    "why_en": "Comfort a friend who failed."
+   }
+  ]
+ },
+ {
+  "id": "n2_an_m04",
+  "level": "N2",
+  "ja": "{会議|かいぎ}の{資料|しりょう}は、{先月|せんげつ}のアンケート{結果|けっか}をもとに{作成|さくせい}いたしました。",
+  "en": "The meeting materials were prepared based on last month's survey results.",
+  "variants": [
+   {
+    "type": "meaning",
+    "section": "grammar",
+    "prompt_ja": "「をもとに」の{意味|いみ}に{近|ちか}いのは？",
+    "prompt_en": "What is をもとに closest to?",
+    "options": [
+     "〜を{材料|ざいりょう}にして",
+     "〜と{反対|はんたい}に",
+     "〜と{一緒|いっしょ}に",
+     "〜の{代|か}わりに"
+    ],
+    "answer": 0,
+    "why_ja": "「をもとに」は、それを{材料|ざいりょう}にして{何|なに}かを{作|つく}ることです。",
+    "why_en": "をもとに = using as material."
+   },
+   {
+    "type": "conjugation_why",
+    "section": "grammar",
+    "prompt_ja": "なぜ「{作成|さくせい}しました」ではなく「{作成|さくせい}いたしました」なのですか。",
+    "prompt_en": "Why いたしました instead of しました?",
+    "options": [
+     "{相手|あいて}を{高|たか}めるため",
+     "{自分|じぶん}の{動作|どうさ}をへりくだって{言|い}うため",
+     "{過去|かこ}を{強調|きょうちょう}するため"
+    ],
+    "answer": 1,
+    "why_ja": "「いたす」は「する」の{謙譲語|けんじょうご}で、{会議|かいぎ}など{改|あらた}まった{場面|ばめん}で{使|つか}います。",
+    "why_en": "いたす is humble する, for formal settings."
+   },
+   {
+    "type": "rewrite",
+    "section": "grammar",
+    "prompt_ja": "くだけた{言|い}い{方|かた}にすると？",
+    "prompt_en": "Which is the casual version?",
+    "options": [
+     "{資料|しりょう}は{先月|せんげつ}のアンケートをもとに{作|つく}ったよ。",
+     "{資料|しりょう}は{先月|せんげつ}のアンケートをもとに{作成|さくせい}なさいました。",
+     "{資料|しりょう}は{先月|せんげつ}のアンケートにもとに{作|つく}ったよ。"
+    ],
+    "answer": 0,
+    "why_ja": "「{作成|さくせい}いたしました」を「{作|つく}ったよ」にします。「なさる」は{尊敬語|そんけいご}、「にもとに」は{助詞|じょし}の{間違|まちが}いです。",
+    "why_en": "作ったよ; なさる is respectful and にもとに is a particle error."
+   },
+   {
+    "type": "meaning",
+    "section": "vocab",
+    "prompt_ja": "「{作成|さくせい}」の{意味|いみ}に{近|ちか}いのは？",
+    "prompt_en": "What does 作成 mean?",
+    "options": [
+     "{書類|しょるい}などを{作|つく}ること",
+     "{作物|さくもつ}を{育|そだ}てること",
+     "{作品|さくひん}を{見|み}ること"
+    ],
+    "answer": 0,
+    "why_ja": "「{作成|さくせい}」は{書類|しょるい}や{計画|けいかく}などを{作|つく}ることです。",
+    "why_en": "作成 = drawing up documents."
+   }
+  ]
+ },
+ {
+  "id": "n2_an_m05",
+  "level": "N2",
+  "ja": "{今|いま}さら{謝|あやま}ったところで、{彼女|かのじょ}は{許|ゆる}してくれないだろう。",
+  "en": "Even if I apologize now, she probably won't forgive me.",
+  "variants": [
+   {
+    "type": "meaning",
+    "section": "grammar",
+    "prompt_ja": "「たところで」の{意味|いみ}に{近|ちか}いのは？",
+    "prompt_en": "What is たところで closest to?",
+    "options": [
+     "〜したら、うまくいく",
+     "〜しても{無駄|むだ}だ",
+     "〜したばかりだ",
+     "〜している{途中|とちゅう}だ"
+    ],
+    "answer": 1,
+    "why_ja": "「たところで」は「〜しても{期待|きたい}する{結果|けっか}にならない」という{意味|いみ}です。",
+    "why_en": "たところで = even if (no use)."
+   },
+   {
+    "type": "subject_object",
+    "section": "reading",
+    "prompt_ja": "{許|ゆる}さないのは{誰|だれ}ですか。",
+    "prompt_en": "Who won't forgive?",
+    "options": [
+     "{話|はな}している{人|ひと}",
+     "{彼女|かのじょ}",
+     "{誰|だれ}も{許|ゆる}さない{人|ひと}はいない"
+    ],
+    "answer": 1,
+    "why_ja": "「{彼女|かのじょ}は{許|ゆる}してくれない」とあります。",
+    "why_en": "She won't forgive."
+   },
+   {
+    "type": "same_pattern",
+    "section": "grammar",
+    "prompt_ja": "「たところで」の{使|つか}い{方|かた}が{正|ただ}しい{文|ぶん}は？",
+    "prompt_en": "Which uses たところで correctly?",
+    "options": [
+     "いくら{急|いそ}いだところで、もう{間|ま}に{合|あ}わない。",
+     "{家|いえ}に{帰|かえ}ったところで、{必|かなら}ず{電話|でんわ}してください。",
+     "{急|いそ}いだところで、{間|ま}に{合|あ}った。"
+    ],
+    "answer": 0,
+    "why_ja": "{後|うし}ろには「{無駄|むだ}だ」という{否定的|ひていてき}な{内容|ないよう}が{来|き}ます。",
+    "why_en": "The result must be negative."
+   },
+   {
+    "type": "respond",
+    "section": "conversation",
+    "prompt_ja": "{友達|ともだち}がこう{言|い}いました。{自然|しぜん}な{返事|へんじ}は？",
+    "prompt_en": "A friend says this. Natural reply?",
+    "options": [
+     "そんなことないよ。ちゃんと{気持|きも}ちを{伝|つた}えれば{分|わ}かってくれるよ。",
+     "そうだね、{謝|あやま}ったから{許|ゆる}してもらえたね。",
+     "{彼女|かのじょ}が{謝|あやま}るべきだよ。"
+    ],
+    "answer": 0,
+    "why_ja": "あきらめている{友達|ともだち}を{励|はげ}ます{返事|へんじ}が{自然|しぜん}です。",
+    "why_en": "Encourage a friend who has given up."
+   }
+  ]
+ },
+ {
+  "id": "n2_an_m06",
+  "level": "N2",
+  "ja": "この{企画|きかく}が{成功|せいこう}したのは、{皆様|みなさま}のご{協力|きょうりょく}のおかげにほかなりません。",
+  "en": "This project's success is due to nothing other than your cooperation.",
+  "variants": [
+   {
+    "type": "meaning",
+    "section": "grammar",
+    "prompt_ja": "「にほかなりません」の{意味|いみ}に{近|ちか}いのは？",
+    "prompt_en": "What is にほかなりません closest to?",
+    "options": [
+     "まさに〜です",
+     "〜にすぎません",
+     "〜かもしれません",
+     "〜ではありません"
+    ],
+    "answer": 0,
+    "why_ja": "「にほかならない」は「まさに〜だ」と{強|つよ}く{断定|だんてい}する{言|い}い{方|かた}です。",
+    "why_en": "Precisely; nothing else."
+   },
+   {
+    "type": "conjugation_why",
+    "section": "grammar",
+    "prompt_ja": "なぜ「{協力|きょうりょく}」に「ご」がついていますか。",
+    "prompt_en": "Why is ご attached to 協力?",
+    "options": [
+     "{相手|あいて}の{協力|きょうりょく}を{高|たか}めて{言|い}うため",
+     "{自分|じぶん}の{協力|きょうりょく}をへりくだるため",
+     "{協力|きょうりょく}が{過去|かこ}のことだから"
+    ],
+    "answer": 0,
+    "why_ja": "{相手|あいて}の{行為|こうい}に「ご」をつけて{敬意|けいい}を{表|あらわ}しています。",
+    "why_en": "ご honors the listeners' action."
+   },
+   {
+    "type": "rewrite",
+    "section": "grammar",
+    "prompt_ja": "{意味|いみ}が{反対|はんたい}になってしまう{文|ぶん}はどれ？",
+    "prompt_en": "Which version changes the meaning to the opposite emphasis?",
+    "options": [
+     "{成功|せいこう}したのは、まさに{皆様|みなさま}のご{協力|きょうりょく}のおかげです。",
+     "{成功|せいこう}したのは、{皆様|みなさま}のご{協力|きょうりょく}のおかげにすぎません。",
+     "{成功|せいこう}は、{皆様|みなさま}がご{協力|きょうりょく}くださったからこそです。"
+    ],
+    "answer": 1,
+    "why_ja": "「にすぎない」は「ただそれだけ」と{小|ちい}さく{言|い}う{言|い}い{方|かた}で、{感謝|かんしゃ}の{気持|きも}ちが{逆|ぎゃく}になります。",
+    "why_en": "にすぎない belittles, undoing the thanks."
+   },
+   {
+    "type": "respond",
+    "section": "conversation",
+    "prompt_ja": "スピーチの{後|あと}、{参加者|さんかしゃ}として{自然|しぜん}な{返事|へんじ}は？",
+    "prompt_en": "After this speech, a natural reply as a participant?",
+    "options": [
+     "いえいえ、{部長|ぶちょう}のリーダーシップのおかげです。",
+     "そうですね、{私|わたし}のおかげです。",
+     "{成功|せいこう}しなかったですね。"
+    ],
+    "answer": 0,
+    "why_ja": "{感謝|かんしゃ}されたら{謙遜|けんそん}して{相手|あいて}を{立|た}てるのが{自然|しぜん}です。",
+    "why_en": "Respond modestly and credit the speaker."
+   }
+  ]
+ }
+]

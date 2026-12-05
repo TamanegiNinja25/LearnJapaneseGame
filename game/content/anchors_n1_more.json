@@ -1,0 +1,420 @@
+[
+ {
+  "id": "n1_an_m01",
+  "level": "N1",
+  "ja": "{彼|かれ}は{電話|でんわ}を{切|き}るが{早|はや}いか、{上着|うわぎ}をつかんで{部屋|へや}を{飛|と}び{出|だ}した。",
+  "en": "No sooner had he hung up the phone than he grabbed his jacket and dashed out of the room.",
+  "variants": [
+   {
+    "type": "meaning",
+    "section": "grammar",
+    "prompt_ja": "この{文|ぶん}の「が{早|はや}いか」の{意味|いみ}に{最|もっと}も{近|ちか}いのはどれか。",
+    "prompt_en": "Which is closest to が早いか here?",
+    "options": [
+     "〜とほぼ{同時|どうじ}に",
+     "〜する{前|まえ}に",
+     "〜したのに",
+     "〜するために"
+    ],
+    "answer": 0,
+    "why_ja": "「が{早|はや}いか」は、{前|まえ}の{動作|どうさ}とほとんど{同時|どうじ}に{次|つぎ}の{動作|どうさ}が{起|お}こることです。",
+    "why_en": "Almost at the same moment."
+   },
+   {
+    "type": "subject_object",
+    "section": "grammar",
+    "prompt_ja": "{上着|うわぎ}をつかんだのは{誰|だれ}か。",
+    "prompt_en": "Who grabbed the jacket?",
+    "options": [
+     "{電話|でんわ}の{相手|あいて}",
+     "{彼|かれ}",
+     "{部屋|へや}にいた{人|ひと}"
+    ],
+    "answer": 1,
+    "why_ja": "{主語|しゅご}は{最初|さいしょ}の「{彼|かれ}は」で、{後|うし}ろの{動作|どうさ}も{彼|かれ}のものです。",
+    "why_en": "The subject 彼 carries through the whole sentence."
+   },
+   {
+    "type": "rewrite",
+    "section": "grammar",
+    "prompt_ja": "この{文|ぶん}と{同|おな}じ{意味|いみ}の{文|ぶん}はどれか。",
+    "prompt_en": "Which sentence means the same?",
+    "options": [
+     "{彼|かれ}は{電話|でんわ}を{切|き}ると、しばらく{考|かんが}えてから{部屋|へや}を{出|で}た。",
+     "{彼|かれ}は{電話|でんわ}を{切|き}った{瞬間|しゅんかん}、{上着|うわぎ}をつかんで{部屋|へや}を{飛|と}び{出|だ}した。",
+     "{彼|かれ}は{部屋|へや}を{出|で}てから{電話|でんわ}を{切|き}った。"
+    ],
+    "answer": 1,
+    "why_ja": "「が{早|はや}いか」は「〜した{瞬間|しゅんかん}」と{言|い}い{換|か}えられます。",
+    "why_en": "Rephrased with 〜した瞬間."
+   },
+   {
+    "type": "same_pattern",
+    "section": "grammar",
+    "prompt_ja": "「が{早|はや}いか」を{正|ただ}しく{使|つか}っている{文|ぶん}はどれか。",
+    "prompt_en": "Which uses が早いか correctly?",
+    "options": [
+     "{家|いえ}に{着|つ}くが{早|はや}いか、{連絡|れんらく}してね。",
+     "{犬|いぬ}はドアが{開|あ}くが{早|はや}いか、{外|そと}へ{駆|か}け{出|だ}した。",
+     "{明日|あした}は{起|お}きるが{早|はや}いか、{走|はし}りに{行|い}こう。"
+    ],
+    "answer": 1,
+    "why_ja": "{依頼|いらい}や{意志|いし}の{文|ぶん}は{後|うし}ろに{来|き}ません。",
+    "why_en": "Requests and intentions can't follow が早いか."
+   },
+   {
+    "type": "meaning",
+    "section": "vocab",
+    "prompt_ja": "「{飛|と}び{出|だ}す」の{意味|いみ}に{最|もっと}も{近|ちか}いのはどれか。",
+    "prompt_en": "Which is closest to 飛び出す?",
+    "options": [
+     "{勢|いきお}いよく{外|そと}へ{出|で}る",
+     "ゆっくり{歩|ある}く",
+     "{空|そら}を{飛|と}ぶ"
+    ],
+    "answer": 0,
+    "why_ja": "「{飛|と}び{出|だ}す」は{急|きゅう}に{勢|いきお}いよく{出|で}ることです。",
+    "why_en": "To rush out."
+   }
+  ]
+ },
+ {
+  "id": "n1_an_m02",
+  "level": "N1",
+  "ja": "{皆様|みなさま}のご{支援|しえん}なくして、この{計画|けいかく}の{実現|じつげん}はあり{得|え}ませんでした。",
+  "en": "Without everyone's support, this plan could never have been realized.",
+  "variants": [
+   {
+    "type": "meaning",
+    "section": "grammar",
+    "prompt_ja": "この{文|ぶん}の「なくして」の{意味|いみ}に{最|もっと}も{近|ちか}いのはどれか。",
+    "prompt_en": "Which is closest to なくして here?",
+    "options": [
+     "〜がなければ",
+     "〜をなくしたので",
+     "〜があっても",
+     "〜のほかに"
+    ],
+    "answer": 0,
+    "why_ja": "「なくして〜ない」は「〜がなければ…ない」という{意味|いみ}です。",
+    "why_en": "Without ~."
+   },
+   {
+    "type": "rewrite",
+    "section": "grammar",
+    "prompt_ja": "この{文|ぶん}と{同|おな}じ{意味|いみ}の{文|ぶん}はどれか。",
+    "prompt_en": "Which sentence means the same?",
+    "options": [
+     "{皆様|みなさま}の{支援|しえん}がなくても、{計画|けいかく}は{実現|じつげん}しました。",
+     "{皆様|みなさま}が{支援|しえん}してくださったからこそ、{計画|けいかく}が{実現|じつげん}しました。",
+     "{皆様|みなさま}の{支援|しえん}を{失|うしな}って、{計画|けいかく}は{失敗|しっぱい}しました。"
+    ],
+    "answer": 1,
+    "why_ja": "{支援|しえん}がなければ{実現|じつげん}しなかった＝{支援|しえん}のおかげで{実現|じつげん}した、という{意味|いみ}です。",
+    "why_en": "It succeeded thanks to the support."
+   },
+   {
+    "type": "respond",
+    "section": "conversation",
+    "prompt_ja": "この{言葉|ことば}を{聞|き}いた{支援者|しえんしゃ}の{返事|へんじ}として{最|もっと}も{自然|しぜん}なのはどれか。",
+    "prompt_en": "Which is the most natural reply from a supporter?",
+    "options": [
+     "いえいえ、{皆|みな}さんの{努力|どりょく}の{成果|せいか}ですよ。",
+     "はい、{私|わたし}がいなければ{無理|むり}でしたね。",
+     "{実現|じつげん}しなかったんですか。"
+    ],
+    "answer": 0,
+    "why_ja": "{感謝|かんしゃ}を{受|う}けたら、{謙遜|けんそん}して{相手|あいて}の{努力|どりょく}を{認|みと}めるのが{自然|しぜん}です。",
+    "why_en": "Modestly credit the others."
+   },
+   {
+    "type": "conjugation_why",
+    "section": "grammar",
+    "prompt_ja": "「あり{得|え}ませんでした」が{過去形|かこけい}なのはなぜか。",
+    "prompt_en": "Why is ありえませんでした in the past tense?",
+    "options": [
+     "{計画|けいかく}がすでに{実現|じつげん}したことについて{述|の}べているから",
+     "これから{実現|じつげん}する{予定|よてい}だから",
+     "{実現|じつげん}するかどうかわからないから"
+    ],
+    "answer": 0,
+    "why_ja": "すでに{実現|じつげん}した{計画|けいかく}をふり{返|かえ}っているので{過去形|かこけい}です。",
+    "why_en": "It looks back on something already achieved."
+   },
+   {
+    "type": "meaning",
+    "section": "vocab",
+    "prompt_ja": "「{支援|しえん}」の{意味|いみ}に{最|もっと}も{近|ちか}いのはどれか。",
+    "prompt_en": "Which is closest to 支援?",
+    "options": [
+     "{反対|はんたい}すること",
+     "{力|ちから}を{貸|か}して{助|たす}けること",
+     "{命令|めいれい}すること"
+    ],
+    "answer": 1,
+    "why_ja": "「{支援|しえん}」は{助|たす}けること、{支|ささ}えることです。",
+    "why_en": "Support, assistance."
+   }
+  ]
+ },
+ {
+  "id": "n1_an_m03",
+  "level": "N1",
+  "ja": "うちの{兄|あに}ときたら、{就職|しゅうしょく}して{三年|さんねん}になるのに、{未|いま}だに{親|おや}にお{金|かね}を{借|か}りている。",
+  "en": "As for my brother, he's been working for three years and he still borrows money from our parents.",
+  "variants": [
+   {
+    "type": "meaning",
+    "section": "grammar",
+    "prompt_ja": "この{文|ぶん}の「ときたら」から{分|わ}かる{話|はな}し{手|て}の{気持|きも}ちはどれか。",
+    "prompt_en": "What feeling does ときたら show?",
+    "options": [
+     "あきれた{気持|きも}ち",
+     "{尊敬|そんけい}する{気持|きも}ち",
+     "うらやましい{気持|きも}ち",
+     "{感謝|かんしゃ}の{気持|きも}ち"
+    ],
+    "answer": 0,
+    "why_ja": "「ときたら」は{不満|ふまん}やあきれた{気持|きも}ちを{述|の}べるときに{使|つか}います。",
+    "why_en": "Exasperation."
+   },
+   {
+    "type": "subject_object",
+    "section": "reading",
+    "prompt_ja": "お{金|かね}を{借|か}りているのは{誰|だれ}か。",
+    "prompt_en": "Who is borrowing money?",
+    "options": [
+     "{話|はな}し{手|て}",
+     "{兄|あに}",
+     "{親|おや}"
+    ],
+    "answer": 1,
+    "why_ja": "「{兄|あに}ときたら…{借|か}りている」なので、{借|か}りているのは{兄|あに}です。",
+    "why_en": "The brother."
+   },
+   {
+    "type": "particle_meaning",
+    "section": "grammar",
+    "prompt_ja": "「{三年|さんねん}になるのに」の「のに」は{何|なに}を{表|あらわ}すか。",
+    "prompt_en": "What does のに express here?",
+    "options": [
+     "{予想|よそう}と{反対|はんたい}の{結果|けっか}への{不満|ふまん}",
+     "{目的|もくてき}",
+     "{理由|りゆう}"
+    ],
+    "answer": 0,
+    "why_ja": "{三年|さんねん}も{働|はたら}いているなら{自立|じりつ}しているはずなのに、という{不満|ふまん}です。",
+    "why_en": "Dissatisfaction at an unexpected result."
+   },
+   {
+    "type": "meaning",
+    "section": "vocab",
+    "prompt_ja": "「{未|いま}だに」の{意味|いみ}に{最|もっと}も{近|ちか}いのはどれか。",
+    "prompt_en": "Which is closest to 未だに?",
+    "options": [
+     "{今|いま}でもまだ",
+     "{初|はじ}めて",
+     "もう{二度|にど}と"
+    ],
+    "answer": 0,
+    "why_ja": "「{未|いま}だに」は「{今|いま}になってもまだ」という{意味|いみ}です。",
+    "why_en": "Still, even now."
+   }
+  ]
+ },
+ {
+  "id": "n1_an_m04",
+  "level": "N1",
+  "ja": "お{疲|つか}れのところを{恐縮|きょうしゅく}ですが、{明日|あした}の{会議|かいぎ}の{資料|しりょう}にお{目|め}{通|とお}しいただけますでしょうか。",
+  "en": "I'm sorry to trouble you when you're tired, but could you please look over the materials for tomorrow's meeting?",
+  "variants": [
+   {
+    "type": "meaning",
+    "section": "grammar",
+    "prompt_ja": "この{文|ぶん}の「ところを」はどのような{気持|きも}ちを{表|あらわ}すか。",
+    "prompt_en": "What does ところを express here?",
+    "options": [
+     "{相手|あいて}の{状況|じょうきょう}への{配慮|はいりょ}",
+     "{自分|じぶん}の{疲|つか}れ",
+     "{会議|かいぎ}の{場所|ばしょ}",
+     "{相手|あいて}への{不満|ふまん}"
+    ],
+    "answer": 0,
+    "why_ja": "{相手|あいて}が{疲|つか}れているのに{頼|たの}む、という{申|もう}し{訳|わけ}なさを{表|あらわ}します。",
+    "why_en": "Consideration for the listener's situation."
+   },
+   {
+    "type": "subject_object",
+    "section": "grammar",
+    "prompt_ja": "{資料|しりょう}を{読|よ}むのは{誰|だれ}か。",
+    "prompt_en": "Who will read the materials?",
+    "options": [
+     "{話|はな}し{手|て}",
+     "{聞|き}き{手|て}",
+     "{会議|かいぎ}の{参加者|さんかしゃ}{全員|ぜんいん}"
+    ],
+    "answer": 1,
+    "why_ja": "「お{目|め}{通|とお}しいただけますか」は、{聞|き}き{手|て}に{読|よ}んでもらう{依頼|いらい}です。",
+    "why_en": "The listener is asked to look it over."
+   },
+   {
+    "type": "rewrite",
+    "section": "conversation",
+    "prompt_ja": "この{文|ぶん}を{親|した}しい{同僚|どうりょう}に{言|い}うとき、{最|もっと}も{自然|しぜん}なのはどれか。",
+    "prompt_en": "How would you say this naturally to a close colleague?",
+    "options": [
+     "{疲|つか}れてるとこ{悪|わる}いけど、{明日|あした}の{資料|しりょう}、ちょっと{見|み}てもらえる？",
+     "{疲|つか}れてるところを{恐縮|きょうしゅく}だけど、{資料|しりょう}を{拝見|はいけん}して。",
+     "{疲|つか}れてるから、{資料|しりょう}を{見|み}なさい。"
+    ],
+    "answer": 0,
+    "why_ja": "くだけた{言|い}い{方|かた}でも「{悪|わる}いけど」で{配慮|はいりょ}を{示|しめ}し、「〜てもらえる？」で{頼|たの}みます。",
+    "why_en": "Casual but still considerate."
+   },
+   {
+    "type": "meaning",
+    "section": "vocab",
+    "prompt_ja": "「{目|め}を{通|とお}す」の{意味|いみ}に{最|もっと}も{近|ちか}いのはどれか。",
+    "prompt_en": "Which is closest to 目を通す?",
+    "options": [
+     "ざっと{読|よ}む",
+     "{目|め}を{閉|と}じる",
+     "{書|か}き{直|なお}す"
+    ],
+    "answer": 0,
+    "why_ja": "「{目|め}を{通|とお}す」は{一通|ひととお}り{読|よ}むことです。",
+    "why_en": "To look over."
+   }
+  ]
+ },
+ {
+  "id": "n1_an_m05",
+  "level": "N1",
+  "ja": "{彼女|かのじょ}は{語学力|ごがくりょく}もさることながら、{相手|あいて}の{気持|きも}ちを{汲|く}み{取|と}る{力|ちから}に{長|た}けている。",
+  "en": "Her language skills are excellent, of course, but she is even better at reading other people's feelings.",
+  "variants": [
+   {
+    "type": "meaning",
+    "section": "grammar",
+    "prompt_ja": "この{文|ぶん}で{最|もっと}も{評価|ひょうか}されているのは{何|なに}か。",
+    "prompt_en": "What is praised most?",
+    "options": [
+     "{相手|あいて}の{気持|きも}ちを{汲|く}み{取|と}る{力|ちから}",
+     "{語学力|ごがくりょく}",
+     "{話|はな}すスピード",
+     "{仕事|しごと}の{速|はや}さ"
+    ],
+    "answer": 0,
+    "why_ja": "「AもさることながらB」では、Bがより{強調|きょうちょう}されます。",
+    "why_en": "B is emphasized more than A."
+   },
+   {
+    "type": "rewrite",
+    "section": "grammar",
+    "prompt_ja": "この{文|ぶん}と{同|おな}じ{意味|いみ}の{文|ぶん}はどれか。",
+    "prompt_en": "Which sentence means the same?",
+    "options": [
+     "{彼女|かのじょ}は{語学力|ごがくりょく}はないが、{人|ひと}の{気持|きも}ちがわかる。",
+     "{彼女|かのじょ}は{語学力|ごがくりょく}ももちろんだが、それ{以上|いじょう}に{人|ひと}の{気持|きも}ちを{察|さっ}するのがうまい。",
+     "{彼女|かのじょ}は{人|ひと}の{気持|きも}ちより{語学|ごがく}を{大切|たいせつ}にしている。"
+    ],
+    "answer": 1,
+    "why_ja": "「もさることながら」は「〜ももちろんだが、それ{以上|いじょう}に」と{言|い}い{換|か}えられます。",
+    "why_en": "Rephrased as 'of course ~, but even more'."
+   },
+   {
+    "type": "meaning",
+    "section": "vocab",
+    "prompt_ja": "「{長|た}けている」の{意味|いみ}に{最|もっと}も{近|ちか}いのはどれか。",
+    "prompt_en": "Which is closest to 長けている?",
+    "options": [
+     "すぐれている",
+     "{年|とし}をとっている",
+     "{苦手|にがて}だ"
+    ],
+    "answer": 0,
+    "why_ja": "「{長|た}ける」は、ある{能力|のうりょく}がすぐれていることです。",
+    "why_en": "To excel."
+   },
+   {
+    "type": "same_pattern",
+    "section": "grammar",
+    "prompt_ja": "「もさることながら」を{正|ただ}しく{使|つか}っている{文|ぶん}はどれか。",
+    "prompt_en": "Which uses もさることながら correctly?",
+    "options": [
+     "この{旅館|りょかん}は{料理|りょうり}もさることながら、{温泉|おんせん}が{素晴|すば}らしい。",
+     "{昨日|きのう}もさることながら、{今日|きょう}は{雨|あめ}だ。",
+     "{彼|かれ}もさることながら、{私|わたし}は{帰|かえ}ります。"
+    ],
+    "answer": 0,
+    "why_ja": "Aを{認|みと}めつつ、Bをさらに{高|たか}く{評価|ひょうか}する{文|ぶん}です。",
+    "why_en": "Acknowledge A, praise B more."
+   }
+  ]
+ },
+ {
+  "id": "n1_an_m06",
+  "level": "N1",
+  "ja": "{親|おや}が{留守|るす}なのをいいことに、{弟|おとうと}は{夜中|よなか}まで{友達|ともだち}と{騒|さわ}いでいた。",
+  "en": "Taking advantage of our parents being away, my brother was partying with friends until midnight.",
+  "variants": [
+   {
+    "type": "meaning",
+    "section": "grammar",
+    "prompt_ja": "この{文|ぶん}の「をいいことに」の{意味|いみ}に{最|もっと}も{近|ちか}いのはどれか。",
+    "prompt_en": "Which is closest to をいいことに here?",
+    "options": [
+     "〜を{都合|つごう}よく{利用|りよう}して",
+     "〜を{心配|しんぱい}して",
+     "〜にもかかわらず",
+     "〜のおかげで{感謝|かんしゃ}して"
+    ],
+    "answer": 0,
+    "why_ja": "「をいいことに」は、{状況|じょうきょう}を{利用|りよう}してよくないことをする{意味|いみ}です。",
+    "why_en": "Taking advantage of ~."
+   },
+   {
+    "type": "subject_object",
+    "section": "reading",
+    "prompt_ja": "{騒|さわ}いでいたのは{誰|だれ}か。",
+    "prompt_en": "Who was making noise?",
+    "options": [
+     "{親|おや}",
+     "{弟|おとうと}と{友達|ともだち}",
+     "{話|はな}し{手|て}だけ"
+    ],
+    "answer": 1,
+    "why_ja": "「{弟|おとうと}は{友達|ともだち}と{騒|さわ}いでいた」とあります。",
+    "why_en": "The brother and his friends."
+   },
+   {
+    "type": "conjugation_why",
+    "section": "grammar",
+    "prompt_ja": "「{留守|るす}なのを」と「な」が{入|はい}るのはなぜか。",
+    "prompt_en": "Why is な inserted in 留守なのを?",
+    "options": [
+     "「{留守|るす}」は{名詞|めいし}で、「の」の{前|まえ}では「な」が{必要|ひつよう}だから",
+     "「{留守|るす}」が{動詞|どうし}だから",
+     "{過去|かこ}のことだから"
+    ],
+    "answer": 0,
+    "why_ja": "{名詞|めいし}・な{形容詞|けいようし}は「〜なの」の{形|かたち}で「の」につながります。",
+    "why_en": "Nouns take な before の."
+   },
+   {
+    "type": "meaning",
+    "section": "vocab",
+    "prompt_ja": "「{留守|るす}」の{意味|いみ}に{最|もっと}も{近|ちか}いのはどれか。",
+    "prompt_en": "Which is closest to 留守?",
+    "options": [
+     "{家|いえ}にいないこと",
+     "{家|いえ}で{休|やす}むこと",
+     "{家|いえ}を{守|まも}ること"
+    ],
+    "answer": 0,
+    "why_ja": "「{留守|るす}」は{外出|がいしゅつ}していて{家|いえ}にいないことです。",
+    "why_en": "Being away from home."
+   }
+  ]
+ }
+]
