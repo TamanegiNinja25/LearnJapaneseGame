@@ -109,8 +109,9 @@ with no script errors, save a screenshot):
 python tools/phone_smoke.py build/android/NihongoNoSekai.apk
 ```
 
-Add `--tour` to also open every screen on the phone for a few seconds and list any errors it
-caught (the AI chat screen is skipped when an API key is saved).
+With a debug APK (`--export-debug "Android" ../build/android/NihongoNoSekai-debug.apk`), add
+`--tour` to also open every screen on the phone for a few seconds and list any errors it caught
+(the AI chat screen is skipped when an API key is saved). Reinstall the release APK afterwards.
 
 ### Play Store
 

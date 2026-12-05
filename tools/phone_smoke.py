@@ -7,8 +7,10 @@ screenshot. Exit code 0 = pass.
 
     python tools/phone_smoke.py [path/to/NihongoNoSekai.apk] [--seconds 12] [--shot out.png] [--tour]
 
---tour launches the game with --screen-tour: main.gd opens every screen for 2.5 s and logs the
-errors ErrorLog caught on each, so a screen that breaks only on a phone shows up here.
+--tour needs a debug APK (--export-debug "Android"): it creates the game's screen_tour flag
+file with `run-as` (impossible in release builds), then main.gd opens every screen for 2.5 s and
+logs the errors ErrorLog caught on each, so a screen that breaks only on a phone shows up here.
+Reinstall the release APK afterwards; both use the same key, so progress is kept.
 
 Needs adb (Android SDK platform-tools) on PATH or in %LOCALAPPDATA%/Android/Sdk/platform-tools.
 Paths with non-ASCII characters break `adb install` on Windows, so the APK is copied to the
@@ -82,7 +84,11 @@ def main(argv: list[str]) -> int:
     run(adb, "logcat", "-c", check=False)
     run(adb, "shell", "am", "force-stop", PACKAGE, check=False)
     if args.tour:
-        run(adb, "shell", "am", "start", "-n", ACTIVITY, "--esa", "command_line_params", "--screen-tour")
+        flag = run(adb, "shell", "run-as", PACKAGE, "touch", "files/screen_tour", check=False)
+        if flag.returncode != 0:
+            print("FAIL --tour needs a debug build:", (flag.stdout + flag.stderr).decode(errors="replace").strip())
+            return 1
+        run(adb, "shell", "am", "start", "-n", ACTIVITY)
         tour = tour_log(adb, timeout=150.0)
         if tour is None:
             print("FAIL the screen tour did not finish")

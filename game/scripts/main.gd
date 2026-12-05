@@ -74,11 +74,17 @@ func _ready() -> void:
 	show_screen(&"dashboard" if Progress.setting("onboarded") else &"onboarding")
 	_check_for_update()
 	Progress.sync_reminder()  # re-arms the alarm after an update and fits its text to the stage
-	if "--screen-tour" in OS.get_cmdline_args():
+	if "--screen-tour" in OS.get_cmdline_args() or FileAccess.file_exists(TOUR_FLAG):
+		DirAccess.remove_absolute(TOUR_FLAG)
 		_screen_tour()
 
 
+const TOUR_FLAG := "user://screen_tour"
+
+
 ## Test aid (tools/phone_smoke.py --tour): open every screen once and log what ErrorLog caught.
+## Started by --screen-tour on desktop, or on Android by TOUR_FLAG, which adb can only create in a
+## debug build (`run-as`); Android drops launch arguments sent to the launcher on purpose.
 ## AIと話す is skipped when a key is saved, so a tour never makes a paid request.
 func _screen_tour() -> void:
 	for screen: StringName in SCREENS:
