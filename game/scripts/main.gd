@@ -74,6 +74,23 @@ func _ready() -> void:
 	show_screen(&"dashboard" if Progress.setting("onboarded") else &"onboarding")
 	_check_for_update()
 	Progress.sync_reminder()  # re-arms the alarm after an update and fits its text to the stage
+	if "--screen-tour" in OS.get_cmdline_args():
+		_screen_tour()
+
+
+## Test aid (tools/phone_smoke.py --tour): open every screen once and log what ErrorLog caught.
+## AIと話す is skipped when a key is saved, so a tour never makes a paid request.
+func _screen_tour() -> void:
+	for screen: StringName in SCREENS:
+		if screen == &"onboarding" or (screen == &"ai_chat" and Progress.ai_key() != ""):
+			continue
+		show_screen(screen)
+		await get_tree().create_timer(2.5).timeout
+		print("TOUR %s errors=%d" % [screen, ErrorLog.entries().size()])
+	show_screen(&"dashboard")
+	print("TOUR DONE errors=%d" % ErrorLog.entries().size())
+	for e: String in ErrorLog.entries():
+		print("TOUR ERROR " + e)
 
 
 func _apply_settings() -> void:
